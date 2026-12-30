@@ -1,0 +1,1339 @@
+{
+  "game": {
+    "id": "psn-NPWR36053_00",
+    "title": "Amnesia: The Bunker",
+    "edition": "PS4 · compatível com PS5 · jogo base",
+    "platform": "PS4",
+    "genre": "Survival horror",
+    "year": 2023,
+    "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/13BA993D6FD359CB8E02E7F607DD6B63BF45C7DC.PNG",
+    "npCommunicationId": "NPWR36053_00",
+    "total": 42,
+    "difficulty": 4,
+    "hours": "10–15"
+  },
+  "roadmap": {
+    "revision": "2026-12-29.3",
+    "game": {
+      "genre": "Survival horror",
+      "year": 2023
+    },
+    "difficulty": 4,
+    "hours": "10–15",
+    "playthroughs": 1,
+    "summary": "Aprenda o bunker numa campanha de exploração e faça os experimentos antes de esgotar suprimentos. Depois, separe inventário restrito, ausência de saves e velocidade em tentativas curtas. Uma campanha com condições combinadas é o mínimo teórico; esta rota recomenda quatro para reduzir a pressão.",
+    "warning": "Edição PS4 jogável no PS5 por compatibilidade. São 42 troféus base; Halloween Update fica fora deste guia. Códigos, recursos e posições de certos itens variam. Não copie senhas de outra campanha. Há relatos de falhas em colecionáveis; não há garantia de correção. Tempos são estimativas editoriais; guias de outras plataformas foram usados como referência e a corrida completa não foi testada nesta sessão.",
+    "missable": "Nope tem uma janela inicial; Life Preserver depende de manter o prisioneiro vivo. Inventário, saves e velocidade valem pela campanha inteira. Suprimentos finitos podem impedir experimentos no mesmo arquivo.",
+    "phases": [
+      {
+        "title": "Exploração e ferramentas",
+        "time": "4–7 h",
+        "description": "Jogue em Easy se quiser reduzir a pressão. Faça o troféu de saída para o menu no começo e aprenda a relação entre energia, barulho e rotas.",
+        "tasks": [
+          "Resolver Nope na cozinha",
+          "Obter chave inglesa, alicate, dinamite e detonador",
+          "Salvar antes de abrir a cela do prisioneiro"
+        ]
+      },
+      {
+        "title": "Coleções e experimentos",
+        "time": "3–4 h",
+        "description": "Com as ferramentas disponíveis, revise as regiões e guarde munição para os objetivos específicos. Conserve um arquivo anterior ao final.",
+        "tasks": [
+          "Conferir notas, mapas, armários, bolsas, correntes e ventilações",
+          "Resolver ratos, fogo, gás e armadilhas",
+          "Obter, mostrar e recuperar o coelho; concluir o final"
+        ]
+      },
+      {
+        "title": "Campanha de inventário restrito",
+        "time": "1–2 h",
+        "description": "Recomece levando apenas o necessário. Usar e consumir itens deve substituir largar objetos ou usar o baú.",
+        "tasks": [
+          "Evitar descarte e armazenamento desde o início",
+          "Planejar slots das ferramentas e componentes",
+          "Concluir Efficiency Expert"
+        ]
+      },
+      {
+        "title": "Sem saves e depois velocidade",
+        "time": "1–2 h de tentativas",
+        "description": "Use a rota aprendida. Pode combinar as metas se estiver confortável, mas campanhas separadas facilitam identificar uma falha.",
+        "tasks": [
+          "Concluir uma campanha sem lanternas de save",
+          "Treinar rota e tentar menos de 35 minutos",
+          "Conferir os 41 requisitos antes da platina"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "PSN — 42 requisitos do grupo base",
+        "url": "https://www.playstation.com/"
+      },
+      {
+        "title": "PlayStation Store — edição PS4 compatível com PS5",
+        "url": "https://store.playstation.com/en-us/product/UP1192-CUSA40994_00-AMNESIATHEBUNKER/"
+      },
+      {
+        "title": "PowerPyx — estrutura da platina e restrições de campanha",
+        "url": "https://www.powerpyx.com/amnesia-the-bunker-trophy-guide-roadmap/"
+      },
+      {
+        "title": "Showgamer — ferramentas e rota da campanha",
+        "url": "https://showgamer.com/guides/1499-walkthrough-amnesia-the-bunker-2023-guide"
+      },
+      {
+        "title": "Referência visual externa — rota de campanha de Neon Slice (não incorporada)",
+        "url": "https://www.youtube.com/watch?v=xCvROZs9OlQ"
+      },
+      {
+        "title": "GodisaGeek — como alcançar o detonador",
+        "url": "https://godisageek.com/2023/06/amnesia-the-bunker-how-to-get-the-detonator-handle/"
+      },
+      {
+        "title": "Gamer Journalist — notas e mapa de localização",
+        "url": "https://gamerjournalist.com/all-codes-and-dog-tag-locations-in-amnesia-the-bunker/"
+      },
+      {
+        "title": "PowerPyx — mapas, armários e colecionáveis",
+        "url": "https://www.powerpyx.com/amnesia-the-bunker-collectible-guide/"
+      },
+      {
+        "title": "Steam Community — meta conservadora de Toot Sweet",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2992340286"
+      },
+      {
+        "title": "Gameranx — momento de sair para o menu",
+        "url": "https://gameranx.com/features/id/467938/article/amnesia-the-bunker-nope-cest-trop-achievement-guide/"
+      },
+      {
+        "title": "Gameranx — possíveis locais de bolsas",
+        "url": "https://gameranx.com/features/id/467937/article/amnesia-the-bunker-all-pocket-bag-locations-pack-rat-achievement-guide/"
+      },
+      {
+        "title": "Gami — inventário, prisioneiro e final",
+        "url": "https://www.gami.games/game/amnesia-the-bunker/trophy-guide"
+      },
+      {
+        "title": "Gamer Journalist — coelho e recuperação na capela",
+        "url": "https://gamerjournalist.com/where-to-find-the-rabbit-doll-in-amnesia-the-bunker/"
+      },
+      {
+        "title": "Gamepressure — final e ponte destrutível",
+        "url": "https://www.gamepressure.com/amnesia-the-bunker/walkthrough/z710ca2"
+      },
+      {
+        "title": "TrueAchievements — alternativas de ativação da armadilha",
+        "url": "https://www.trueachievements.com/forum/viewthread.aspx?tid=1474451"
+      },
+      {
+        "title": "Neoseeker — ratos, corpos e objetivos de combate",
+        "url": "https://www.neoseeker.com/amnesia-the-bunker/Achievement_and_Trophy_Guide"
+      },
+      {
+        "title": "Sirus Gaming — drenagem e túneis romanos",
+        "url": "https://sirusgaming.com/amnesia-the-bunker-roman-tunnels-walkthrough/"
+      }
+    ],
+    "trophies": [
+      {
+        "id": "psn-0",
+        "name": "Croix de Guerre",
+        "type": "platinum",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/CC14A2E4EFD97730900405EF3C06E8A475042F32.PNG",
+        "category": "Platina",
+        "hard": false,
+        "tip": "",
+        "description": "Obtenha os outros 41 troféus da lista base.",
+        "steps": [
+          "Faça exploração e experimentos na primeira campanha.",
+          "Reserve campanhas curtas separadas para restrições de inventário, ausência de saves e tempo."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Collected all the other trophies."
+      },
+      {
+        "id": "psn-1",
+        "name": "Enlisted",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/251F9D2FF624D4F8366543F798939C50E65F66AE.PNG",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Encontre a sala da Administração.",
+        "steps": [
+          "Saia da enfermaria e atravesse os corredores iniciais.",
+          "Entre no escritório que funciona como base segura e confira o mapa e a área de armazenamento."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Found the Adminstrator's office."
+      },
+      {
+        "id": "psn-2",
+        "name": "Gave the All Clear",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/0F7D23832FEF1A9C584A053A5CABB49251562292.PNG",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Suspenda o bloqueio de emergência.",
+        "steps": [
+          "Encontre a identificação de Delisle e leia o código no verso.",
+          "Abra seu armário em Mission Storage, obtenha a roda e instale-a no mecanismo do bloqueio.",
+          "Acione-o e confira a abertura das áreas do bunker. Os códigos variam entre campanhas."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Showgamer — ferramentas e rota da campanha",
+            "url": "https://showgamer.com/guides/1499-walkthrough-amnesia-the-bunker-2023-guide"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Released the emergency lockdown."
+      },
+      {
+        "id": "psn-3",
+        "name": "Signalman",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/F561AC67C45E5788EF08E3710F1CE79BC52A030C.PNG",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Ouça a transmissão do rádio.",
+        "steps": [
+          "Vá a Soldier Quarters e encontre a chave da sala de comunicações seguindo a pista nos alojamentos.",
+          "Restaure a alimentação do circuito e entre na sala com o gerador funcionando.",
+          "Use o rádio e anote o código do Arsenal desta campanha."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Referência visual externa — rota de campanha de Neon Slice (não incorporada)",
+            "url": "https://www.youtube.com/watch?v=xCvROZs9OlQ"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Heard the message on the radio."
+      },
+      {
+        "id": "psn-4",
+        "name": "Toolist",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/7A82A40EC0E34208FEBF6D48828DF8E50FBF948A.PNG",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Pegue o alicate da prisão.",
+        "steps": [
+          "Obtenha a chave inglesa e abra o acesso de ventilação ao controle da prisão.",
+          "Com energia disponível, acione a cela que contém o prisioneiro e pegue o alicate.",
+          "Na primeira campanha, retorne ao painel imediatamente para tentar Life Preserver."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Showgamer — ferramentas e rota da campanha",
+            "url": "https://showgamer.com/guides/1499-walkthrough-amnesia-the-bunker-2023-guide"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Found the Cutters."
+      },
+      {
+        "id": "psn-5",
+        "name": "Memorialist",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/6667777F6847E1E4C21DDD63A23C3FC33DF0AA72.PNG",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Recolha a identificação do encarregado.",
+        "steps": [
+          "Avance por Maintenance até conseguir acesso a Pillbox.",
+          "Pegue a dogtag do encarregado Stafford e leia seu verso antes de voltar aos armários."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Showgamer — ferramentas e rota da campanha",
+            "url": "https://showgamer.com/guides/1499-walkthrough-amnesia-the-bunker-2023-guide"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Retrieved the Foreman's dogtag."
+      },
+      {
+        "id": "psn-6",
+        "name": "Munitions Expert",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/12000CFA7FF641F98A294D0F7E9466B806FDCD79.PNG",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Encontre a dinamite.",
+        "steps": [
+          "Use no Arsenal o código ouvido na transmissão.",
+          "Atravesse o depósito com cuidado e pegue a dinamite; deixe caminho livre para retornar."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Showgamer — ferramentas e rota da campanha",
+            "url": "https://showgamer.com/guides/1499-walkthrough-amnesia-the-bunker-2023-guide"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Found the Dynamite."
+      },
+      {
+        "id": "psn-7",
+        "name": "Explosives Technician",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/54137D2B7E4314649C4F121E757CDA776FB1D6ED.PNG",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Encontre a manivela do detonador.",
+        "steps": [
+          "Corte a corrente do armazenamento alagado perto do acesso aos túneis.",
+          "Acione o interruptor do outro lado da água e a bomba para drenar a passagem.",
+          "Nos túneis, alcance a sala da manivela, enfrentando ou contornando o soldado. Monte uma passagem de volta com caixas antes de sair."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GodisaGeek — como alcançar o detonador",
+            "url": "https://godisageek.com/2023/06/amnesia-the-bunker-how-to-get-the-detonator-handle/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Found the detonator handle."
+      },
+      {
+        "id": "psn-8",
+        "name": "Napoo",
+        "type": "silver",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/FF970CC6B105EC9283D2CCCB09BD02194FC4A2EB.PNG",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Finalize a campanha.",
+        "steps": [
+          "Leve dinamite e detonador ao bloqueio da saída.",
+          "Depois da explosão, atravesse a área final e conclua a fuga."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Finished the game."
+      },
+      {
+        "id": "psn-9",
+        "name": "Librarian",
+        "type": "silver",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/E9BE52E9DB726F0834C5E63DD16AC3EA2F271647.PNG",
+        "category": "Colecionáveis",
+        "hard": true,
+        "tip": "Fotos e dogtags são registros distintos. Não use a soma de todos os documentos como contador de notas.",
+        "description": "Recolha todas as notas.",
+        "steps": [
+          "Use uma lista por região: Central Bunker, Soldier Quarters, Maintenance, Prison, Arsenal e túneis.",
+          "Leia e registre cada nota; revise gavetas, salas laterais e documentos próximos às ferramentas.",
+          "Compare seu inventário com a referência de localizações, inclusive notas que podem ficar presas em mesas.",
+          "Há relatos de desbloqueio inconsistente. Preserve um save antes das últimas notas e revise a versão instalada; não existe correção garantida neste guia."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Gamer Journalist — notas e mapa de localização",
+            "url": "https://gamerjournalist.com/all-codes-and-dog-tag-locations-in-amnesia-the-bunker/"
+          },
+          {
+            "title": "PowerPyx — mapas, armários e colecionáveis",
+            "url": "https://www.powerpyx.com/amnesia-the-bunker-collectible-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Retrieved every note.",
+        "videos": [
+          {
+            "title": "Bunker: notas, bolsas, mapas, ventilações e correntes",
+            "channel": "Dapin Helper",
+            "edition": "The Bunker · Hard/Shell Shock",
+            "note": "Referência de exploração; dificuldade e distribuição de certos itens diferem da rota Easy do guia. Códigos pertencem à campanha gravada.",
+            "url": "https://www.youtube.com/watch?v=mEyNxhZSeMI",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-10",
+        "name": "Codebreaker",
+        "type": "silver",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/0F906708CCBD66AB6BE67BA6EEA32D162523F025.PNG",
+        "category": "Colecionáveis",
+        "hard": false,
+        "tip": "",
+        "description": "Abra todos os armários.",
+        "steps": [
+          "Ao achar uma dogtag, vire-a e anote o código junto ao nome.",
+          "Em Mission Storage, abra cada armário nominal com o código correspondente e marque quais portas já foram abertas.",
+          "Códigos de outra campanha ou de um vídeo podem não servir para seu save."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PowerPyx — mapas, armários e colecionáveis",
+            "url": "https://www.powerpyx.com/amnesia-the-bunker-collectible-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Opened all the lockers.",
+        "videos": [
+          {
+            "title": "Bunker: notas, bolsas, mapas, ventilações e correntes",
+            "channel": "Dapin Helper",
+            "edition": "The Bunker · Hard/Shell Shock",
+            "note": "Referência de exploração; dificuldade e distribuição de certos itens diferem da rota Easy do guia. Códigos pertencem à campanha gravada.",
+            "url": "https://www.youtube.com/watch?v=mEyNxhZSeMI",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-11",
+        "name": "Toot Sweet",
+        "type": "gold",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/930BAC8D78644374F90E5E872EF304CBA5F5ABD1.PNG",
+        "category": "Campanha restrita",
+        "hard": true,
+        "tip": "Faça o treino antes de juntar speedrun e ausência de saves. Este guia não depende de glitches de travessia.",
+        "description": "Finalize mais rápido que o tempo dos desenvolvedores.",
+        "steps": [
+          "Aprenda primeiro a rota completa e use Easy para diminuir a pressão.",
+          "Treine a sequência: roda do bloqueio, rádio/dinamite, Stafford/chave inglesa, prisão/alicate, túneis/detonador e saída.",
+          "Use cronômetro externo e mire menos de 35 minutos como margem conservadora; relatos de limite e contagem de pausa divergem por versão.",
+          "Não dependa de pausar para congelar o tempo. Evite coleta opcional e confira os códigos da campanha atual.",
+          "Se morrer ou se perder muito, recomece a tentativa em vez de presumir que recarregar apaga o tempo acumulado."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Steam Community — meta conservadora de Toot Sweet",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2992340286"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Completed the game faster than all developers at Frictional.",
+        "videos": [
+          {
+            "title": "Rota comentada para Toot Sweet",
+            "channel": "Neon Slice",
+            "edition": "Amnesia: The Bunker · gravação 2023",
+            "note": "Referência de rota, não garantia de tempo na sua campanha. Códigos e recursos variam; use a margem conservadora do texto.",
+            "url": "https://www.youtube.com/watch?v=xCvROZs9OlQ",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-12",
+        "name": "Nope, c'est trop!",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/B9637C0CD88EDFCC23F1D74F387114B5BDB7EB1E.PNG",
+        "category": "Perdível de início",
+        "hard": false,
+        "tip": "",
+        "description": "Saia para o menu no susto inicial.",
+        "steps": [
+          "Na cozinha, fale com o soldado ferido e vá buscar a munição na despensa.",
+          "Ao voltar e ver a criatura arrastá-lo para a parede, espere ele desaparecer e escolha sair para o menu principal.",
+          "Se passou desse trecho, comece outro arquivo: o evento acontece nos primeiros minutos."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Gameranx — momento de sair para o menu",
+            "url": "https://gameranx.com/features/id/467938/article/amnesia-the-bunker-nope-cest-trop-achievement-guide/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Quit the game right as things got interesting."
+      },
+      {
+        "id": "psn-13",
+        "name": "Cartographer",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/56E9394139058D4E2082F1A01AB7FED32690DEC0.PNG",
+        "category": "Colecionáveis",
+        "hard": false,
+        "tip": "",
+        "description": "Obtenha todos os mapas.",
+        "steps": [
+          "Pegue o mapa da Administração e visite as salas de mapa próximas às entradas das demais áreas principais.",
+          "Confira os cinco mapas na referência visual e compare com o mapa atualizado da base."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PowerPyx — mapas, armários e colecionáveis",
+            "url": "https://www.powerpyx.com/amnesia-the-bunker-collectible-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Found all the maps.",
+        "videos": [
+          {
+            "title": "Bunker: notas, bolsas, mapas, ventilações e correntes",
+            "channel": "Dapin Helper",
+            "edition": "The Bunker · Hard/Shell Shock",
+            "note": "Referência de exploração; dificuldade e distribuição de certos itens diferem da rota Easy do guia. Códigos pertencem à campanha gravada.",
+            "url": "https://www.youtube.com/watch?v=mEyNxhZSeMI",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-14",
+        "name": "Easy Breather",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/27AAA32EDAF4457A3AC03D14C48B7100D7EAD624.PNG",
+        "category": "Equipamento",
+        "hard": false,
+        "tip": "",
+        "description": "Obtenha a máscara de gás.",
+        "steps": [
+          "Recolha dogtags e confira o nome e o conteúdo dos armários em Mission Storage.",
+          "Abra o armário correspondente à máscara com o código da sua campanha e retire o equipamento."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PowerPyx — mapas, armários e colecionáveis",
+            "url": "https://www.powerpyx.com/amnesia-the-bunker-collectible-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Acquired the gas mask."
+      },
+      {
+        "id": "psn-15",
+        "name": "Flint & Steel",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/E6BE6120FE1BA8FCA7197E0FB336CEE2F536D358.PNG",
+        "category": "Equipamento",
+        "hard": false,
+        "tip": "",
+        "description": "Obtenha o isqueiro.",
+        "steps": [
+          "Leia as identificações encontradas para abrir armários de equipamentos.",
+          "Retire o isqueiro do armário correspondente; guarde-o para tochas e experimentos com fogo."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PowerPyx — mapas, armários e colecionáveis",
+            "url": "https://www.powerpyx.com/amnesia-the-bunker-collectible-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Acquired the lighter."
+      },
+      {
+        "id": "psn-16",
+        "name": "Pack Rat",
+        "type": "silver",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/895D00DACF51CFC53E49502A63E6779517C12445.PNG",
+        "category": "Colecionáveis",
+        "hard": false,
+        "tip": "Expansões ajudam muito antes de uma rota de inventário restrito, mas nessa rota pegue apenas o que realmente vai usar.",
+        "description": "Encontre todas as bolsas de expansão.",
+        "steps": [
+          "Verifique os pontos possíveis de bolsas conforme liberar regiões e ferramentas.",
+          "Inclua armários, Break Room de Maintenance e os acessos que exigem o alicate.",
+          "Use a referência de mapa para revisar os pontos restantes: nem todo ponto possível recebe bolsa em toda campanha."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Gameranx — possíveis locais de bolsas",
+            "url": "https://gameranx.com/features/id/467937/article/amnesia-the-bunker-all-pocket-bag-locations-pack-rat-achievement-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Found all pocket bags.",
+        "videos": [
+          {
+            "title": "Bunker: notas, bolsas, mapas, ventilações e correntes",
+            "channel": "Dapin Helper",
+            "edition": "The Bunker · Hard/Shell Shock",
+            "note": "Referência de exploração; dificuldade e distribuição de certos itens diferem da rota Easy do guia. Códigos pertencem à campanha gravada.",
+            "url": "https://www.youtube.com/watch?v=mEyNxhZSeMI",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-17",
+        "name": "Life Preserver",
+        "type": "silver",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/C7E9C03E740722601655C200726A8D1E536EE174.PNG",
+        "category": "Resgate",
+        "hard": true,
+        "tip": "",
+        "description": "Pegue o alicate e mantenha o prisioneiro vivo.",
+        "steps": [
+          "Salve antes de abrir a cela e confira combustível para o trajeto completo.",
+          "Do controle da prisão, abra a cela e corra para recolher o alicate.",
+          "Retorne imediatamente ao painel e feche a cela antes de a criatura alcançar o prisioneiro.",
+          "Se ele morrer, recarregue o save anterior e melhore o caminho; não é possível revivê-lo naquela sequência."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Gami — inventário, prisioneiro e final",
+            "url": "https://www.gami.games/game/amnesia-the-bunker/trophy-guide"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Got the cutters and locked the cell again without the German Prisoner dying.",
+        "videos": [
+          {
+            "title": "Life Preserver — salvar o prisioneiro",
+            "channel": "Ben-Gun",
+            "edition": "Amnesia: The Bunker",
+            "note": "Demonstra a sequência de pegar o alicate e voltar ao controle. Faça save antes da tentativa.",
+            "url": "https://www.youtube.com/watch?v=MmOjawOR2tk",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-18",
+        "name": "Chaplain",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/48BCF982A8236A6E1B72B99CAE39FFA7E85DA2FB.PNG",
+        "category": "Exploração",
+        "hard": false,
+        "tip": "",
+        "description": "Descubra o ninho na capela.",
+        "steps": [
+          "Na exploração de Maintenance, encontre a capela.",
+          "Entre e examine a área do ninho; faça isso na campanha de exploração, sem a pressão do cronômetro."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Discovered the beast's nest in the chapel."
+      },
+      {
+        "id": "psn-19",
+        "name": "Canonnier",
+        "type": "silver",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/912D3A8CBA365669E5D42EE002A9A9C67F8F11B6.PNG",
+        "category": "Equipamento",
+        "hard": false,
+        "tip": "",
+        "description": "Obtenha a espingarda.",
+        "steps": [
+          "Nos túneis romanos, localize o soldado armado pelo som e pela posição dos disparos.",
+          "Enfrente-o a partir de cobertura e recolha a espingarda que ele deixa. Reserve cartuchos para os troféus específicos."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GodisaGeek — como alcançar o detonador",
+            "url": "https://godisageek.com/2023/06/amnesia-the-bunker-how-to-get-the-detonator-handle/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Acquired the shotgun."
+      },
+      {
+        "id": "psn-20",
+        "name": "Toy Collector",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/BAE3C66367F2224840FE13FBCA6CEF435BFFC430.PNG",
+        "category": "Colecionáveis",
+        "hard": false,
+        "tip": "",
+        "description": "Pegue o coelho de brinquedo.",
+        "steps": [
+          "Na área da manivela do detonador, procure a passagem baixa escondida atrás de objetos.",
+          "Atravesse até a cratera e recolha o coelho próximo à identificação."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Gamer Journalist — coelho e recuperação na capela",
+            "url": "https://gamerjournalist.com/where-to-find-the-rabbit-doll-in-amnesia-the-bunker/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Acquired the rabbit doll."
+      },
+      {
+        "id": "psn-21",
+        "name": "Beast Master",
+        "type": "silver",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/4F40F1A7559ED7B77E42C5E45FCDA8B8069EE0A3.PNG",
+        "category": "Final",
+        "hard": true,
+        "tip": "",
+        "description": "Faça a criatura cair no abismo.",
+        "steps": [
+          "Leve o coelho e uma granada para a área final.",
+          "Coloque o brinquedo numa ponte de madeira destrutível e atraia a criatura.",
+          "Quando ela estiver sobre a ponte, destrua o piso com a granada e mantenha distância da explosão.",
+          "Confirme a queda antes de prosseguir. Se falhar, use o checkpoint final para ensaiar novamente na campanha sem restrições."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Gamepressure — final e ponte destrutível",
+            "url": "https://www.gamepressure.com/amnesia-the-bunker/walkthrough/z710ca2"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Sent the beast back into the screaming darkness.",
+        "videos": [
+          {
+            "title": "Beast Master — destruir a ponte sob a criatura",
+            "channel": "Ben-Gun",
+            "edition": "Amnesia: The Bunker",
+            "note": "Contém spoilers do confronto final. Leve uma granada e prepare a distração.",
+            "url": "https://www.youtube.com/watch?v=zlBuY55wj-c",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-22",
+        "name": "Pit Master",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/7A2A1F2647F23FFA4D0E5E258D941B9A7E8405E5.PNG",
+        "category": "Experimentos",
+        "hard": false,
+        "tip": "",
+        "description": "Queime um cadáver.",
+        "steps": [
+          "Prepare uma fonte de fogo, como combustível e tocha ou molotov.",
+          "Incendeie um corpo e confirme que ficou carbonizado; aproveite para iniciar Roastmaster."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Burnt a corpse to a nice char."
+      },
+      {
+        "id": "psn-23",
+        "name": "Trickster",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/4B28789118C737A173BD3B6C17ECB617DCBF1277.PNG",
+        "category": "Experimentos",
+        "hard": false,
+        "tip": "Não desarme todas as armadilhas antes de concluir este objetivo.",
+        "description": "Cause dano à criatura com uma armadilha.",
+        "steps": [
+          "Deixe uma armadilha explosiva intacta e salve antes da tentativa.",
+          "Atraia a criatura até perto dela; se ela não acionar o fio, ative você mesmo e recue para que a explosão a alcance.",
+          "Confira o troféu após o dano. Há relatos de diferenças na atribuição do dano entre tipos de armadilha."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "TrueAchievements — alternativas de ativação da armadilha",
+            "url": "https://www.trueachievements.com/forum/viewthread.aspx?tid=1474451"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Hurt the beast by triggering a trap.",
+        "videos": [
+          {
+            "title": "Trickster — demonstração com armadilha",
+            "channel": "Game Achiever",
+            "edition": "Amnesia: The Bunker · gravação 2023",
+            "note": "Abre no capítulo indicado pelo autor. Recursos e códigos podem variar na sua campanha.",
+            "url": "https://www.youtube.com/watch?v=DI5ddMLmkgY&t=2073s",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-24",
+        "name": "Saboteur",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/452CF91F30EF1CD8A4B00301D9315D42C9CA928F.PNG",
+        "category": "Experimentos",
+        "hard": false,
+        "tip": "",
+        "description": "Destrua uma porta com barril explosivo.",
+        "steps": [
+          "Posicione um barril vermelho junto de uma porta de madeira que possa ser destruída.",
+          "Afaste-se e atire no barril; confirme que a explosão rompeu a porta."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Blew up a door with a barrel."
+      },
+      {
+        "id": "psn-25",
+        "name": "Culinary Specialist",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/200E7A98E8FDD3C0D7D9110165B0F74B565108F5.PNG",
+        "category": "Experimentos",
+        "hard": false,
+        "tip": "",
+        "description": "Afaste ratos de um cadáver usando carne.",
+        "steps": [
+          "Localize um corpo com ratos e tenha carne no inventário.",
+          "Jogue a carne longe do cadáver e espere os ratos seguirem a isca."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Used meat to lure rats away from a corpse."
+      },
+      {
+        "id": "psn-26",
+        "name": "Arsonist",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/F452EBE20D81E613F7DF063B61E8FD934D94A9A1.PNG",
+        "category": "Experimentos",
+        "hard": false,
+        "tip": "",
+        "description": "Incendeie uma poça de combustível.",
+        "steps": [
+          "Derrame combustível em uma área livre, afastado da sua rota de fuga.",
+          "Use uma fonte de fogo adequada, mantendo distância quando a poça acender."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Lit up a fuel puddle."
+      },
+      {
+        "id": "psn-27",
+        "name": "Chemical Weapon Expert",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/7200C8E0C70259EEA80CE9A108E47D34D04431A7.PNG",
+        "category": "Experimentos",
+        "hard": false,
+        "tip": "",
+        "description": "Aplique gás na criatura.",
+        "steps": [
+          "Guarde uma granada de gás para uma tentativa preparada.",
+          "Solte o gás no caminho e atraia a criatura através da nuvem; recue para não respirar o gás junto dela."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Used gas on the beast."
+      },
+      {
+        "id": "psn-28",
+        "name": "Got It In One",
+        "type": "gold",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/0F716EEBC35C6FF0D0A63BF06EB38773F03FEEAE.PNG",
+        "category": "Campanha restrita",
+        "hard": true,
+        "tip": "",
+        "description": "Conclua sem realizar salvamento manual.",
+        "steps": [
+          "Comece uma campanha dedicada em Easy, depois de aprender a rota.",
+          "Não interaja com as lanternas de save em nenhuma área.",
+          "Avance somente pelos itens necessários e use os checkpoints automáticos que o jogo criar; eles são distintos da ação manual de salvar.",
+          "Uma morte pode custar grande parte do trajeto. Prefira uma tentativa preparada a experimentar a rota pela primeira vez.",
+          "Chegue ao final e confira o troféu. Não tente transformar um arquivo já salvo manualmente numa campanha sem saves."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PowerPyx — estrutura da platina e restrições de campanha",
+            "url": "https://www.powerpyx.com/amnesia-the-bunker-trophy-guide-roadmap/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Completed the game without saving."
+      },
+      {
+        "id": "psn-29",
+        "name": "Efficiency Expert",
+        "type": "gold",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/EDADEA172A68B0FF6E5CE518B8D99EB535785BEB.PNG",
+        "category": "Campanha restrita",
+        "hard": true,
+        "tip": "Manusear objetos físicos do cenário é diferente de descartar um item coletado. Planeje os slots de ferramentas e dos dois componentes da saída.",
+        "description": "Termine sem descartar nem guardar itens.",
+        "steps": [
+          "Comece uma campanha separada com o maior espaço de inventário permitido pela dificuldade escolhida.",
+          "Antes de pegar qualquer objeto, confira o espaço e a utilidade dele; deixe suprimentos opcionais no local original.",
+          "Não use o baú de armazenamento nem a opção de largar objetos do inventário.",
+          "Abra espaço consumindo ou usando itens, como combustível no gerador e cura quando cabível. Verifique a tela de ação antes de confirmar.",
+          "Conclua a campanha mantendo a restrição do início ao fim. Não combine esta tentativa com todos os colecionáveis."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Gami — inventário, prisioneiro e final",
+            "url": "https://www.gami.games/game/amnesia-the-bunker/trophy-guide"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Never dropped nor stored an item."
+      },
+      {
+        "id": "psn-30",
+        "name": "Tinkerer",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/9105116E59374D6984054CAA6B7ACF04E9310F2F.PNG",
+        "category": "Experimentos",
+        "hard": false,
+        "tip": "",
+        "description": "Desarme uma armadilha.",
+        "steps": [
+          "Obtenha o alicate e encontre um fio ainda intacto.",
+          "Aproxime-se sem atravessar o fio e use a ferramenta na interação de desarme."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Disarmed a trap."
+      },
+      {
+        "id": "psn-31",
+        "name": "Sentimentalist",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/AF8B366C39AA7AE06ABCF7C18AB13FF5ED2A94C2.PNG",
+        "category": "Exploração",
+        "hard": false,
+        "tip": "",
+        "description": "Mostre o coelho à criatura.",
+        "steps": [
+          "Depois de obter o brinquedo, espere a criatura aparecer em uma área com espaço de fuga.",
+          "Jogue o coelho perto dela e deixe que o reconheça; mantenha-se afastado."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Gamer Journalist — coelho e recuperação na capela",
+            "url": "https://gamerjournalist.com/where-to-find-the-rabbit-doll-in-amnesia-the-bunker/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Showed the beast the bunny."
+      },
+      {
+        "id": "psn-32",
+        "name": "Toy Fanatic",
+        "type": "silver",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/3AF5D520B7CF65375E36E965AD261EB06B45EAB3.PNG",
+        "category": "Exploração",
+        "hard": false,
+        "tip": "",
+        "description": "Recupere o coelho.",
+        "steps": [
+          "Depois de entregar o brinquedo à criatura, espere a retirada dela.",
+          "Volte ao ninho na capela e recupere o coelho. Guarde-o para facilitar o confronto final."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Gamer Journalist — coelho e recuperação na capela",
+            "url": "https://gamerjournalist.com/where-to-find-the-rabbit-doll-in-amnesia-the-bunker/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Re-acquired the rabbit doll."
+      },
+      {
+        "id": "psn-33",
+        "name": "Scarper",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/94CC689EDD96C6032747CB64B9E30FCCC65733E6.PNG",
+        "category": "Final",
+        "hard": false,
+        "tip": "",
+        "description": "Escape do bunker.",
+        "steps": [
+          "Depois de abrir a saída, atravesse o confronto e os obstáculos finais.",
+          "Alcance a passagem de fuga e deixe a conclusão ser registrada."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Escaped the bunker."
+      },
+      {
+        "id": "psn-34",
+        "name": "Roastmaster",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/D70CA41F5EA751033B16548CEF4A88B28F057627.PNG",
+        "category": "Experimentos",
+        "hard": false,
+        "tip": "",
+        "description": "Queime vários corpos.",
+        "steps": [
+          "Durante a campanha de exploração, marque no mapa os cadáveres já queimados.",
+          "Use fogo em corpos distintos até o desbloqueio; a referência comunitária fica por volta de 12, mas há relatos de variação no registro.",
+          "Não dependa só de cadáveres de ratos. Reabasteça com planejamento e mantenha um save anterior se o contador parecer inconsistente."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — ratos, corpos e objetivos de combate",
+            "url": "https://www.neoseeker.com/amnesia-the-bunker/Achievement_and_Trophy_Guide"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Burnt a lot of dead bodies."
+      },
+      {
+        "id": "psn-35",
+        "name": "Cleithrophobist",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/627A771FE1756CEE909F931298A3A962F39ADE11.PNG",
+        "category": "Exploração",
+        "hard": false,
+        "tip": "",
+        "description": "Abra todas as ventilações e corte todas as correntes.",
+        "steps": [
+          "Depois de ter chave inglesa e alicate, faça uma varredura por região.",
+          "Marque cada tampa removida e corrente cortada, inclusive acessos opcionais e já contornados por outro caminho.",
+          "Compare com os mapas de colecionáveis antes de detonar a saída. Uma passagem acessível não significa que sua tampa foi removida."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PowerPyx — mapas, armários e colecionáveis",
+            "url": "https://www.powerpyx.com/amnesia-the-bunker-collectible-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Opened every vent and cut every chain.",
+        "videos": [
+          {
+            "title": "Bunker: notas, bolsas, mapas, ventilações e correntes",
+            "channel": "Dapin Helper",
+            "edition": "The Bunker · Hard/Shell Shock",
+            "note": "Referência de exploração; dificuldade e distribuição de certos itens diferem da rota Easy do guia. Códigos pertencem à campanha gravada.",
+            "url": "https://www.youtube.com/watch?v=mEyNxhZSeMI",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-36",
+        "name": "Improviser",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/A39E6942CEC22EC9AD4A040DDA398E5192491FF9.PNG",
+        "category": "Experimentos",
+        "hard": false,
+        "tip": "",
+        "description": "Rompa uma porta com a espingarda.",
+        "steps": [
+          "Reserve cartuchos e escolha uma porta de madeira destrutível.",
+          "Dispare a curta distância, em posição segura, até abrir a passagem; porta metálica não serve."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Blew open a door with a shotgun."
+      },
+      {
+        "id": "psn-37",
+        "name": "Ratter",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/6CD60E93F6A8F37EC13FD0E369E51001E91D0204.PNG",
+        "category": "Experimentos",
+        "hard": false,
+        "tip": "",
+        "description": "Elimine um rato com a espingarda.",
+        "steps": [
+          "Localize um rato e tenha um cartucho reservado.",
+          "Aproxime a mira e faça um disparo que o elimine."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Blasted a rat with a shotgun."
+      },
+      {
+        "id": "psn-38",
+        "name": "Cut It Off",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/A6AFDFD39D229A2BF569B2BCDFFBD8484CC78A5A.PNG",
+        "category": "Experimentos",
+        "hard": false,
+        "tip": "Não fique colado à abertura: a criatura ainda pode alcançar você.",
+        "description": "Bloqueie a saída de uma toca da criatura.",
+        "steps": [
+          "Posicione um objeto pesado ou caixas de forma firme diante de um buraco da criatura.",
+          "Afaste-se e faça barulho para atraí-la àquela toca.",
+          "Espere uma tentativa de saída bloqueada. Se ela escolher outro buraco, reposicione o bloqueio e tente outra sala."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — ratos, corpos e objetivos de combate",
+            "url": "https://www.neoseeker.com/amnesia-the-bunker/Achievement_and_Trophy_Guide"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Blocked the beast's path out of a hole.",
+        "videos": [
+          {
+            "title": "Cut It Off — bloquear a abertura da criatura",
+            "channel": "Game Achiever",
+            "edition": "Amnesia: The Bunker · gravação 2023",
+            "note": "Abre no capítulo indicado pelo autor. Recursos e códigos podem variar na sua campanha.",
+            "url": "https://www.youtube.com/watch?v=DI5ddMLmkgY&t=2853s",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-39",
+        "name": "Extreme Ratter",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/D3F44FA0DFD46FB5F999AD7C25D1062DF9D16DA6.PNG",
+        "category": "Experimentos",
+        "hard": true,
+        "tip": "",
+        "description": "Elimine muitos ratos com uma granada.",
+        "steps": [
+          "Guarde uma granada explosiva e procure um grupo numeroso, idealmente cinco ou mais ratos junto de cadáveres.",
+          "Atraia-os para perto com carne se necessário e lance a granada no centro.",
+          "Repita a partir de um save anterior se o grupo se dispersar. A distribuição de corpos e ratos varia entre campanhas."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — ratos, corpos e objetivos de combate",
+            "url": "https://www.neoseeker.com/amnesia-the-bunker/Achievement_and_Trophy_Guide"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Blew up lots of rats with a single grenade.",
+        "videos": [
+          {
+            "title": "Extreme Ratter — concentrar os ratos para a explosão",
+            "channel": "Game Achiever",
+            "edition": "Amnesia: The Bunker · gravação 2023",
+            "note": "Abre no capítulo indicado pelo autor. Recursos e códigos podem variar na sua campanha.",
+            "url": "https://www.youtube.com/watch?v=DI5ddMLmkgY&t=2775s",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-40",
+        "name": "Got Introduced",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/EA4F71AC95143944A248FA2EDAD4FA954B1C06D0.PNG",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Sobreviva ao primeiro encontro ativo.",
+        "steps": [
+          "Depois da abertura, enfrente a primeira aproximação da criatura com uma rota de retirada preparada.",
+          "Use o revólver para afastá-la se necessário e permaneça vivo até a retirada."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — ratos, corpos e objetivos de combate",
+            "url": "https://www.neoseeker.com/amnesia-the-bunker/Achievement_and_Trophy_Guide"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Survived first encounter with the beast."
+      },
+      {
+        "id": "psn-41",
+        "name": "Shell Shocked",
+        "type": "bronze",
+        "image": "https://image.api.playstation.com/trophy/np/NPWR36053_00_00842F3E49B34DB4C9AB84E81A5889BB2E69A8B409/97C3D30D77051F8449F13994124820B997691D1B.PNG",
+        "category": "Experimentos",
+        "hard": false,
+        "tip": "",
+        "description": "Atire em uma visão dos túneis.",
+        "steps": [
+          "Nos túneis romanos, reserve munição para uma figura espectral.",
+          "Mire e dispare nela. Distinga essas visões do soldado real que carrega a espingarda."
+        ],
+        "references": [
+          {
+            "title": "PSN — 42 requisitos do grupo base",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Sirus Gaming — drenagem e túneis romanos",
+            "url": "https://sirusgaming.com/amnesia-the-bunker-roman-tunnels-walkthrough/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Shot at the visions in the tunnels."
+      }
+    ],
+    "source": "session-research",
+    "preview": false,
+    "officialList": true,
+    "authoredAt": "2026-12-29",
+    "generatedAt": "2026-12-29T18:55:40.685Z"
+  }
+}

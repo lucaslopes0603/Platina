@@ -1,0 +1,344 @@
+{
+  "game": {
+    "id": "psn-NPWR39259_00",
+    "title": "SONIC X SHADOW GENERATIONS",
+    "edition": "PS5 · jogo base",
+    "genre": "Plataforma",
+    "year": 2024,
+    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/7742345e-e86f-44ed-99b0-83b4dc869ffb.png",
+    "npCommunicationId": "NPWR39259_00",
+    "total": 41
+  },
+  "importedAt": "2026-12-29T05:29:44.510Z",
+  "origin": "PlayStation Network · public game trophy definitions",
+  "trophies": [
+    {
+      "trophyId": 0,
+      "trophyName": "All Trophies Collected!",
+      "trophyDetail": "Collect all Trophies.",
+      "trophyType": "platinum",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/deb29d1b-8b43-457c-abd4-e6d1eb292881.png"
+    },
+    {
+      "trophyId": 1,
+      "trophyName": "GREEN HILL Restored!",
+      "trophyDetail": "Restore the GREEN HILL Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/5d9f34d4-113e-40ba-85f4-c9981765bd25.png"
+    },
+    {
+      "trophyId": 2,
+      "trophyName": "CHEMICAL PLANT Restored!",
+      "trophyDetail": "Restore the CHEMICAL PLANT Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/426dc8e7-993c-4b78-bc6a-edd00911577e.png"
+    },
+    {
+      "trophyId": 3,
+      "trophyName": "SKY SANCTUARY Restored!",
+      "trophyDetail": "Restore the SKY SANCTUARY Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/b8fe2baa-2dfa-455e-b9da-1d58273cd401.png"
+    },
+    {
+      "trophyId": 4,
+      "trophyName": "SPEED HIGHWAY Restored!",
+      "trophyDetail": "Restore the SPEED HIGHWAY Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/1f6ef00d-ab71-4906-94f7-a08e3b10fa74.png"
+    },
+    {
+      "trophyId": 5,
+      "trophyName": "CITY ESCAPE Restored!",
+      "trophyDetail": "Restore the CITY ESCAPE Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/50a882d0-5a7b-4e50-ba62-8761b1435bd5.png"
+    },
+    {
+      "trophyId": 6,
+      "trophyName": "SEASIDE HILL Restored!",
+      "trophyDetail": "Restore the SEASIDE HILL Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/421e7e91-7cb8-4927-80bd-66279ba371ec.png"
+    },
+    {
+      "trophyId": 7,
+      "trophyName": "CRISIS CITY Restored!",
+      "trophyDetail": "Restore the CRISIS CITY Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/a26c003d-4844-42d2-9d02-7dad3cd2da27.png"
+    },
+    {
+      "trophyId": 8,
+      "trophyName": "ROOFTOP RUN Restored!",
+      "trophyDetail": "Restore the ROOFTOP RUN Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/baca864a-6307-4937-bbbb-d46dcd15f86a.png"
+    },
+    {
+      "trophyId": 9,
+      "trophyName": "PLANET WISP Restored!",
+      "trophyDetail": "Restore the PLANET WISP Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/c8a225a7-95db-4b3e-ad0b-6ec241e9ede4.png"
+    },
+    {
+      "trophyId": 10,
+      "trophyName": "Sunny Side Up",
+      "trophyDetail": "Defeat Death Egg Robot.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/265fd7df-c362-4378-8bb0-047523aa1ae9.png"
+    },
+    {
+      "trophyId": 11,
+      "trophyName": "Perfect Punisher",
+      "trophyDetail": "Defeat Perfect Chaos.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/ec53a763-a06a-481f-ae0c-06983883085b.png"
+    },
+    {
+      "trophyId": 12,
+      "trophyName": "Boom Boom Dragoon",
+      "trophyDetail": "Defeat Egg Dragoon.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/713cc079-22d4-4f33-b83b-1cce575d514a.png"
+    },
+    {
+      "trophyId": 13,
+      "trophyName": "Scrap Metal",
+      "trophyDetail": "Defeat Metal Sonic.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/4c6906c1-5dd6-477c-bfea-a59270e29860.png"
+    },
+    {
+      "trophyId": 14,
+      "trophyName": "Shadow Boxing",
+      "trophyDetail": "Defeat Shadow.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/3a026d47-5514-48e9-ad36-eb442c6090c2.png"
+    },
+    {
+      "trophyId": 15,
+      "trophyName": "Silver Got Served",
+      "trophyDetail": "Defeat Silver.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/5995debb-1676-408b-b2d4-d2fa544333d6.png"
+    },
+    {
+      "trophyId": 16,
+      "trophyName": "Treasure Hunter",
+      "trophyDetail": "Collect all the Chaos Emeralds.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/d474f75e-1e46-4642-a8a1-4267cc2b9b85.png"
+    },
+    {
+      "trophyId": 17,
+      "trophyName": "Sonic Generations: All Stages Cleared!",
+      "trophyDetail": "Clear Sonic Generations.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/d23d4844-4ff2-4ba9-9ee3-18db9e88165f.png"
+    },
+    {
+      "trophyId": 18,
+      "trophyName": "Can't Touch This",
+      "trophyDetail": "Take no damage from the final boss and clear the stage in Sonic Generations.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/0386b4a6-430e-440a-a6a2-2e002c584997.png"
+    },
+    {
+      "trophyId": 19,
+      "trophyName": "Big Bang",
+      "trophyDetail": "Get Rank S in all Acts in Sonic Generations.",
+      "trophyType": "gold",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/8e4251d7-93ba-4204-8475-f2b02b8fa64f.png"
+    },
+    {
+      "trophyId": 20,
+      "trophyName": "Sonic Generations: Mission Accomplished!",
+      "trophyDetail": "Clear all the Challenge Acts in Sonic Generations.",
+      "trophyType": "gold",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/fac914c8-11cb-4bc2-983d-dc1c182a812f.png"
+    },
+    {
+      "trophyId": 21,
+      "trophyName": "Mad Skillz",
+      "trophyDetail": "Get all Skills.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/01e4f792-bbf8-4394-98dd-322fc1152e2c.png"
+    },
+    {
+      "trophyId": 22,
+      "trophyName": "Rescue Professional",
+      "trophyDetail": "Rescue all Chao.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/94d61ffe-3f01-4ccc-9814-17dc2158139c.png"
+    },
+    {
+      "trophyId": 23,
+      "trophyName": "Red Ring Collector",
+      "trophyDetail": "Get all Red Star Rings.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/74e2d394-e82f-46fd-beac-db6fe28f0b35.png"
+    },
+    {
+      "trophyId": 24,
+      "trophyName": "Sonic Generations: (Hedge)Hogging It All Up!",
+      "trophyDetail": "Get all collectibles in Sonic Generations.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/173f809c-04de-4e37-9344-58955fe142f3.png"
+    },
+    {
+      "trophyId": 25,
+      "trophyName": "SPACE COLONY ARK Restored!",
+      "trophyDetail": "Restore the SPACE COLONY ARK Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/90952116-eaa9-46a7-b272-d57483429fe6.png"
+    },
+    {
+      "trophyId": 26,
+      "trophyName": "RAIL CANYON Restored!",
+      "trophyDetail": "Restore the RAIL CANYON Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/0850e782-06b9-45c4-b9cb-a4467fead3f8.png"
+    },
+    {
+      "trophyId": 27,
+      "trophyName": "KINGDOM VALLEY Restored!",
+      "trophyDetail": "Restore the KINGDOM VALLEY Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/9b4f480c-fab3-4e84-8dd2-fb8e30e7b50a.png"
+    },
+    {
+      "trophyId": 28,
+      "trophyName": "SUNSET HEIGHTS Restored!",
+      "trophyDetail": "Restore the SUNSET HEIGHTS Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/aaf8bc67-e478-4fd1-96d8-4c589028ccc4.png"
+    },
+    {
+      "trophyId": 29,
+      "trophyName": "CHAOS ISLAND Restored!",
+      "trophyDetail": "Restore the CHAOS ISLAND Stage Gate.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/ca2985b7-1e10-4d04-bdb7-b98ef5fdb5df.png"
+    },
+    {
+      "trophyId": 30,
+      "trophyName": "RADICAL HIGHWAY Act 2 Cleared!",
+      "trophyDetail": "Clear RADICAL HIGHWAY Act 2.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/2f99fbda-a338-45a9-ac9f-1f6d1bb53ce5.png"
+    },
+    {
+      "trophyId": 31,
+      "trophyName": "Vanquished Biolizard",
+      "trophyDetail": "Defeat Biolizard.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/a9e789ba-b18e-4382-91e0-15c4499f2094.png"
+    },
+    {
+      "trophyId": 32,
+      "trophyName": "Vanquished Metal Overlord",
+      "trophyDetail": "Defeat Metal Overlord.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/3eb8cb48-411b-4fa5-ad48-cc508ddc495f.png"
+    },
+    {
+      "trophyId": 33,
+      "trophyName": "Vanquished Mephiles",
+      "trophyDetail": "Defeat Mephiles.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/eedf94f2-fc77-4bcd-a4b5-a4b4805821e4.png"
+    },
+    {
+      "trophyId": 34,
+      "trophyName": "Shadow Generations: All Stages Cleared!",
+      "trophyDetail": "Clear Shadow Generations.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/25dd8a1d-4fd0-45f6-a89e-4056eed234fb.png"
+    },
+    {
+      "trophyId": 35,
+      "trophyName": "Untouchable",
+      "trophyDetail": "Take no damage from the final boss and clear the stage in Shadow Generations.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/ca6abe12-95e4-4326-912d-a800ef0d0ab0.png"
+    },
+    {
+      "trophyId": 36,
+      "trophyName": "Ultimate Life Form",
+      "trophyDetail": "Get Rank S in all Acts in Shadow Generations.",
+      "trophyType": "gold",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/de9c314a-5224-48e9-a2aa-ce800706c523.png"
+    },
+    {
+      "trophyId": 37,
+      "trophyName": "Shadow Generations: Mission Accomplished!",
+      "trophyDetail": "Clear all the Challenge Acts in Shadow Generations.",
+      "trophyType": "gold",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/e151a85a-b09d-4ba2-b848-0be3999fff49.png"
+    },
+    {
+      "trophyId": 38,
+      "trophyName": "Rocket has been completed...?",
+      "trophyDetail": "Deliver all the rocket parts to Orbot and Cubot.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/9e5374b9-ca10-4caf-9de0-d5c79b4cca8f.png"
+    },
+    {
+      "trophyId": 39,
+      "trophyName": "All Collection Boxes Collected!",
+      "trophyDetail": "Open all Collection Boxes in White Space.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/b904be26-4ad7-4ee4-b673-e03fa80d854b.png"
+    },
+    {
+      "trophyId": 40,
+      "trophyName": "Shadow Generations: (Hedge)Hogging It All Up!",
+      "trophyDetail": "Get all collectibles in Shadow Generations.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39259_00/8b86a965-90d9-40b6-b1d2-6bdbbc795d07.png"
+    }
+  ]
+}

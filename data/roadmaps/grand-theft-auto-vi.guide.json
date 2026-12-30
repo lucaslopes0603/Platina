@@ -1,0 +1,1723 @@
+{
+  "game": {
+    "id": "psn-NPWR21085_00",
+    "title": "Grand Theft Auto VI",
+    "edition": "PS5 · jogo base",
+    "genre": "Ação · Mundo aberto",
+    "year": 2026,
+    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
+    "npCommunicationId": "NPWR21085_00",
+    "total": 55,
+    "difficulty": 5,
+    "hours": "180–250+"
+  },
+  "roadmap": {
+    "game": {
+      "genre": "Ação · Mundo aberto",
+      "year": 2026
+    },
+    "difficulty": 5,
+    "hours": "180–250+",
+    "playthroughs": 1,
+    "summary": "Jogue a campanha com saves em rodízio e reúna registros enquanto explora. Depois use o checklist de 100% do próprio jogo para planejar a longa limpeza por região. Termine com as condições específicas que não vierem naturalmente, preservando a mesma campanha para os contadores.",
+    "warning": "Lista base PS5 consultada na PSN em 29/12/2026. Guias públicos recentes ainda estão em atualização. Há divergências e relatos de travamento em contadores, especialmente Personal Best, Actions Speak Louder e eventos sobrenaturais; as estratégias correspondentes indicam esses limites. Não há garantia de desbloqueio por patch. Estimativas editoriais, sem validação de uma campanha completa nesta sessão. Não use cheats durante a busca de troféus.",
+    "missable": "A pesquisa não identificou troféu permanentemente perdível, mas conteúdo temporário, bugs e registros divergentes justificam saves antes de cada capítulo e das tentativas específicas.",
+    "phases": [
+      {
+        "title": "Campanha com registros organizados",
+        "time": "60–80 h",
+        "description": "Avance pela história e mantenha saves separados. Registre novidades encontradas no caminho sem interromper a campanha para limpar cada coleção.",
+        "tasks": [
+          "Concluir os capítulos e missões principais",
+          "Registrar veículos e novidades do mundo",
+          "Acompanhar contatos e guardar saves antes de mudanças de capítulo"
+        ]
+      },
+      {
+        "title": "Personagens, ferramentas e exploração",
+        "time": "25–40 h",
+        "description": "Revele o mapa e feche cadeias de personagens. Muitos trabalhos rendem ferramentas, dinheiro e acesso aos objetivos restantes.",
+        "tasks": [
+          "Terminar Andy, Billy, Kenton, Randy e Tyrone",
+          "Concluir oito linhas de desconhecidos",
+          "Preparar garagens, ferramentas de roubo e treinos em dupla"
+        ]
+      },
+      {
+        "title": "Longa rota de 100%",
+        "time": "80–120 h",
+        "description": "Concentre-se nos contadores internos por região. Um troféu intermediário não significa que a categoria inteira está resolvida para 100%.",
+        "tasks": [
+          "Concluir crimes, coleções, atividades e descobertas do checklist",
+          "Resolver ouros nos estandes e provas de drone",
+          "Revisar acrobacias, corridas e desafios além dos mínimos individuais"
+        ]
+      },
+      {
+        "title": "Objetivos específicos e revisão PSN",
+        "time": "10–20 h ou mais se houver falhas",
+        "description": "Faça as tentativas de condição única com saves prévios. Nos contadores problemáticos, preserve evidência e o arquivo em vez de começar tudo de novo sem diagnóstico.",
+        "tasks": [
+          "Resolver furtividade, aeroporto, showroom, boliche e eventos",
+          "Conferir força simultânea e ações de perfil com as ressalvas",
+          "Comparar os 54 requisitos com a lista PSN antes da platina"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "PSN — 55 definições e ícones do grupo base PS5",
+        "url": "https://www.playstation.com/"
+      },
+      {
+        "title": "Push Square — roadmap em atualização, consultado em 29/12/2026",
+        "url": "https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap"
+      },
+      {
+        "title": "Push Square — requisitos de 100% (página em atualização)",
+        "url": "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist"
+      },
+      {
+        "title": "GTAHowTo — acrobacias, drones e exploração",
+        "url": "https://gtahowto.com/gta6/how-to-get-the-cunning-stunts-top-fun-and-goodtime-state-trophies-in-gta-6"
+      },
+      {
+        "title": "PowerPyx — condições e diferenças entre contadores",
+        "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+      },
+      {
+        "title": "PlayStationTrophies — estandes, joalherias e cofres",
+        "url": "https://www.playstationtrophies.org/game/grand-theft-auto-6/print-guide/"
+      },
+      {
+        "title": "Relato de platina — dicas de precisão nos estandes (comunitário)",
+        "url": "https://www.reddit.com/r/Trophies/comments/1yqjdj0/gta_vi_110_after_around_270_hours_i_finally_got/"
+      },
+      {
+        "title": "PlayStationTrophies — sequência de Andy",
+        "url": "https://www.playstationtrophies.org/game/grand-theft-auto-6/trophy/road-to-rehabilitation.html"
+      },
+      {
+        "title": "Push Square — tesouros e descobertas submarinas",
+        "url": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures"
+      },
+      {
+        "title": "Push Square — lista e localizações de carros de Randy",
+        "url": "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations"
+      },
+      {
+        "title": "Push Square — laboratórios Kitty Litter e missão final",
+        "url": "https://www.pushsquare.com/guides/gta-6-kitty-litter-lab-locations"
+      },
+      {
+        "title": "Push Square — mapas de meditação, ainda parciais",
+        "url": "https://www.pushsquare.com/guides/gta-6-meditation-locations"
+      },
+      {
+        "title": "Push Square — acesso ao avião no VCIA",
+        "url": "https://www.pushsquare.com/guides/gta-6-catch-me-if-you-can-trophy-walkthrough"
+      },
+      {
+        "title": "XboxAchievements — tanque e referências aos jogos anteriores",
+        "url": "https://www.xboxachievements.com/game/grand-theft-auto-6/guide"
+      },
+      {
+        "title": "Referência visual externa — Capital Offense, localização da Banshee",
+        "url": "https://www.youtube.com/watch?v=tsWwtBxLY5g"
+      },
+      {
+        "title": "Push Square — os três objetos de Kingpin Bowling",
+        "url": "https://www.pushsquare.com/guides/gta-6-lets-go-bowling-trophy-walkthrough"
+      },
+      {
+        "title": "Xboxygen — Strength simultânea e janela de treino",
+        "url": "https://www.xboxygen.com/en/news-en/379868-gta-6-personal-best-achievement-trophy-guide"
+      },
+      {
+        "title": "Relatos — Personal Best pode não registrar em todas as condições",
+        "url": "https://www.reddit.com/r/Trophies/comments/1y7r50w/grand_theft_auto_vi_is_anyone_having_issues_with/"
+      },
+      {
+        "title": "Mobalytics — Actions Speak Louder e ações do perfil",
+        "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-actions-speak-louder-trophy"
+      },
+      {
+        "title": "Relatos — contador de Actions Speak Louder e recarga de saves",
+        "url": "https://www.reddit.com/r/Trophies/comments/1yswntl/gta6_trophy_for_actions_speak_louder_is_stuck_on/"
+      },
+      {
+        "title": "Insider Gaming — retorno à loja do prólogo com Lucia",
+        "url": "https://insider-gaming.com/bad-luck-i-guess-gta-6-trophy/"
+      },
+      {
+        "title": "Referência visual externa — fugir a pé em Bad Luck, I Guess",
+        "url": "https://www.youtube.com/watch?v=N5chdGZVzGQ"
+      },
+      {
+        "title": "BossRush — encontro noturno perto de Starlet Motel",
+        "url": "https://bossrush.net/2026/11/how-to-unlock-the-truth-is-out-there-trophy-achievement-in-gta-vi/"
+      },
+      {
+        "title": "Relatos — desbloqueios inesperados do troféu sobrenatural",
+        "url": "https://www.reddit.com/r/GTA6/comments/1ykmfsi/question_about_random_the_truth_is_out_there/"
+      },
+      {
+        "title": "VGC — dez ataques corpo a corpo a partir de veículo",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-ten-pin-trophy-achievement-guide/"
+      }
+    ],
+    "trophies": [
+      {
+        "id": "psn-0",
+        "name": "Vice Got a Price!",
+        "type": "platinum",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/de0e005c-dcd4-4d92-b561-600f04880c7b.png",
+        "category": "Platina",
+        "hard": false,
+        "tip": "",
+        "description": "Conquiste os outros 54 troféus do jogo base.",
+        "steps": [
+          "Complete a campanha e acompanhe a lista de 100% dentro do jogo.",
+          "Conclua os objetivos específicos restantes desta lista. A platina base não exige um conjunto de troféus de GTA V ou GTA Online."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Congratulations! You're a Leonida Legend."
+      },
+      {
+        "id": "psn-1",
+        "name": "Just Like Paradise",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/54be3243-2d20-4b5c-8c26-f4208c365aee.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua Gone Fishing.",
+        "steps": [
+          "Avance nas missões principais até Gone Fishing; acompanhe o marcador e os objetivos ativos.",
+          "Antes de iniciar uma missão longa, mantenha um save manual separado para retomar caso um registro falhe.",
+          "Termine todos os objetivos e espere o encerramento da missão ou capítulo ser registrado. Não procure repetir uma atividade livre com nome parecido."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete Gone Fishing."
+      },
+      {
+        "id": "psn-2",
+        "name": "Paradise Lost",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/99df9de1-dd5c-4110-95da-7e1cba86f23a.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua o capítulo 1.",
+        "steps": [
+          "Avance nas missões principais até o capítulo 1; acompanhe o marcador e os objetivos ativos.",
+          "Antes de iniciar uma missão longa, mantenha um save manual separado para retomar caso um registro falhe.",
+          "Termine todos os objetivos e espere o encerramento da missão ou capítulo ser registrado. Não procure repetir uma atividade livre com nome parecido."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete Chapter 1."
+      },
+      {
+        "id": "psn-3",
+        "name": "T**s Ass Drug Money",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/8a7c5bc6-16e0-46b9-97b8-873fb4663540.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua o capítulo 2.",
+        "steps": [
+          "Avance nas missões principais até o capítulo 2; acompanhe o marcador e os objetivos ativos.",
+          "Antes de iniciar uma missão longa, mantenha um save manual separado para retomar caso um registro falhe.",
+          "Termine todos os objetivos e espere o encerramento da missão ou capítulo ser registrado. Não procure repetir uma atividade livre com nome parecido."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete Chapter 2."
+      },
+      {
+        "id": "psn-4",
+        "name": "Vice City, Baby!",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ff991ba9-8ecc-4630-9dee-51f95cbfd749.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua o capítulo 3.",
+        "steps": [
+          "Avance nas missões principais até o capítulo 3; acompanhe o marcador e os objetivos ativos.",
+          "Antes de iniciar uma missão longa, mantenha um save manual separado para retomar caso um registro falhe.",
+          "Termine todos os objetivos e espere o encerramento da missão ou capítulo ser registrado. Não procure repetir uma atividade livre com nome parecido."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete Chapter 3."
+      },
+      {
+        "id": "psn-5",
+        "name": "Top Of The World, Ma",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/161467e5-748f-4cff-8b18-f2095d7e5d63.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua o capítulo 4.",
+        "steps": [
+          "Avance nas missões principais até o capítulo 4; acompanhe o marcador e os objetivos ativos.",
+          "Antes de iniciar uma missão longa, mantenha um save manual separado para retomar caso um registro falhe.",
+          "Termine todos os objetivos e espere o encerramento da missão ou capítulo ser registrado. Não procure repetir uma atividade livre com nome parecido."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete Chapter 4."
+      },
+      {
+        "id": "psn-6",
+        "name": "You Gotta Know When to Get Off",
+        "type": "gold",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/6dede859-6f77-4069-8a29-2587eaf584c1.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua a missão final.",
+        "steps": [
+          "Avance nas missões principais até a missão final; acompanhe o marcador e os objetivos ativos.",
+          "Antes de iniciar uma missão longa, mantenha um save manual separado para retomar caso um registro falhe.",
+          "Termine todos os objetivos e espere o encerramento da missão ou capítulo ser registrado. Não procure repetir uma atividade livre com nome parecido."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete the final mission."
+      },
+      {
+        "id": "psn-7",
+        "name": "Trust",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c66389f7-9630-4b18-853a-05a51b28d9a0.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua Breakfast Run.",
+        "steps": [
+          "Avance nas missões principais até Breakfast Run; acompanhe o marcador e os objetivos ativos.",
+          "Antes de iniciar uma missão longa, mantenha um save manual separado para retomar caso um registro falhe.",
+          "Termine todos os objetivos e espere o encerramento da missão ou capítulo ser registrado. Não procure repetir uma atividade livre com nome parecido."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete Breakfast Run."
+      },
+      {
+        "id": "psn-8",
+        "name": "Break the Bank",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/03d8a09b-83e9-4c51-b292-d7022d5fa456.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua The Cartel Heist.",
+        "steps": [
+          "Avance nas missões principais até The Cartel Heist; acompanhe o marcador e os objetivos ativos.",
+          "Antes de iniciar uma missão longa, mantenha um save manual separado para retomar caso um registro falhe.",
+          "Termine todos os objetivos e espere o encerramento da missão ou capítulo ser registrado. Não procure repetir uma atividade livre com nome parecido."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete The Cartel Heist."
+      },
+      {
+        "id": "psn-9",
+        "name": "Family Matters",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/658cea7a-5306-475a-b4f2-00997433dbc5.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua Child’s Play.",
+        "steps": [
+          "Avance nas missões principais até Child’s Play; acompanhe o marcador e os objetivos ativos.",
+          "Antes de iniciar uma missão longa, mantenha um save manual separado para retomar caso um registro falhe.",
+          "Termine todos os objetivos e espere o encerramento da missão ou capítulo ser registrado. Não procure repetir uma atividade livre com nome parecido."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete Child's Play."
+      },
+      {
+        "id": "psn-10",
+        "name": "DWNFALL",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/431aec66-bb6b-467f-928e-b1caef6c7a22.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua Headliners.",
+        "steps": [
+          "Avance nas missões principais até Headliners; acompanhe o marcador e os objetivos ativos.",
+          "Antes de iniciar uma missão longa, mantenha um save manual separado para retomar caso um registro falhe.",
+          "Termine todos os objetivos e espere o encerramento da missão ou capítulo ser registrado. Não procure repetir uma atividade livre com nome parecido."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete Headliners."
+      },
+      {
+        "id": "psn-11",
+        "name": "Hi-Jacked",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/d67049c9-f902-4952-9faa-638de723e72f.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua VCIA Takedown.",
+        "steps": [
+          "Avance nas missões principais até VCIA Takedown; acompanhe o marcador e os objetivos ativos.",
+          "Antes de iniciar uma missão longa, mantenha um save manual separado para retomar caso um registro falhe.",
+          "Termine todos os objetivos e espere o encerramento da missão ou capítulo ser registrado. Não procure repetir uma atividade livre com nome parecido."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete VCIA Takedown."
+      },
+      {
+        "id": "psn-12",
+        "name": "Snow Storm",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/21283e54-1eb9-4576-88cc-c646047e8148.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua Operation Savage Glory.",
+        "steps": [
+          "Avance nas missões principais até Operation Savage Glory; acompanhe o marcador e os objetivos ativos.",
+          "Antes de iniciar uma missão longa, mantenha um save manual separado para retomar caso um registro falhe.",
+          "Termine todos os objetivos e espere o encerramento da missão ou capítulo ser registrado. Não procure repetir uma atividade livre com nome parecido."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete Operation Savage Glory."
+      },
+      {
+        "id": "psn-13",
+        "name": "A Long Road",
+        "type": "gold",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/de7fdd32-185d-4664-b82d-046055ceadad.png",
+        "category": "Conclusão",
+        "hard": true,
+        "tip": "Os ícones deste guia vêm da PSN. A referência externa tem mapas e listas amplas; este resumo não substitui a conferência de cada entrada do checklist.",
+        "description": "Complete o checklist interno de 100%.",
+        "steps": [
+          "Conclua a história para abrir a tela completa de 100% e use-a como referência da sua versão.",
+          "Separe as pendências em história/tarefas, crimes, atividades, coleções e descobertas. Registre os contadores que ainda faltam.",
+          "A meta de 100% é maior que vários troféus individuais: por exemplo, o checklist pesquisado pede 300 acrobacias, 30 corridas únicas e 70 desafios, enquanto seus troféus pedem 250, 20 e 50.",
+          "Revise também operações, trabalhos de banco, entregas, coleções, animais e veículos. Faça um bloco por região e confira o incremento após cada sessão.",
+          "As fontes ainda estão em atualização. Se um total divergir, prevalece o checklist do jogo; não descarte o save porque um guia externo apresenta outro número."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Push Square — requisitos de 100% (página em atualização)",
+            "url": "https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Attain 100% Completion."
+      },
+      {
+        "id": "psn-14",
+        "name": "Cunning Stunts",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/62396ecb-8d4c-4d9a-9827-9854f4286afc.png",
+        "category": "Atividades",
+        "hard": true,
+        "tip": "",
+        "description": "Registre 250 acrobacias concluídas.",
+        "steps": [
+          "Varra o mapa por saltos, passagens sob pontes, voos de faca e saltos de base.",
+          "Escolha um grupo, conclua objetivos novos e confira o contador; repetir o mesmo ponto não substitui novas conclusões.",
+          "Use uma aeronave para agrupar passagens sob pontes e revelar o mapa, preservando combustível.",
+          "Continue até 250, lembrando que a busca de 100% exige uma quantidade superior."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GTAHowTo — acrobacias, drones e exploração",
+            "url": "https://gtahowto.com/gta6/how-to-get-the-cunning-stunts-top-fun-and-goodtime-state-trophies-in-gta-6"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Complete 250 Stunts."
+      },
+      {
+        "id": "psn-15",
+        "name": "Master of None",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/7f18a188-8397-4151-bd34-6807ee9b9a49.png",
+        "category": "Atividades",
+        "hard": false,
+        "tip": "",
+        "description": "Experimente todos os tipos de atividade.",
+        "steps": [
+          "No painel de atividades, revise pesca, caça, golfe, tiro, sinuca, basquete, videogame, corrida e acrobacias.",
+          "Faça uma sessão válida de cada tipo; nas acrobacias, experimente os diferentes formatos em vez de repetir só saltos de carro.",
+          "Depois, consulte os contadores para localizar a categoria ainda zerada."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PowerPyx — condições e diferenças entre contadores",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Try each type of activity once."
+      },
+      {
+        "id": "psn-16",
+        "name": "The Shootist",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/e7a9f140-419e-4f11-8037-d193ebc6f988.png",
+        "category": "Precisão",
+        "hard": true,
+        "tip": "",
+        "description": "Ganhe ouro em todos os desafios de tiro.",
+        "steps": [
+          "Abra a lista dos estandes descobertos e faça uma planilha de medalhas por percurso e dificuldade.",
+          "Treine uma rodada para aprender a ordem dos alvos e depois busque pontuação e precisão.",
+          "Use Focus nas sequências que mais custam tempo; nos alvos resistentes, observe se tiros adicionais antes da finalização aumentam a pontuação.",
+          "Confira todos os ouros. A referência atual aponta 42 medalhas; valide o total na sua lista e não apenas a pontuação de um único estande."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — estandes, joalherias e cofres",
+            "url": "https://www.playstationtrophies.org/game/grand-theft-auto-6/print-guide/"
+          },
+          {
+            "title": "Relato de platina — dicas de precisão nos estandes (comunitário)",
+            "url": "https://www.reddit.com/r/Trophies/comments/1yqjdj0/gta_vi_110_after_around_270_hours_i_finally_got/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Earn a gold medal in all Shooting Range challenges.",
+        "videos": [
+          {
+            "title": "The Shootist — ouros nos desafios de tiro",
+            "channel": "HarryNinetyFour",
+            "edition": "GTA VI · gravação dezembro/2026",
+            "note": "Use os capítulos por percurso e dificuldade. O contador da versão instalada prevalece.",
+            "url": "https://www.youtube.com/watch?v=R4vmjPSuMBw",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-17",
+        "name": "Top Fun",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/2f17baa8-64de-4be7-976f-cfedda9c012b.png",
+        "category": "Atividades",
+        "hard": true,
+        "tip": "",
+        "description": "Vença uma corrida Top Fun em cada local.",
+        "steps": [
+          "Use o filtro de atividades para localizar os pontos de drone já revelados.",
+          "Faça uma volta completa para aprender curvas e alturas antes de reiniciar por tempo.",
+          "Conclua uma vitória em cada local e marque o ponto no seu controle de progresso.",
+          "Não confunda esta condição com completar todas as provas de drone do checklist de 100%."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GTAHowTo — acrobacias, drones e exploração",
+            "url": "https://gtahowto.com/gta6/how-to-get-the-cunning-stunts-top-fun-and-goodtime-state-trophies-in-gta-6"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Win a Top Fun Drone Race at every location.",
+        "videos": [
+          {
+            "title": "Top Fun — circuitos e rotas dos drones",
+            "channel": "Guia do ED",
+            "edition": "GTA VI · gravação dezembro/2026",
+            "note": "O vídeo também cobre provas para 100%. A condição deste troféu é vencer em cada local; confira a diferença no texto.",
+            "url": "https://www.youtube.com/watch?v=BD-IhOcQKoM",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-18",
+        "name": "Earn Cash, Not Kudos",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/61e3e28a-a4a4-4f0a-8b1e-3aaea39cb1e5.png",
+        "category": "Atividades",
+        "hard": false,
+        "tip": "",
+        "description": "Vença 20 corridas diferentes.",
+        "steps": [
+          "Escolha corridas novas no mapa e use um veículo apropriado à classe.",
+          "Anote cada vitória por local/prova e siga para outra.",
+          "Confira o total de vitórias únicas. Repetir vinte vezes a mesma corrida não resolve."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Win 20 different races."
+      },
+      {
+        "id": "psn-19",
+        "name": "Baited My Tackle",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/4bed4178-e7ac-4869-a449-6f419742bbb3.png",
+        "category": "Atividades",
+        "hard": false,
+        "tip": "",
+        "description": "Vença o desafio de pesca de Cal.",
+        "steps": [
+          "Avance até Cal enviar seu pedido e visite o ponto de pesca marcado.",
+          "Use uma embarcação com equipamento de pesca e procure o peixe dentro da área.",
+          "A referência pesquisada indica peixe-papagaio acima de 2 kg; confira espécie e peso no pedido ativo antes de entregar."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — estandes, joalherias e cofres",
+            "url": "https://www.playstationtrophies.org/game/grand-theft-auto-6/print-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Beat Cal in a fishing challenge."
+      },
+      {
+        "id": "psn-20",
+        "name": "Stick Fiddler",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a148f895-6b7b-4dfe-b069-4cfd8d5ef691.png",
+        "category": "Atividades",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua um videogame interno.",
+        "steps": [
+          "Escolha um dos jogos na televisão de casa ou num gabinete de fliperama acessível.",
+          "Termine todos os níveis de um mesmo jogo; apenas iniciar uma partida não é concluir.",
+          "Se a casa estiver indisponível durante a história, use outro ponto acessível ou retorne mais tarde."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PowerPyx — condições e diferenças entre contadores",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Complete an arcade game."
+      },
+      {
+        "id": "psn-21",
+        "name": "Road to Rehabilitation",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/86b0f78a-eec4-42e5-ae4f-fec8b4dba740.png",
+        "category": "Personagens",
+        "hard": false,
+        "tip": "",
+        "description": "Termine a sequência de Andy.",
+        "steps": [
+          "No capítulo 3, jogue com Lucia e acompanhe a ligação e o endereço enviados por Andy.",
+          "Faça Climbing the Cellerichain, Pay the Cellerica Fee, Peach! e Read the Label conforme forem liberadas.",
+          "Conclua Puff Puff Pass para fechar a sequência. Se uma missão não aparecer, avance na história e confira mensagens antes de procurar outro personagem."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — sequência de Andy",
+            "url": "https://www.playstationtrophies.org/game/grand-theft-auto-6/trophy/road-to-rehabilitation.html"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete the final mission for Andy."
+      },
+      {
+        "id": "psn-22",
+        "name": "This Was No Boat Accident",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c7e9d4cc-6ff9-4aee-a430-a2e70f170c30.png",
+        "category": "Personagens",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua a missão final de Kenton.",
+        "steps": [
+          "Aceite os trabalhos de Kenton e use barco e equipamento de mergulho para os locais de tesouro.",
+          "Complete os conjuntos pedidos e entregue os achados. Consulte a referência de mapas para revisar descobertas submarinas.",
+          "Quando Maritime Disputes aparecer, conclua essa missão final e confira o troféu."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Push Square — tesouros e descobertas submarinas",
+            "url": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete the final mission for Kenton."
+      },
+      {
+        "id": "psn-23",
+        "name": "The Lone Rider",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/9d79a070-318f-454e-8aee-e46731ed080c.png",
+        "category": "Personagens",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua a sequência de Billy.",
+        "steps": [
+          "Acompanhe os contatos de Billy e seus marcadores, mantendo um save antes de cada avanço.",
+          "Resolva a linha até Hometown Heroes e termine a missão.",
+          "Se estiver indisponível, prossiga na campanha e revise os contatos depois; não reinicie o jogo apenas por ausência temporária."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Push Square — roadmap em atualização, consultado em 29/12/2026",
+            "url": "https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete the final mission for Billy."
+      },
+      {
+        "id": "psn-24",
+        "name": "Strangers & Freaks",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/063b5bdd-6b3e-4fc7-877e-928b613ad604.png",
+        "category": "Personagens",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua oito linhas de desconhecidos.",
+        "steps": [
+          "Identifique personagens com cadeias de missões próprias.",
+          "Finalize oito cadeias inteiras, anotando o último trabalho de cada personagem.",
+          "O contador é de linhas concluídas: oito missões da mesma pessoa não equivalem a oito cadeias."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Complete 8 mission strands for strangers across the state of Leonida."
+      },
+      {
+        "id": "psn-25",
+        "name": "Supply & Demand",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/616e2cba-70c9-469d-b546-6209f16a0ef4.png",
+        "category": "Personagens",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua os trabalhos de Randy.",
+        "steps": [
+          "No capítulo 3, acompanhe os pedidos de carros e a lista de Randy no menu de roubos.",
+          "Entregue os modelos ainda pedidos e use as missões de localização garantida quando disponíveis.",
+          "Depois de completar a lista e os trabalhos que ela abre, finalize Delivery Day.",
+          "Use a referência para os modelos e mapas. Não presuma que entregar repetidamente o mesmo carro conclui a coleção."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Push Square — lista e localizações de carros de Randy",
+            "url": "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete the final mission for Randy."
+      },
+      {
+        "id": "psn-26",
+        "name": "Spin On This!",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/46a62795-acb3-4b2d-b69a-5daae13359ca.png",
+        "category": "Personagens",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua a missão final de Tyrone.",
+        "steps": [
+          "Como Jason, procure os laboratórios de Take Out Kitty Litter e destrua seus equipamentos.",
+          "Inspecione os locais procurando o recibo que liga Rocky Chavez à operação.",
+          "Após o contato, vá sozinho ao encontro de Jason em Jennie’s Diner e siga o trabalho final no motel/laboratório.",
+          "Termine a missão e confirme o troféu; destruir um laboratório isolado não encerra a sequência."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Push Square — laboratórios Kitty Litter e missão final",
+            "url": "https://www.pushsquare.com/guides/gta-6-kitty-litter-lab-locations"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Complete the final mission for Tyrone."
+      },
+      {
+        "id": "psn-27",
+        "name": "Positive Mental Attitude",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/10fbcb5a-2a2f-4609-8943-e8797dd9c512.png",
+        "category": "Exploração",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua as meditações exigidas.",
+        "steps": [
+          "Procure os ícones de meditação e conclua a animação, sem sair imediatamente da interação.",
+          "Confira o registro por personagem: alguns lugares têm meditações separadas para Jason e Lucia.",
+          "A fonte de locais ainda é parcial e diverge na contagem de pontos físicos. Use o contador interno e revise os dois protagonistas.",
+          "A meditação opcional de apresentação na casa do capítulo 1 não é apontada como obrigatória pela referência cruzada."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Push Square — mapas de meditação, ainda parciais",
+            "url": "https://www.pushsquare.com/guides/gta-6-meditation-locations"
+          },
+          {
+            "title": "PowerPyx — condições e diferenças entre contadores",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Meditate at every spot across Leonida."
+      },
+      {
+        "id": "psn-28",
+        "name": "Fair Game",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/4e1a44fb-0e3b-4446-8690-a19b19df3488.png",
+        "category": "Personagens",
+        "hard": false,
+        "tip": "",
+        "description": "Cace um animal único para Bret.",
+        "steps": [
+          "Como Jason, inicie os trabalhos de Bret e acompanhe as pistas de caça.",
+          "Use a arma e o método pedidos para preservar a condição do animal.",
+          "Cace um alvo único, registre a foto ou entrega conforme o pedido e confirme a conclusão com Bret."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PowerPyx — condições e diferenças entre contadores",
+            "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Hunt a unique animal for Bret."
+      },
+      {
+        "id": "psn-29",
+        "name": "Don't Touch My Deck",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/85f3cd2c-69be-44a7-ab6d-572f9449b016.png",
+        "category": "Coleção",
+        "hard": false,
+        "tip": "",
+        "description": "Complete três conjuntos de cartas.",
+        "steps": [
+          "Escolha três coleções e acompanhe cada carta faltante no registro.",
+          "Faça rotas por bairro e complete os conjuntos inteiros; cartas de três séries diferentes não equivalem a três conjuntos completos.",
+          "Para a platina, continue depois rumo ao checklist de 100%, que exige mais coleções."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Complete 3 Collectible Card sets."
+      },
+      {
+        "id": "psn-30",
+        "name": "You WAiNKer!",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ac3271f5-34d2-405d-b5be-3aa9f35ab781.png",
+        "category": "Coleção",
+        "hard": false,
+        "tip": "",
+        "description": "Registre 100 locais com WAiNK.",
+        "steps": [
+          "Abra o aplicativo do celular e examine pontos de interesse reconhecíveis.",
+          "Confirme o registro de cada local antes de seguir ao próximo e confira o painel de coleções.",
+          "Varie os locais; repetir a leitura do mesmo ponto não acrescenta um novo registro."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "WAiNK It at 100 locations."
+      },
+      {
+        "id": "psn-31",
+        "name": "One Last Thing",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c5bde0f7-7b35-4503-aba1-6bdc5cc35940.png",
+        "category": "Atividades",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua 50 desafios.",
+        "steps": [
+          "Abra a aba de desafios e escolha objetivos próximos do seu progresso atual.",
+          "Leia as condições de cada desafio antes da tentativa, incluindo veículo, tempo ou arma.",
+          "Complete 50 e depois continue nas pendências do checklist de 100%, cujo requisito é maior."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Complete 50 Challenges."
+      },
+      {
+        "id": "psn-32",
+        "name": "Hot Together",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ac8702aa-3652-4e2d-aec8-91a6457ca897.png",
+        "category": "Dupla",
+        "hard": false,
+        "tip": "",
+        "description": "Escape de quatro estrelas com seu parceiro.",
+        "steps": [
+          "Chame o outro protagonista e confirme que está acompanhando você.",
+          "Durante uma atividade que gere quatro estrelas, preserve os dois e organize a fuga.",
+          "Saia das áreas de busca e aguarde o encerramento da perseguição e do calor exigido, sem separar a dupla."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Lose a 4 star Wanted Level with your partner and escape the heat."
+      },
+      {
+        "id": "psn-33",
+        "name": "Retail Therapy",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/6eb16a2c-d0eb-43dc-9af2-df696cb6efbb.png",
+        "category": "Dupla",
+        "hard": false,
+        "tip": "",
+        "description": "Roube três lojas seguidas em dupla sem perder a perseguição.",
+        "steps": [
+          "Escolha três lojas próximas e chame o parceiro antes da primeira.",
+          "Conclua o primeiro roubo e siga diretamente para as outras duas, mantendo o nível de procurado ativo.",
+          "Só tente despistar a polícia depois do terceiro registro. Se zerar o nível entre lojas, recomece a sequência."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Rob 3 shops back-to-back with your partner without losing your Wanted Level."
+      },
+      {
+        "id": "psn-34",
+        "name": "Whip It Good",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/44e80081-95a6-4802-af36-7c33bc0085dc.png",
+        "category": "Coleção",
+        "hard": false,
+        "tip": "",
+        "description": "Descubra 100 veículos.",
+        "steps": [
+          "Registre modelos novos ao encontrar carros, barcos e aeronaves.",
+          "Use WAiNK para escanear e confira a confirmação no registro de veículos.",
+          "Busque variedade de modelos em vez de veículos da mesma linha; monitore o contador até 100."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Push Square — roadmap em atualização, consultado em 29/12/2026",
+            "url": "https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Discover 100 vehicles."
+      },
+      {
+        "id": "psn-35",
+        "name": "Gunslinger",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/d9d73e4c-c094-40bd-99c5-52f103e055af.png",
+        "category": "Combate",
+        "hard": true,
+        "tip": "",
+        "description": "Derrube cinco inimigos em uma única ativação de Combat Focus.",
+        "steps": [
+          "Prepare munição e uma área com pelo menos cinco inimigos visíveis, preferencialmente sem longa distância entre eles.",
+          "Carregue o recurso e ative Combat Focus apenas quando tiver uma sequência de alvos pronta.",
+          "Finalize os cinco durante a mesma ativação. Tiros que só ferem ou duas ativações separadas não cumprem o requisito."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Take down 5 enemies in a single use of Combat Focus.",
+        "videos": [
+          {
+            "title": "Gunslinger — cinco inimigos em um Combat Focus",
+            "channel": "PS5Trophies",
+            "edition": "GTA VI · PS5",
+            "note": "Demonstra um grupo de inimigos e o uso de arma explosiva durante a mesma ativação.",
+            "url": "https://www.youtube.com/watch?v=yGVVlVUvg5Q",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-36",
+        "name": "Catch Me If You Can",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c9901231-8609-4583-a029-ffdb9f4c1a0c.png",
+        "category": "Segredo",
+        "hard": true,
+        "tip": "",
+        "description": "Decole sem autorização no VCIA.",
+        "steps": [
+          "Vá ao terminal do aeroporto e mantenha um save anterior à tentativa.",
+          "Siga para a segurança sem armas que causem detecção; depois procure um avião ligado a uma ponte de embarque.",
+          "Entre, assuma o controle e decole; continue voando até o registro do objetivo.",
+          "Consulte o mapa e as imagens da referência caso a porta escolhida não tenha acesso a um avião disponível."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Push Square — acesso ao avião no VCIA",
+            "url": "https://www.pushsquare.com/guides/gta-6-catch-me-if-you-can-trophy-walkthrough"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Make an unscheduled departure at VCIA.",
+        "videos": [
+          {
+            "title": "Catch Me If You Can — acesso e decolagem no VCIA",
+            "channel": "PowerPyx",
+            "edition": "GTA VI · gravação novembro/2026",
+            "note": "Mostra o avião ligado à ponte de embarque e a distância após decolar.",
+            "url": "https://www.youtube.com/watch?v=RMWPZ3cSF3A",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-37",
+        "name": "Challenging Tank",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/16791ad6-71a1-48c0-839a-e91eff40b144.png",
+        "category": "Segredo",
+        "hard": false,
+        "tip": "",
+        "description": "Tome um tanque Rhino.",
+        "steps": [
+          "Prepare uma aproximação à base Mile Zero Air Station e salve antes da invasão.",
+          "Localize os tanques, entre em um e use-o durante o confronto com a polícia até registrar a condição.",
+          "Na fuga, priorize manter o tanque funcionando. Entrar na área militar sem tomar o veículo não é suficiente."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "XboxAchievements — tanque e referências aos jogos anteriores",
+            "url": "https://www.xboxachievements.com/game/grand-theft-auto-6/guide"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Kinda hot in these Rhinos.",
+        "videos": [
+          {
+            "title": "Challenging Tank — localização do Rhino",
+            "channel": "PS5Trophies",
+            "edition": "GTA VI · PS5",
+            "note": "Demonstra a aproximação à base e o uso do tanque; salve antes de alterar seu perfil criminal.",
+            "url": "https://www.youtube.com/watch?v=P4Pr2JMn3Ek",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-38",
+        "name": "Sneakthief",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ca80c0ae-6634-4584-892c-c87b6a7a1164.png",
+        "category": "Furtividade",
+        "hard": true,
+        "tip": "",
+        "description": "Roube uma joalheria sem ser detectado.",
+        "steps": [
+          "Escolha uma joalheria com acesso pelos fundos e salve antes de entrar.",
+          "Observe guardas, câmeras e rotas; encontre informações de acesso na própria loja sem disparar o alarme.",
+          "Pegue o objetivo e saia sem ser visto. Richardson Jewelry & Diamonds é uma opção descrita na referência.",
+          "Se o alarme ou alerta disparar, trate a tentativa como falha e refaça do save anterior; códigos podem mudar."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — estandes, joalherias e cofres",
+            "url": "https://www.playstationtrophies.org/game/grand-theft-auto-6/print-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Rob a jewelry store without being detected.",
+        "videos": [
+          {
+            "title": "Sneakthief — rota furtiva pela joalheria",
+            "channel": "Gatabud",
+            "edition": "GTA VI · gravação 24/12/2026",
+            "note": "Relato do autor em Richardson Jewelry. Códigos e comportamento podem mudar; não é uma correção garantida de bugs.",
+            "url": "https://www.youtube.com/watch?v=wsZFaiVqLFk",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-39",
+        "name": "Maximum Withdrawal",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/67291c1d-8b79-40b4-985d-39d310dcc85a.png",
+        "category": "Roubos",
+        "hard": false,
+        "tip": "",
+        "description": "Roube cinco cofres bancários e escape.",
+        "steps": [
+          "Progrida até liberar ferramentas e trabalhos de banco necessários.",
+          "Escolha um cofre, conclua a retirada e finalize a fuga antes de contabilizar o próximo.",
+          "Registre cinco locais concluídos e use o menu para identificar os pendentes. A rota de 100% pede mais do que este troféu."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — estandes, joalherias e cofres",
+            "url": "https://www.playstationtrophies.org/game/grand-theft-auto-6/print-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Rob 5 Bank Vaults and escape."
+      },
+      {
+        "id": "psn-40",
+        "name": "A Classic Blitz Play",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/8e209ddd-1908-4462-9b44-60e4ca67f100.png",
+        "category": "Roubos",
+        "hard": false,
+        "tip": "",
+        "description": "Roube um carro-forte e escape.",
+        "steps": [
+          "Localize um evento de carro-forte e prepare arma, veículo de fuga e acesso à carga.",
+          "Complete o roubo conforme os objetivos exibidos e recolha o dinheiro.",
+          "Perca a perseguição e espere o registro de conclusão, em vez de abandonar assim que abrir o veículo."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Rob an Armored Truck and escape."
+      },
+      {
+        "id": "psn-41",
+        "name": "The Goodtime State",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/61bb52b3-bef4-40e8-94cb-ea1b5c64d6ef.png",
+        "category": "Exploração",
+        "hard": false,
+        "tip": "",
+        "description": "Explore Leonida e revele o mapa.",
+        "steps": [
+          "Use viagens terrestres e aquáticas para os primeiros trajetos.",
+          "Com uma aeronave, cubra faixas do mapa ainda encobertas e acompanhe combustível.",
+          "Revise bordas e pequenas áreas que ficaram cobertas até atingir a condição de exploração."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GTAHowTo — acrobacias, drones e exploração",
+            "url": "https://gtahowto.com/gta6/how-to-get-the-cunning-stunts-top-fun-and-goodtime-state-trophies-in-gta-6"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Explore all of Leonida."
+      },
+      {
+        "id": "psn-42",
+        "name": "Pest Control",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ac6ee837-dd0d-40fd-861c-b0c32b60a57a.png",
+        "category": "Roubos",
+        "hard": false,
+        "tip": "",
+        "description": "Roube uma operação ilegal de cada gangue.",
+        "steps": [
+          "No filtro de roubos, identifique operações ligadas a gangues diferentes.",
+          "Conclua uma de cada facção, incluindo os objetos de valor que fecham o local.",
+          "Mantenha uma lista por gangue. Operações sem facção ou várias da mesma não substituem uma gangue faltante."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Rob an Illegal Operation belonging to each gang."
+      },
+      {
+        "id": "psn-43",
+        "name": "In The Beginning…",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a8b8a271-df7e-4412-a9f8-fb80c40bc197.png",
+        "category": "Segredo",
+        "hard": false,
+        "tip": "",
+        "description": "Tome um coquetel olhando Ocean Beach.",
+        "steps": [
+          "Vá ao Ocean View Hotel e encontre o acesso ao bar da cobertura.",
+          "Compre uma bebida, sente-se com vista para a praia e use a ação de beber.",
+          "Apenas comprar e sair com o copo pode não concluir a cena necessária."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "XboxAchievements — tanque e referências aos jogos anteriores",
+            "url": "https://www.xboxachievements.com/game/grand-theft-auto-6/guide"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Enjoy a cocktail with a view on Ocean Beach."
+      },
+      {
+        "id": "psn-44",
+        "name": "Capital Offense",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/e0e26ce0-0ebe-44d2-9384-bb3ea3e932a3.png",
+        "category": "Segredo",
+        "hard": false,
+        "tip": "",
+        "description": "Saia do showroom com a Banshee pela vitrine.",
+        "steps": [
+          "Libere Key Cloner na missão de Randy no capítulo 3.",
+          "Localize o showroom ao sul de Vice City com a Bravado Banshee azul.",
+          "Clone a chave, entre na Banshee e atravesse o vidro do showroom dirigindo.",
+          "Afaste-se pela rua e aguarde o registro, que pode ser um pouco atrasado."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Smash your way out of a vehicle showroom in classic style.",
+        "videos": [
+          {
+            "title": "Capital Offense — Banshee e vitrine do showroom",
+            "channel": "PowerPyx",
+            "edition": "GTA VI · gravação novembro/2026",
+            "note": "Requer o desbloqueio do Key Cloner na sua campanha.",
+            "url": "https://www.youtube.com/watch?v=tsWwtBxLY5g",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-45",
+        "name": "Let’s Go Bowling",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/43eb4fb6-fc23-49c4-bafd-bf85c0fca9c8.png",
+        "category": "Segredo",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua a operação de Kingpin Bowling.",
+        "steps": [
+          "Vá ao boliche de Kolt & Associates em Port Gellhorn, disponível a partir do capítulo 2.",
+          "Recolha o relógio no escritório, a espingarda sobre a mesa de sinuca e o conteúdo do cofre na área de funcionários.",
+          "Confira os três objetos no registro. Se faltar um, retorne ao local; não é um minijogo de boliche.",
+          "Use a referência visual para localizar as salas e o código aplicável, em vez de depender só da fachada."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Push Square — os três objetos de Kingpin Bowling",
+            "url": "https://www.pushsquare.com/guides/gta-6-lets-go-bowling-trophy-walkthrough"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Follow-through at the Kolt & Associates' bowling alley.",
+        "videos": [
+          {
+            "title": "Let’s Go Bowling — os três objetos de valor",
+            "channel": "PowerPyx",
+            "edition": "GTA VI · gravação novembro/2026",
+            "note": "Demonstra relógio, espingarda e cofre; finalize a fuga para conferir o registro.",
+            "url": "https://www.youtube.com/watch?v=MQP7zzd5KGo",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-46",
+        "name": "Personal Best",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/81096cf8-b633-486c-a4f4-48f3dee7ee2e.png",
+        "category": "Atributos",
+        "hard": true,
+        "tip": "Esta é a rota documentada por vários guias, com ressalva explícita de relatos conflitantes. Não trate aumento de gordura como solução garantida.",
+        "description": "Busque Strength máxima simultânea na dupla.",
+        "steps": [
+          "Depois de liberar a troca de protagonistas, chame o parceiro para a academia.",
+          "Faça exercícios de força com ambos e respeite a janela de recuperação indicada no aplicativo Fitness.",
+          "Confira Strength de Jason e Lucia até ambos estarem em 4/4 ao mesmo tempo.",
+          "Há relatos de a condição não registrar mesmo assim e de interpretações diferentes sobre composição corporal. Não há correção confirmada aqui: preserve o save, confira atualizações e registre seus atributos se falhar."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Xboxygen — Strength simultânea e janela de treino",
+            "url": "https://www.xboxygen.com/en/news-en/379868-gta-6-personal-best-achievement-trophy-guide"
+          },
+          {
+            "title": "Relatos — Personal Best pode não registrar em todas as condições",
+            "url": "https://www.reddit.com/r/Trophies/comments/1y7r50w/grand_theft_auto_vi_is_anyone_having_issues_with/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "A partnership with mass appeal.",
+        "videos": [
+          {
+            "title": "Personal Best — ciclo de treinos da dupla",
+            "channel": "Everton Santos Play",
+            "edition": "GTA VI · gravação 28/12/2026",
+            "note": "Mostra conteúdo do capítulo 4. Persistem relatos de condições divergentes; o vídeo não garante resolver falha no contador.",
+            "url": "https://www.youtube.com/watch?v=h2R5s3lgP5E",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-47",
+        "name": "Actions Speak Louder",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/cd34a7a3-4a60-462a-93a0-bd26ead9f015.png",
+        "category": "Longa duração",
+        "hard": true,
+        "tip": "",
+        "description": "Registre 500 ações que afetem o perfil criminal.",
+        "steps": [
+          "Acompanhe as notificações de mudança de perfil durante trabalhos e decisões no mundo.",
+          "Continue fazendo atividades que efetivamente mudem esse perfil; o nome do troféu não se limita a escolhas de diálogo.",
+          "Confira o contador PSN na mesma campanha e mantenha um save contínuo.",
+          "Há relatos recentes de travamento e de recarregar um save antigo apagar o avanço interno. Não conte com repetir e recarregar para acumular; conserve seu arquivo e confira a versão do jogo."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Mobalytics — Actions Speak Louder e ações do perfil",
+            "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-actions-speak-louder-trophy"
+          },
+          {
+            "title": "Relatos — contador de Actions Speak Louder e recarga de saves",
+            "url": "https://www.reddit.com/r/Trophies/comments/1yswntl/gta6_trophy_for_actions_speak_louder_is_stuck_on/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Choices made (for better or worse)."
+      },
+      {
+        "id": "psn-48",
+        "name": "Bad Luck, I Guess",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a3de7533-b769-4f11-9d40-bd633d1761e6.png",
+        "category": "Segredo",
+        "hard": false,
+        "tip": "",
+        "description": "Refaça com sucesso o roubo de Lucia no prólogo.",
+        "steps": [
+          "Após liberar o trabalho Credit Check no capítulo 3, vá como Lucia sozinha à loja Payday Loans de Little Cuba.",
+          "Confirme que Jason não está junto antes de iniciar; resolva a segurança e pegue o dinheiro nos três compartimentos.",
+          "Fuja a pé e perca a polícia sem entrar em um veículo até o registro.",
+          "Faça um save antes da tentativa e volte à localização da referência se estiver numa loja diferente da do prólogo."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Insider Gaming — retorno à loja do prólogo com Lucia",
+            "url": "https://insider-gaming.com/bad-luck-i-guess-gta-6-trophy/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Second time's the charm.",
+        "videos": [
+          {
+            "title": "Bad Luck, I Guess — retorno ao roubo do prólogo",
+            "channel": "PowerPyx",
+            "edition": "GTA VI · gravação novembro/2026",
+            "note": "Faça como Lucia sozinha e preserve a condição de fuga a pé descrita no guia.",
+            "url": "https://www.youtube.com/watch?v=N5chdGZVzGQ",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-49",
+        "name": "The Truth Is Out There",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/2ff0616f-5649-4e3c-9e32-6553f71a5df7.png",
+        "category": "Segredo",
+        "hard": false,
+        "tip": "",
+        "description": "Encontre um evento sobrenatural.",
+        "steps": [
+          "Salve antes da tentativa e vá sozinho à estrada rural perto de Starlet Motel, em Kelly County, depois das 2 h.",
+          "Procure um carro parado com luzes piscando. Se não aparecer, afaste-se e tente outra noite; o evento é aleatório.",
+          "Siga o caminho e os sinais na mata até o encontro e cumpra a interação com o carro.",
+          "Há relatos de desbloqueio em outros eventos e até sem causa clara. Esta é uma rota documentada, sem garantia de spawn; sonhos posteriores não são apresentados aqui como requisito adicional."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "BossRush — encontro noturno perto de Starlet Motel",
+            "url": "https://bossrush.net/2026/11/how-to-unlock-the-truth-is-out-there-trophy-achievement-in-gta-vi/"
+          },
+          {
+            "title": "Relatos — desbloqueios inesperados do troféu sobrenatural",
+            "url": "https://www.reddit.com/r/GTA6/comments/1ykmfsi/question_about_random_the_truth_is_out_there/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "What the hell just happened?",
+        "videos": [
+          {
+            "title": "The Truth Is Out There — localização do evento noturno",
+            "channel": "PowerPyx",
+            "edition": "GTA VI · gravação novembro/2026",
+            "note": "Contém spoilers. O aparecimento é aleatório; há relatos de registros por outros eventos.",
+            "url": "https://www.youtube.com/watch?v=KtFwhvi-G3M",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-50",
+        "name": "Ten Pin",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/3ca65101-c8f4-4e03-b501-e75d12dbf7a6.png",
+        "category": "Segredo",
+        "hard": false,
+        "tip": "",
+        "description": "Acerte dez pessoas com ataques de veículo em um minuto.",
+        "steps": [
+          "Use uma bicicleta ou moto numa região movimentada do jogo, como Ocean Beach.",
+          "Aproxime-se e use o comando de ataque corpo a corpo do veículo (Quadrado no esquema PS5 padrão).",
+          "Acerte dez alvos dentro de 60 segundos, controlando a direção entre os golpes.",
+          "Salve antes se quiser preservar o estado de perfil criminal da campanha."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "VGC — dez ataques corpo a corpo a partir de veículo",
+            "url": "https://www.videogameschronicle.com/guide/gta-6-ten-pin-trophy-achievement-guide/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Bowl 'em over with a melee drive-by.",
+        "videos": [
+          {
+            "title": "Ten Pin — ataques corpo a corpo de veículo",
+            "channel": "PowerPyx",
+            "edition": "GTA VI · gravação novembro/2026",
+            "note": "É o desafio de ataques a partir de veículo, não uma partida de boliche.",
+            "url": "https://www.youtube.com/watch?v=KMbw-uobKrk",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-51",
+        "name": "Dime on the Dollar",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/3f99687e-7963-4507-9f6e-af999898cdb1.png",
+        "category": "Economia",
+        "hard": false,
+        "tip": "",
+        "description": "Receba US$250.000 ao lavar notas marcadas.",
+        "steps": [
+          "Recolha notas marcadas nos trabalhos e procure contatos que as aceitem.",
+          "Entregue o material e acompanhe o valor efetivamente recebido.",
+          "Continue até US$250.000 em rendimentos desse processo; possuir esse valor em dinheiro comum não cumpre a condição."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Earn $250,000 laundering Marked Bills through your contacts."
+      },
+      {
+        "id": "psn-52",
+        "name": "Treat Yo Self",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/9b956bc1-a781-4940-8c1c-5abe1d6a412c.png",
+        "category": "Economia",
+        "hard": false,
+        "tip": "",
+        "description": "Gaste US$100.000 nas lojas.",
+        "steps": [
+          "Use o dinheiro da campanha em compras registradas no comércio.",
+          "Acompanhe o total e distribua as compras entre serviços e itens úteis.",
+          "Se o valor aparente ultrapassar o requisito sem registro, confira categorias de gasto e o contador antes de repetir compras caras."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Spend $100,000 across all shops."
+      },
+      {
+        "id": "psn-53",
+        "name": "Little Boxes",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/8d6a0f84-05ff-4a75-9cfb-7a21b4d087f5.png",
+        "category": "Economia",
+        "hard": false,
+        "tip": "",
+        "description": "Compre todas as propriedades de garagem.",
+        "steps": [
+          "Abra o serviço de imóveis no celular e filtre as garagens compráveis.",
+          "Reserve o dinheiro e compre cada propriedade da lista, conferindo a posse.",
+          "Revise as restantes após avançar na campanha. Vagas já possuídas por bônus de edição não significam necessariamente todas as propriedades compradas."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Purchase all garage properties."
+      },
+      {
+        "id": "psn-54",
+        "name": "On the Spot",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c70535ca-9ec0-4e6e-96f2-28ddf787873d.png",
+        "category": "Economia",
+        "hard": false,
+        "tip": "",
+        "description": "Registre dez veículos no Scooter Bros.",
+        "steps": [
+          "Leve um veículo que possa registrar a uma oficina ou Pay ’N’ Spray.",
+          "Com vaga disponível, pague o registro e confira sua inclusão no aplicativo.",
+          "Repita para dez veículos diferentes e amplie as vagas quando necessário; apenas escanear com WAiNK não registra a propriedade."
+        ],
+        "references": [
+          {
+            "title": "PSN — 55 definições e ícones do grupo base PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Push Square — roadmap em atualização, consultado em 29/12/2026",
+            "url": "https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Register 10 vehicles to the Scooter Bros app."
+      }
+    ],
+    "source": "session-research",
+    "preview": false,
+    "officialList": true,
+    "authoredAt": "2026-12-29",
+    "generatedAt": "2026-12-29T18:55:40.801Z",
+    "revision": "2026-12-29.3"
+  }
+}

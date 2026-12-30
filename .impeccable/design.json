@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T03:55:36.143280+00:00",
+  "title": "Design System: Platina",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Verde limão",
+        "canonical": "#c6f46b",
+        "tonalRamp": [
+          "#2b3517",
+          "#4e6c14",
+          "#6d971c",
+          "#8dc224",
+          "#b0df53",
+          "#ceeb93",
+          "#e1f3be",
+          "#f4f7ed"
+        ]
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Grafite",
+        "canonical": "#101211",
+        "tonalRamp": [
+          "#252726",
+          "#3d4340",
+          "#555d59",
+          "#6d7873",
+          "#949e99",
+          "#bcc2bf",
+          "#d7dbd9",
+          "#f2f3f2"
+        ]
+      },
+      "sidebar": {
+        "role": "neutral",
+        "displayName": "Grafite da navegação",
+        "canonical": "#151814",
+        "tonalRamp": [
+          "#252825",
+          "#3d443b",
+          "#566053",
+          "#6f7b6a",
+          "#95a092",
+          "#bdc4bb",
+          "#d7dcd6",
+          "#f2f3f2"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Superfície",
+        "canonical": "#191c19",
+        "tonalRamp": [
+          "#252725",
+          "#3d433d",
+          "#555d55",
+          "#6e786e",
+          "#949e94",
+          "#bcc2bc",
+          "#d7dad7",
+          "#f2f3f2"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Marfim",
+        "canonical": "#f0f1ee",
+        "tonalRamp": [
+          "#272825",
+          "#41453b",
+          "#5c6052",
+          "#767c6a",
+          "#9ca191",
+          "#c1c4ba",
+          "#dadcd6",
+          "#f2f3f2"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Cinza vegetal",
+        "canonical": "#92988f",
+        "tonalRamp": [
+          "#262726",
+          "#3f423e",
+          "#585c56",
+          "#71776f",
+          "#989c96",
+          "#bfc1bd",
+          "#d8dad7",
+          "#f2f2f2"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Borda vegetal",
+        "canonical": "#2b2e29",
+        "tonalRamp": [
+          "#262725",
+          "#3f433d",
+          "#585d55",
+          "#72786d",
+          "#989e94",
+          "#bfc2bc",
+          "#d8dbd7",
+          "#f2f3f2"
+        ]
+      },
+      "primary-ink": {
+        "role": "neutral",
+        "displayName": "Texto do primário",
+        "canonical": "#1d2810",
+        "tonalRamp": [
+          "#272e1f",
+          "#42562a",
+          "#5c783b",
+          "#769a4b",
+          "#9cbc76",
+          "#c1d5a9",
+          "#dae6cc",
+          "#f2f5f0"
+        ]
+      },
+      "primary-hover": {
+        "role": "neutral",
+        "displayName": "Hover do primário",
+        "canonical": "#d6ff87",
+        "tonalRamp": [
+          "#2c3715",
+          "#50730d",
+          "#70a112",
+          "#90cf17",
+          "#b3eb47",
+          "#cff28c",
+          "#e2f7ba",
+          "#f4f8ed"
+        ]
+      },
+      "secondary": {
+        "role": "neutral",
+        "displayName": "Controle secundário",
+        "canonical": "#242823",
+        "tonalRamp": [
+          "#262725",
+          "#3e433c",
+          "#565e54",
+          "#6f796d",
+          "#969e94",
+          "#bdc3bc",
+          "#d8dbd7",
+          "#f2f3f2"
+        ]
+      },
+      "secondary-text": {
+        "role": "neutral",
+        "displayName": "Texto do secundário",
+        "canonical": "#e5e8e1",
+        "tonalRamp": [
+          "#272924",
+          "#414639",
+          "#5b6350",
+          "#747f67",
+          "#9ba48e",
+          "#c0c6b9",
+          "#d9ddd5",
+          "#f2f3f1"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "body": {
+        "displayName": "body",
+        "purpose": "Tipografia raiz; componentes têm tamanhos locais."
+      },
+      "page-title": {
+        "displayName": "page-title",
+        "purpose": "Título base de página."
+      },
+      "section-title": {
+        "displayName": "section-title",
+        "purpose": "Título base de seção."
+      },
+      "button": {
+        "displayName": "button",
+        "purpose": "Rótulos de ação."
+      },
+      "metric": {
+        "displayName": "metric",
+        "purpose": "Valores com números tabulares."
+      }
+    },
+    "shadows": [
+      {
+        "name": "popover",
+        "value": "0 18px 35px #0008",
+        "purpose": "Notificações."
+      },
+      {
+        "name": "dialog",
+        "value": "0 25px 80px #0009",
+        "purpose": "Diálogos."
+      },
+      {
+        "name": "toast",
+        "value": "0 7px 25px #0008",
+        "purpose": "Confirmação."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-transition",
+        "value": "background .2s,color .2s,border-color .2s,transform .2s",
+        "purpose": "Botões e links."
+      },
+      {
+        "name": "progress-transition",
+        "value": "width .6s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Preenchimento de progresso."
+      },
+      {
+        "name": "cover-transition",
+        "value": "transform .6s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Zoom de capa até scale(1.055)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1550px",
+        "query": "(min-width:1550px)"
+      },
+      {
+        "name": "compact-desktop",
+        "value": "1200px",
+        "query": "(max-width:1200px)"
+      },
+      {
+        "name": "stacked-dashboard",
+        "value": "1000px",
+        "query": "(max-width:1000px)"
+      },
+      {
+        "name": "mobile-navigation",
+        "value": "760px",
+        "query": "(max-width:760px)"
+      },
+      {
+        "name": "small-mobile",
+        "value": "480px",
+        "query": "(max-width:480px)"
+      }
+    ],
+    "focus": {
+      "outline": "2px solid #c6f46b",
+      "outlineOffset": "4px",
+      "search": ".search-box:focus-within { outline:2px solid #c6f46b; outline-offset:3px; border-color:#c6f46b; }"
+    },
+    "backdrop": {
+      "color": "#050a06c9",
+      "filter": "blur(6px)"
+    },
+    "reducedMotion": "@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}",
+    "tonalRampUsage": "Rampas sintetizadas apenas para o painel de documentação; não são tokens usados pelo aplicativo.",
+    "source": "src/styles.css",
+    "mobileNavigation": {
+      "breakpoint": "760px",
+      "closed": "Sidebar inert.",
+      "open": "Modal dialog, workspace inert, focus trapped, Escape closes, focus restored to menu trigger."
+    }
+  },
+  "components": [
+    {
+      "name": "Botão primário",
+      "kind": "button",
+      "description": "Ação principal em verde limão.",
+      "html": "<button class=\"ds-primary\">Conectar PSN</button>",
+      "css": ".ds-primary{font-family:Manrope,sans-serif;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:42px;padding:11px 17px;border-radius:7px;font-size:11px;font-weight:750;white-space:nowrap;border:0;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s;background:#c6f46b;color:#1d2810;}.ds-primary:focus-visible{outline:2px solid #c6f46b;outline-offset:4px;}.ds-primary:active:not(:disabled){transform:translateY(1px)}.ds-primary:disabled{cursor:not-allowed;opacity:.45}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none}}.ds-primary:hover:not(:disabled){background:#d6ff87}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Botão secundário",
+      "kind": "button",
+      "description": "Ação complementar com contorno.",
+      "html": "<button class=\"ds-secondary\">Ver biblioteca</button>",
+      "css": ".ds-secondary{font-family:Manrope,sans-serif;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:42px;padding:11px 17px;border-radius:7px;font-size:11px;font-weight:750;white-space:nowrap;border:0;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s;background:#242823;color:#e5e8e1;border:1px solid #373c31;}.ds-secondary:focus-visible{outline:2px solid #c6f46b;outline-offset:4px;}.ds-secondary:active:not(:disabled){transform:translateY(1px)}.ds-secondary:disabled{cursor:not-allowed;opacity:.45}@media(prefers-reduced-motion:reduce){.ds-secondary{transition:none}}.ds-secondary:hover{background:#30362a;border-color:#566047}",
+      "refersTo": "button-secondary"
+    },
+    {
+      "name": "Ação textual",
+      "kind": "button",
+      "description": "Ação de seção sem superfície preenchida.",
+      "html": "<button class=\"ds-text\">Ver todos →</button>",
+      "css": ".ds-text{font-family:Manrope,sans-serif;box-sizing:border-box;font-size:10px;font-weight:650;color:#adb5a5;display:inline-flex;align-items:center;gap:7px;padding:5px 0;border:0;background:none;cursor:pointer;transition:color .2s,transform .2s;}.ds-text:focus-visible{outline:2px solid #c6f46b;outline-offset:4px;}.ds-text:active:not(:disabled){transform:translateY(1px)}.ds-text:disabled{cursor:not-allowed;opacity:.45}@media(prefers-reduced-motion:reduce){.ds-text{transition:none}}.ds-text:hover{color:#c6f46b}"
+    },
+    {
+      "name": "Navegação selecionada",
+      "kind": "nav",
+      "description": "Seleção da sidebar com cor e superfície próprias.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Principal\"><button class=\"ds-nav-item\" aria-current=\"page\">Biblioteca</button></nav>",
+      "css": ".ds-nav-item{font-family:Manrope,sans-serif;box-sizing:border-box;display:flex;align-items:center;text-align:left;padding:13px;border-radius:7px;font-weight:600;font-size:12px;width:100%;min-height:45px;color:#c6f46b;background:#c6f46b10;border:0;cursor:pointer;transition:background .2s,color .2s,transform .2s;}.ds-nav-item:focus-visible{outline:2px solid #c6f46b;outline-offset:4px;}.ds-nav-item:active:not(:disabled){transform:translateY(1px)}.ds-nav-item:disabled{cursor:not-allowed;opacity:.45}@media(prefers-reduced-motion:reduce){.ds-nav-item{transition:none}}.ds-nav{background:#151814;padding:12px;width:220px;box-sizing:border-box}.ds-nav-item:hover{background:#242b1d;color:#dce6d1}"
+    },
+    {
+      "name": "Tag de estado",
+      "kind": "chip",
+      "description": "Tag compacta da variante verde; elemento informativo.",
+      "html": "<span class=\"ds-pill\">EM ANDAMENTO</span>",
+      "css": ".ds-pill{font-family:Manrope,sans-serif;box-sizing:border-box;display:inline-flex;align-items:center;gap:6px;padding:5px 8px;border-radius:4px;font-size:8px;font-weight:750;letter-spacing:.065em;background:#c6f46b13;color:#c6f46b;line-height:1.3}"
+    },
+    {
+      "name": "Campo de diálogo",
+      "kind": "input",
+      "description": "Campo com label acima, conforme os formulários de diálogo.",
+      "html": "<label class=\"ds-label\">ID da PSN<input class=\"ds-input\" placeholder=\"Seu ID online\"></label>",
+      "css": ".ds-label{font-family:Manrope,sans-serif;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;font-size:11px;color:#d1dfc4;font-weight:600}.ds-input{font-family:Manrope,sans-serif;box-sizing:border-box;padding:12px 13px;background:#121b0e;color:#e1ecd7;border:1px solid #435437;border-radius:6px;width:100%;font-size:12px;caret-color:#c6f46b}.ds-input::placeholder{color:#7e956b}.ds-input:focus-visible{outline:2px solid #c6f46b;outline-offset:4px;}"
+    },
+    {
+      "name": "Progresso da jornada",
+      "kind": "custom",
+      "description": "Barra e porcentagem da jornada; 64% é dado de exemplo do preview.",
+      "html": "<div class=\"ds-progress\"><div class=\"ds-progress-meta\"><span>Progresso</span><strong>64%</strong></div><div class=\"ds-track\" role=\"progressbar\" aria-label=\"Progresso de exemplo\" aria-valuenow=\"64\" aria-valuemin=\"0\" aria-valuemax=\"100\"><span class=\"ds-fill\"></span></div></div>",
+      "css": ".ds-progress{font-family:Manrope,sans-serif;box-sizing:border-box;max-width:288px}.ds-progress-meta{display:flex;justify-content:space-between;gap:10px;font-size:10px;margin-bottom:7px;color:#d1dcc6}.ds-progress-meta strong{font-size:10px;color:#c6f46b;font-weight:700}.ds-track{height:4px;background:#7482633d;border-radius:4px;overflow:hidden}.ds-fill{display:block;background:#c6f46b;height:100%;width:64%;border-radius:4px;transition:width .6s cubic-bezier(.16,1,.3,1)}@media(prefers-reduced-motion:reduce){.ds-fill{transition:none}}"
+    },
+    {
+      "name": "Indicador",
+      "kind": "card",
+      "description": "Indicador da faixa de métricas; valor de exemplo, com anatomia do stat-item.",
+      "html": "<div class=\"ds-stat\"><span class=\"ds-stat-label\">Troféus conquistados</span><strong>128</strong><small>Dados de demonstração</small></div>",
+      "css": ".ds-stat{font-family:Manrope,sans-serif;box-sizing:border-box;background:#181d16;border:1px solid #2a3224;border-radius:10px;padding:18px 23px;color:#f0f1ee}.ds-stat-label{font-size:11px;color:#acb59f}.ds-stat strong{display:block;margin-top:6px;font-size:32px;line-height:1.4;letter-spacing:-1px;font-weight:650;font-variant-numeric:tabular-nums}.ds-stat small{font-size:9px;color:#839077;display:block}"
+    },
+    {
+      "name": "Busca global",
+      "kind": "input",
+      "description": "Campo composto com foco visível no contêiner e atalho de busca.",
+      "html": "<label class=\"ds-search\"><input class=\"ds-search-input\" aria-label=\"Buscar jogos\" placeholder=\"Buscar jogos...\"><kbd class=\"ds-search-key\">⌘ K</kbd></label>",
+      "css": ".ds-search{font-family:Manrope,sans-serif;box-sizing:border-box;display:flex;align-items:center;gap:9px;background:#1b1f19;border:1px solid #2c3327;padding:9px 11px;border-radius:6px;width:246px;color:#8c9783;height:35px}.ds-search:focus-within{outline:2px solid #c6f46b;outline-offset:3px;border-color:#c6f46b}.ds-search-input{font-family:inherit;box-sizing:border-box;color:#e9eedf;background:none;border:0;outline:none;font-size:11px;width:100%;min-width:0;caret-color:#c6f46b}.ds-search-input::placeholder{color:#838e79}.ds-search-key{white-space:nowrap;font-size:8px;background:#272e21;border-radius:3px;padding:1px 4px;color:#89967d}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Biblioteca pessoal de conquistas",
+    "overview": "Painel operacional para consulta durante ou entre sessões de jogo, frequentemente à noite. Grafite esverdeado reduz luminosidade; texto marfim mantém legibilidade e verde limão identifica ações e progresso.\n\nA informação principal está em frases e capas reconhecíveis. Ícones Lucide com traço consistente acompanham arte oficial dos jogos com procedência registrada. A barra de progresso conecta biblioteca e guia.",
+    "keyCharacteristics": [
+      "Densidade operacional com hierarquia compacta.",
+      "Grafite esverdeado, texto marfim e verde limão funcional.",
+      "Capas oficiais reconhecíveis e progresso numérico.",
+      "Estados explícitos de demonstração e integração."
+    ],
+    "rules": [
+      {
+        "name": "The Functional Accent Rule",
+        "body": "Use verde limão para ação, seleção, foco e progresso.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do use verde limão para ação, seleção, foco e progresso.",
+      "Do mantenha números tabulares nos indicadores.",
+      "Do registre a procedência dos ativos raster em `public/images/SOURCES.json`.",
+      "Do identifique demonstração e disponibilidade de integrações.",
+      "Do respeite `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "Don't use sombras luminosas decorativas.",
+      "Don't revele troféus ocultos sem ação explícita.",
+      "Don't apresente progresso de demonstração como importação real da PSN.",
+      "Don't remova a procedência da arte oficial."
+    ]
+  }
+}

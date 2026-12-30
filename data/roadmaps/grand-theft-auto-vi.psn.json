@@ -1,0 +1,456 @@
+{
+  "game": {
+    "id": "psn-NPWR21085_00",
+    "title": "Grand Theft Auto VI",
+    "edition": "PS5 · jogo base",
+    "genre": "Jogo PS5",
+    "year": null,
+    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
+    "npCommunicationId": "NPWR21085_00",
+    "total": 55
+  },
+  "importedAt": "2026-12-29T06:08:55.259Z",
+  "origin": "PlayStation Network · public game trophy definitions",
+  "trophies": [
+    {
+      "trophyId": 0,
+      "trophyName": "Vice Got a Price!",
+      "trophyDetail": "Congratulations! You're a Leonida Legend.",
+      "trophyType": "platinum",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/de0e005c-dcd4-4d92-b561-600f04880c7b.png"
+    },
+    {
+      "trophyId": 1,
+      "trophyName": "Just Like Paradise",
+      "trophyDetail": "Complete Gone Fishing.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/54be3243-2d20-4b5c-8c26-f4208c365aee.png"
+    },
+    {
+      "trophyId": 2,
+      "trophyName": "Paradise Lost",
+      "trophyDetail": "Complete Chapter 1.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/99df9de1-dd5c-4110-95da-7e1cba86f23a.png"
+    },
+    {
+      "trophyId": 3,
+      "trophyName": "T**s Ass Drug Money",
+      "trophyDetail": "Complete Chapter 2.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/8a7c5bc6-16e0-46b9-97b8-873fb4663540.png"
+    },
+    {
+      "trophyId": 4,
+      "trophyName": "Vice City, Baby!",
+      "trophyDetail": "Complete Chapter 3.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ff991ba9-8ecc-4630-9dee-51f95cbfd749.png"
+    },
+    {
+      "trophyId": 5,
+      "trophyName": "Top Of The World, Ma",
+      "trophyDetail": "Complete Chapter 4.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/161467e5-748f-4cff-8b18-f2095d7e5d63.png"
+    },
+    {
+      "trophyId": 6,
+      "trophyName": "You Gotta Know When to Get Off",
+      "trophyDetail": "Complete the final mission.",
+      "trophyType": "gold",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/6dede859-6f77-4069-8a29-2587eaf584c1.png"
+    },
+    {
+      "trophyId": 7,
+      "trophyName": "Trust",
+      "trophyDetail": "Complete Breakfast Run.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c66389f7-9630-4b18-853a-05a51b28d9a0.png"
+    },
+    {
+      "trophyId": 8,
+      "trophyName": "Break the Bank",
+      "trophyDetail": "Complete The Cartel Heist.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/03d8a09b-83e9-4c51-b292-d7022d5fa456.png"
+    },
+    {
+      "trophyId": 9,
+      "trophyName": "Family Matters",
+      "trophyDetail": "Complete Child's Play.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/658cea7a-5306-475a-b4f2-00997433dbc5.png"
+    },
+    {
+      "trophyId": 10,
+      "trophyName": "DWNFALL",
+      "trophyDetail": "Complete Headliners.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/431aec66-bb6b-467f-928e-b1caef6c7a22.png"
+    },
+    {
+      "trophyId": 11,
+      "trophyName": "Hi-Jacked",
+      "trophyDetail": "Complete VCIA Takedown.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/d67049c9-f902-4952-9faa-638de723e72f.png"
+    },
+    {
+      "trophyId": 12,
+      "trophyName": "Snow Storm",
+      "trophyDetail": "Complete Operation Savage Glory.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/21283e54-1eb9-4576-88cc-c646047e8148.png"
+    },
+    {
+      "trophyId": 13,
+      "trophyName": "A Long Road",
+      "trophyDetail": "Attain 100% Completion.",
+      "trophyType": "gold",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/de7fdd32-185d-4664-b82d-046055ceadad.png"
+    },
+    {
+      "trophyId": 14,
+      "trophyName": "Cunning Stunts",
+      "trophyDetail": "Complete 250 Stunts.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/62396ecb-8d4c-4d9a-9827-9854f4286afc.png"
+    },
+    {
+      "trophyId": 15,
+      "trophyName": "Master of None",
+      "trophyDetail": "Try each type of activity once.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/7f18a188-8397-4151-bd34-6807ee9b9a49.png"
+    },
+    {
+      "trophyId": 16,
+      "trophyName": "The Shootist",
+      "trophyDetail": "Earn a gold medal in all Shooting Range challenges.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/e7a9f140-419e-4f11-8037-d193ebc6f988.png"
+    },
+    {
+      "trophyId": 17,
+      "trophyName": "Top Fun",
+      "trophyDetail": "Win a Top Fun Drone Race at every location.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/2f17baa8-64de-4be7-976f-cfedda9c012b.png"
+    },
+    {
+      "trophyId": 18,
+      "trophyName": "Earn Cash, Not Kudos",
+      "trophyDetail": "Win 20 different races.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/61e3e28a-a4a4-4f0a-8b1e-3aaea39cb1e5.png"
+    },
+    {
+      "trophyId": 19,
+      "trophyName": "Baited My Tackle",
+      "trophyDetail": "Beat Cal in a fishing challenge.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/4bed4178-e7ac-4869-a449-6f419742bbb3.png"
+    },
+    {
+      "trophyId": 20,
+      "trophyName": "Stick Fiddler",
+      "trophyDetail": "Complete an arcade game.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a148f895-6b7b-4dfe-b069-4cfd8d5ef691.png"
+    },
+    {
+      "trophyId": 21,
+      "trophyName": "Road to Rehabilitation",
+      "trophyDetail": "Complete the final mission for Andy.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/86b0f78a-eec4-42e5-ae4f-fec8b4dba740.png"
+    },
+    {
+      "trophyId": 22,
+      "trophyName": "This Was No Boat Accident",
+      "trophyDetail": "Complete the final mission for Kenton.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c7e9d4cc-6ff9-4aee-a430-a2e70f170c30.png"
+    },
+    {
+      "trophyId": 23,
+      "trophyName": "The Lone Rider",
+      "trophyDetail": "Complete the final mission for Billy.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/9d79a070-318f-454e-8aee-e46731ed080c.png"
+    },
+    {
+      "trophyId": 24,
+      "trophyName": "Strangers & Freaks",
+      "trophyDetail": "Complete 8 mission strands for strangers across the state of Leonida.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/063b5bdd-6b3e-4fc7-877e-928b613ad604.png"
+    },
+    {
+      "trophyId": 25,
+      "trophyName": "Supply & Demand",
+      "trophyDetail": "Complete the final mission for Randy.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/616e2cba-70c9-469d-b546-6209f16a0ef4.png"
+    },
+    {
+      "trophyId": 26,
+      "trophyName": "Spin On This!",
+      "trophyDetail": "Complete the final mission for Tyrone.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/46a62795-acb3-4b2d-b69a-5daae13359ca.png"
+    },
+    {
+      "trophyId": 27,
+      "trophyName": "Positive Mental Attitude",
+      "trophyDetail": "Meditate at every spot across Leonida.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/10fbcb5a-2a2f-4609-8943-e8797dd9c512.png"
+    },
+    {
+      "trophyId": 28,
+      "trophyName": "Fair Game",
+      "trophyDetail": "Hunt a unique animal for Bret.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/4e1a44fb-0e3b-4446-8690-a19b19df3488.png"
+    },
+    {
+      "trophyId": 29,
+      "trophyName": "Don't Touch My Deck",
+      "trophyDetail": "Complete 3 Collectible Card sets.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/85f3cd2c-69be-44a7-ab6d-572f9449b016.png"
+    },
+    {
+      "trophyId": 30,
+      "trophyName": "You WAiNKer!",
+      "trophyDetail": "WAiNK It at 100 locations.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ac3271f5-34d2-405d-b5be-3aa9f35ab781.png"
+    },
+    {
+      "trophyId": 31,
+      "trophyName": "One Last Thing",
+      "trophyDetail": "Complete 50 Challenges.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c5bde0f7-7b35-4503-aba1-6bdc5cc35940.png"
+    },
+    {
+      "trophyId": 32,
+      "trophyName": "Hot Together",
+      "trophyDetail": "Lose a 4 star Wanted Level with your partner and escape the heat.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ac8702aa-3652-4e2d-aec8-91a6457ca897.png"
+    },
+    {
+      "trophyId": 33,
+      "trophyName": "Retail Therapy",
+      "trophyDetail": "Rob 3 shops back-to-back with your partner without losing your Wanted Level.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/6eb16a2c-d0eb-43dc-9af2-df696cb6efbb.png"
+    },
+    {
+      "trophyId": 34,
+      "trophyName": "Whip It Good",
+      "trophyDetail": "Discover 100 vehicles.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/44e80081-95a6-4802-af36-7c33bc0085dc.png"
+    },
+    {
+      "trophyId": 35,
+      "trophyName": "Gunslinger",
+      "trophyDetail": "Take down 5 enemies in a single use of Combat Focus.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/d9d73e4c-c094-40bd-99c5-52f103e055af.png"
+    },
+    {
+      "trophyId": 36,
+      "trophyName": "Catch Me If You Can",
+      "trophyDetail": "Make an unscheduled departure at VCIA.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c9901231-8609-4583-a029-ffdb9f4c1a0c.png"
+    },
+    {
+      "trophyId": 37,
+      "trophyName": "Challenging Tank",
+      "trophyDetail": "Kinda hot in these Rhinos.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/16791ad6-71a1-48c0-839a-e91eff40b144.png"
+    },
+    {
+      "trophyId": 38,
+      "trophyName": "Sneakthief",
+      "trophyDetail": "Rob a jewelry store without being detected.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ca80c0ae-6634-4584-892c-c87b6a7a1164.png"
+    },
+    {
+      "trophyId": 39,
+      "trophyName": "Maximum Withdrawal",
+      "trophyDetail": "Rob 5 Bank Vaults and escape.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/67291c1d-8b79-40b4-985d-39d310dcc85a.png"
+    },
+    {
+      "trophyId": 40,
+      "trophyName": "A Classic Blitz Play",
+      "trophyDetail": "Rob an Armored Truck and escape.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/8e209ddd-1908-4462-9b44-60e4ca67f100.png"
+    },
+    {
+      "trophyId": 41,
+      "trophyName": "The Goodtime State",
+      "trophyDetail": "Explore all of Leonida.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/61bb52b3-bef4-40e8-94cb-ea1b5c64d6ef.png"
+    },
+    {
+      "trophyId": 42,
+      "trophyName": "Pest Control",
+      "trophyDetail": "Rob an Illegal Operation belonging to each gang.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/ac6ee837-dd0d-40fd-861c-b0c32b60a57a.png"
+    },
+    {
+      "trophyId": 43,
+      "trophyName": "In The Beginning…",
+      "trophyDetail": "Enjoy a cocktail with a view on Ocean Beach.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a8b8a271-df7e-4412-a9f8-fb80c40bc197.png"
+    },
+    {
+      "trophyId": 44,
+      "trophyName": "Capital Offense",
+      "trophyDetail": "Smash your way out of a vehicle showroom in classic style.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/e0e26ce0-0ebe-44d2-9384-bb3ea3e932a3.png"
+    },
+    {
+      "trophyId": 45,
+      "trophyName": "Let’s Go Bowling",
+      "trophyDetail": "Follow-through at the Kolt & Associates' bowling alley.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/43eb4fb6-fc23-49c4-bafd-bf85c0fca9c8.png"
+    },
+    {
+      "trophyId": 46,
+      "trophyName": "Personal Best",
+      "trophyDetail": "A partnership with mass appeal.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/81096cf8-b633-486c-a4f4-48f3dee7ee2e.png"
+    },
+    {
+      "trophyId": 47,
+      "trophyName": "Actions Speak Louder",
+      "trophyDetail": "Choices made (for better or worse).",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/cd34a7a3-4a60-462a-93a0-bd26ead9f015.png"
+    },
+    {
+      "trophyId": 48,
+      "trophyName": "Bad Luck, I Guess",
+      "trophyDetail": "Second time's the charm.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a3de7533-b769-4f11-9d40-bd633d1761e6.png"
+    },
+    {
+      "trophyId": 49,
+      "trophyName": "The Truth Is Out There",
+      "trophyDetail": "What the hell just happened?",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/2ff0616f-5649-4e3c-9e32-6553f71a5df7.png"
+    },
+    {
+      "trophyId": 50,
+      "trophyName": "Ten Pin",
+      "trophyDetail": "Bowl 'em over with a melee drive-by.",
+      "trophyType": "bronze",
+      "trophyHidden": true,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/3ca65101-c8f4-4e03-b501-e75d12dbf7a6.png"
+    },
+    {
+      "trophyId": 51,
+      "trophyName": "Dime on the Dollar",
+      "trophyDetail": "Earn $250,000 laundering Marked Bills through your contacts.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/3f99687e-7963-4507-9f6e-af999898cdb1.png"
+    },
+    {
+      "trophyId": 52,
+      "trophyName": "Treat Yo Self",
+      "trophyDetail": "Spend $100,000 across all shops.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/9b956bc1-a781-4940-8c1c-5abe1d6a412c.png"
+    },
+    {
+      "trophyId": 53,
+      "trophyName": "Little Boxes",
+      "trophyDetail": "Purchase all garage properties.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/8d6a0f84-05ff-4a75-9cfb-7a21b4d087f5.png"
+    },
+    {
+      "trophyId": 54,
+      "trophyName": "On the Spot",
+      "trophyDetail": "Register 10 vehicles to the Scooter Bros app.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c70535ca-9ec0-4e6e-96f2-28ddf787873d.png"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+# Histórico de sessões
+
+## 2026-12-29 · Primeira versão
+
+Pedido: criar site de platinas PS5 com catálogo, biblioteca, agente pesquisador e roadmaps detalhados. Preferência confirmada: priorizar conexão PlayStation.
+
+Entregue: painel responsivo, catálogo inicial, biblioteca/favoritos, guia editorial de exemplo, notas, spoilers, adaptadores de integração e documentação inicial. Validação: build, 4 testes unitários, 17 verificações de navegador e revisão visual local. Não houve chave ou conta real para testar integrações.
+
+## 2026-12-29 · Onboarding e continuidade
+
+Pedido: guiar credenciais PSN/OpenAI, ativar pesquisa real, criar harness de documentação e skill de prompts do projeto.
+
+Entregue nesta sessão: assistente com entrada de segredos oculta e gravação atômica de `.env` protegido, doctor local/remoto, prompt de produção separado e versionado, documentação de continuidade, verificador de links/contexto e skill versionada. Atualizado o padrão de modelo com base na documentação oficial; configurações explícitas são preservadas.
+
+Bloqueio externo atual: usuário ainda precisa obter NPSSO, criar a chave e configurar cobrança; a ID online correta também está pendente. Nenhum segredo foi fornecido no chat ou registrado nos documentos. Não declarar conexão ou geração real concluída enquanto esses passos não forem validados.
+
+Validação desta entrega: `npm run check` passou (15 arquivos Markdown, 21 links locais, 11 testes unitários e build de produção). `npm run context`, ajuda dos comandos, diagnóstico local e verificações de sintaxe passaram. A skill passou no `quick_validate.py` oficial, executado em ambiente temporário com PyYAML, e foi instalada por link para a versão do repositório. O instalador confirmou a mesma origem ao rodar novamente com `--check`. Não houve chamadas reais de autenticação ou geração paga: credenciais seguem pendentes no diagnóstico local.
+
+Próximo passo: usuário roda `npm run setup` no próprio Terminal; depois diagnóstico e uma importação/pesquisa real.
+
+## 2026-12-29 · Validação real e bloqueio de saldo
+
+Pedido: validar credenciais já configuradas, conectar a PSN e gerar o primeiro roadmap real.
+
+Resultado: PSN autenticada, acesso aos troféus confirmado e 26 jogos PS5 importados pela interface no navegador. A demonstração foi substituída pela biblioteca real. O jogo recente selecionado foi Sonic X Shadow Generations; a lista base importada contém 41 troféus.
+
+Correção: o doctor consultava o endpoint de perfil com `me` e reportava uma falha de conexão mesmo após a autenticação. O diagnóstico agora verifica a lista de troféus da própria conta, com guardas de token/resposta e três testes de regressão.
+
+OpenAI: chave e modelo aceitos, mas a geração completa, a pesquisa mínima e um diagnóstico reduzido retornaram HTTP 429. O diagnóstico controlado identificou `credit_balance_exhausted` com tipo `insufficient_quota`. Corrigida a classificação que exibia limite temporário. Nenhum roadmap gerado foi salvo; as tentativas foram interrompidas até haver saldo.
+
+Pergunta posterior do usuário: usar a assinatura ChatGPT. Documentação oficial consultada confirma benefício de créditos API para Pro/Business elegíveis, mediante resgate e vínculo à organização. Plus não inclui esse benefício de API. Plano do usuário ainda em confirmação; não executar compra, aceitar termos ou gerar novamente sem resolver o bloqueio.
+
+Evidência: `npm run check` passou com 14 testes, build e verificação de documentação. Nenhum segredo ou identificador pessoal foi registrado no harness.
+
+Próximo passo: confirmar elegibilidade/resgate ou saldo e concluir uma pesquisa completa com conferência de cobertura e fontes.
+
+## 2026-12-29 · Primeiro guia sem cartão/créditos API
+
+Pedido: continuar sem cadastrar cartão ou adicionar créditos. Mantida a conexão PSN e interrompidas as chamadas à API sem saldo.
+
+Entregue: guia de Sonic X Shadow Generations pesquisado nesta sessão, com 41 troféus PS5, 4 etapas, estratégias, ícones oficiais e referências por conquista. A lista pública PSN foi preparada sem gravar perfil/progresso nos arquivos. A publicação valida cobertura exata e gera um JSON local; `/api/roadmaps/published` carrega o guia em Meus roadmaps. Origem identificada como `session-research`, sem alegar geração paga bem-sucedida.
+
+Validação: 17 testes e build passaram. O navegador real mostrou o guia salvo, lista completa, progresso importado preservado e o detalhe de Big Bang com passos, imagem e fonte. O conteúdo é uma pesquisa editorial assistida; informações e estimativas precisam de conferência no jogo.
+
+Limite: o site distribui esse guia pronto sem chamar a API. Novos guias ainda são preparados com ajuda nesta conversa; geração automática permanece uma integração separada, bloqueada por saldo.
+
+## 2026-12-29 · Quatro guias adicionais sem créditos API
+
+Pedido confirmado: GTA VI, Amnesia: The Bunker, Persona 5 Royal e Minecraft PS5. Obtidas as listas públicas PSN e publicados guias originais com 55, 42, 53 e 51 troféus, respectivamente, cada um com quatro etapas, estratégias, ícones e referências. Amnesia usa PS4 compatível com PS5; o preparador confirma metadados e seleciona o serviço da plataforma. Corrigido o selo fixo PS5 nos cards/detalhes.
+
+Evidência: 18 testes e build; navegador mostrou os cinco guias, preservou progresso de GTA VI e Persona e abriu estratégias em cada jogo. Amnesia conferido em 390 px. Fontes recentes de GTA VI incluem divergências de contadores/desbloqueio, expostas no guia. Nenhuma chamada paga. Não houve uma corrida completa de gameplay.
+
+## 2026-12-29 · Vídeos por conquista
+
+Pedido: links YouTube em conquistas que precisam de demonstração visual, nos roadmaps existentes. Curadoria por título/descrição públicos, com descarte de resultados de outra expansão, objetivos confundidos e métodos incompatíveis com troféus habilitados. Foram adicionados cartões a 45 conquistas dos cinco guias publicados e cinco do exemplo Ghost of Tsushima. As gravações de outra edição/plataforma recebem observações. Capítulos conhecidos abrem no tempo indicado pelo autor.
+
+Implementação: catálogo local por ID, campo opcional `videos`, validação de URL de vídeo HTTPS do YouTube, cartões externos no detalhe e preservação dos spoilers. Republicação na revisão `2026-12-29.3` para atualizar caches. Pesquisa por metadados não equivale a assistir integralmente, testar reprodução ou validar a estratégia em console. Sem incorporação, download ou chamada à API paga.
+
+Evidência: 21 testes, documentação e build; cartão de On A Rail conferido em desktop/mobile, destino/target/rel e teclado. O vídeo do Ender Dragon ficou ausente no detalhe protegido e apareceu após revelar. Progresso preservado; interface deixada em Meus roadmaps.
+
+Próximo passo: usuário abre uma conquista com apoio visual e escolhe Assistir no YouTube. Revalidar links e revisão quando houver mudança de conteúdo, remoção ou patch relevante; manter as ressalvas de GTA VI.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Platina — projeto e prompts"
+  short_description: "Retome o Platina e crie prompts com contexto"
+  default_prompt: "Use $platina-project para retomar o estado do projeto e preparar a próxima tarefa com critérios de aceitação."

@@ -1,0 +1,425 @@
+{
+  "game": {
+    "id": "psn-NPWR41319_00",
+    "title": "Minecraft: PlayStation®5 Edition",
+    "edition": "PS5 · jogo base",
+    "platform": "PS5",
+    "genre": "Jogo PS5",
+    "year": null,
+    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/7270b75f-f28d-424e-96d1-ae88a5405438.PNG",
+    "npCommunicationId": "NPWR41319_00",
+    "total": 51
+  },
+  "importedAt": "2026-12-29T06:10:11.922Z",
+  "origin": "PlayStation Network · public game trophy definitions",
+  "trophies": [
+    {
+      "trophyId": 0,
+      "trophyName": "Awarded all trophies",
+      "trophyDetail": "All trophies have been awarded.",
+      "trophyType": "platinum",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/9b6bc6a3-ea72-487d-ae36-b43967d0e3b0.PNG"
+    },
+    {
+      "trophyId": 1,
+      "trophyName": "Taking Inventory",
+      "trophyDetail": "Open your inventory.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/b2ece957-861f-402f-8718-6da30002781e.PNG"
+    },
+    {
+      "trophyId": 2,
+      "trophyName": "Getting Wood",
+      "trophyDetail": "Punch a tree until the block of wood pops out.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/bd96c5d7-6b75-4d85-9e91-bfb5a9411827.PNG"
+    },
+    {
+      "trophyId": 3,
+      "trophyName": "Benchmarking",
+      "trophyDetail": "Craft a workbench with four blocks of wooden planks.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/a086151e-c966-468b-875c-cbc01b86adc1.PNG"
+    },
+    {
+      "trophyId": 4,
+      "trophyName": "Time to Mine!",
+      "trophyDetail": "Use planks and sticks to make a pickaxe.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/034a13e9-6c49-4241-8d26-f9d039c80e64.PNG"
+    },
+    {
+      "trophyId": 5,
+      "trophyName": "Hot Topic",
+      "trophyDetail": "Construct a furnace out of eight cobblestone blocks.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/d575d7dd-32ef-4566-8c78-938337c1a1fe.PNG"
+    },
+    {
+      "trophyId": 6,
+      "trophyName": "Acquire Hardware",
+      "trophyDetail": "Smelt an iron ingot.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/bb002f95-f0b3-4a53-884d-2f8544ca429e.PNG"
+    },
+    {
+      "trophyId": 7,
+      "trophyName": "Time to Farm!",
+      "trophyDetail": "Use planks and sticks to make a hoe.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/e6d53faa-d06c-44a1-b321-5efb61c98319.PNG"
+    },
+    {
+      "trophyId": 8,
+      "trophyName": "Bake Bread",
+      "trophyDetail": "Turn wheat into bread.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/8d9d53b8-e91e-49ad-ae5a-2aaf97750512.PNG"
+    },
+    {
+      "trophyId": 9,
+      "trophyName": "The Lie",
+      "trophyDetail": "Bake a cake using wheat, sugar, milk and eggs!",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/a2dc8053-703d-430f-8891-4cdb1fe198c1.PNG"
+    },
+    {
+      "trophyId": 10,
+      "trophyName": "Getting an Upgrade",
+      "trophyDetail": "Construct a better pickaxe.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/298f9d93-10fd-4b1c-beb6-6233181b2bda.PNG"
+    },
+    {
+      "trophyId": 11,
+      "trophyName": "Delicious Fish",
+      "trophyDetail": "Catch and cook a fish!",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/4cd20426-649c-46bb-a90b-0c93feae4c2e.PNG"
+    },
+    {
+      "trophyId": 12,
+      "trophyName": "On A Rail",
+      "trophyDetail": "Travel by minecart to a point at least 500m in a single direction from where you started.",
+      "trophyType": "gold",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/4e027bc4-87fd-4d76-a908-53a9e3c388b6.PNG"
+    },
+    {
+      "trophyId": 13,
+      "trophyName": "Time to Strike!",
+      "trophyDetail": "Use planks and sticks to make a sword.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/8c2faf4b-0eb5-4dee-ac42-04b188eccc03.PNG"
+    },
+    {
+      "trophyId": 14,
+      "trophyName": "Monster Hunter",
+      "trophyDetail": "Attack and destroy a monster.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/c3304f23-a22a-4a62-9138-90e172289912.PNG"
+    },
+    {
+      "trophyId": 15,
+      "trophyName": "Cow Tipper",
+      "trophyDetail": "Harvest some leather.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/78cebeea-e2c5-44b4-a639-20390bbf3c6a.PNG"
+    },
+    {
+      "trophyId": 16,
+      "trophyName": "When Pigs Fly",
+      "trophyDetail": "Use a saddle to ride a pig, then have the pig get hurt from fall damage while riding it.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/3d273933-e6fd-4b5d-9aa3-82ad5fe91f92.PNG"
+    },
+    {
+      "trophyId": 17,
+      "trophyName": "Leader Of The Pack",
+      "trophyDetail": "Befriend five wolves.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/fef47795-c49c-4c69-b909-0e92a4fe4b6a.PNG"
+    },
+    {
+      "trophyId": 18,
+      "trophyName": "MOAR Tools",
+      "trophyDetail": "Construct one type of each tool (one pickaxe, one spade, one axe and one hoe).",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/cf407570-2a53-4452-ad68-d51e54074e80.PNG"
+    },
+    {
+      "trophyId": 19,
+      "trophyName": "Dispense With This",
+      "trophyDetail": "Construct a Dispenser.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/0299500a-3afc-4dde-8106-16c1f72d02f2.PNG"
+    },
+    {
+      "trophyId": 20,
+      "trophyName": "Into The Nether",
+      "trophyDetail": "Construct a Nether Portal.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/b3890925-6c3c-423d-89e6-529abb22c728.PNG"
+    },
+    {
+      "trophyId": 21,
+      "trophyName": "Sniper Duel",
+      "trophyDetail": "Kill a skeleton with an arrow from more than 50 meters.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/4fccdc80-184e-4310-971b-52dee881e1c3.PNG"
+    },
+    {
+      "trophyId": 22,
+      "trophyName": "DIAMONDS!",
+      "trophyDetail": "Acquire diamonds with your iron tools.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/397095ac-c631-4e68-9e91-5d8fa8bba17b.PNG"
+    },
+    {
+      "trophyId": 23,
+      "trophyName": "Return to Sender",
+      "trophyDetail": "Destroy a Ghast with a fireball.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/d9be98e9-c361-4cb6-9f2d-c4ca48db7417.PNG"
+    },
+    {
+      "trophyId": 24,
+      "trophyName": "Into Fire",
+      "trophyDetail": "Relieve a Blaze of its rod.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/3b03bec6-8c31-430f-8a67-2df256c9cbda.PNG"
+    },
+    {
+      "trophyId": 25,
+      "trophyName": "Local Brewery",
+      "trophyDetail": "Brew a potion.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/46257252-d194-4f7c-bb2c-8d68cd9cacae.PNG"
+    },
+    {
+      "trophyId": 26,
+      "trophyName": "The End?",
+      "trophyDetail": "Enter an End Portal.",
+      "trophyType": "gold",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/e4e4b1aa-8087-4cbc-9154-31e7836bb458.PNG"
+    },
+    {
+      "trophyId": 27,
+      "trophyName": "The End.",
+      "trophyDetail": "Kill the Ender Dragon.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/6b92a807-557a-425e-9dc2-2ae238d1818e.PNG"
+    },
+    {
+      "trophyId": 28,
+      "trophyName": "Enchanter",
+      "trophyDetail": "Construct an Enchantment Table.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/e1c36db5-09e1-4910-a1d5-b2405a5cb1ca.PNG"
+    },
+    {
+      "trophyId": 29,
+      "trophyName": "Overkill",
+      "trophyDetail": "Deal nine hearts of damage in a single hit.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/6575de8d-3035-4497-9ab8-761d0f89d8e1.PNG"
+    },
+    {
+      "trophyId": 30,
+      "trophyName": "Librarian",
+      "trophyDetail": "Build some bookshelves to improve your enchantment table.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/46c72bea-3fc4-4236-b655-c9e8d8736cc7.PNG"
+    },
+    {
+      "trophyId": 31,
+      "trophyName": "Adventuring Time",
+      "trophyDetail": "Discover 17 of 40 biomes.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/bb41f786-1ced-4dbe-900a-8c1668da6bd9.PNG"
+    },
+    {
+      "trophyId": 32,
+      "trophyName": "Repopulation",
+      "trophyDetail": "Breed two cows with wheat.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/db110585-6b1f-4c64-9b5e-7dc0b952e541.PNG"
+    },
+    {
+      "trophyId": 33,
+      "trophyName": "Diamonds to you!",
+      "trophyDetail": "Throw diamonds at another player.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/f114bde0-2b10-477c-a895-0eba64671d89.PNG"
+    },
+    {
+      "trophyId": 34,
+      "trophyName": "Pork Chop",
+      "trophyDetail": "Cook and eat a pork chop.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/ee52ca09-0daf-4d90-b83d-6a6812ec6fb2.PNG"
+    },
+    {
+      "trophyId": 35,
+      "trophyName": "Passing the Time",
+      "trophyDetail": "Play for 100 days.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/d042261f-a1d3-4173-b2b7-b7bae15b9c0f.PNG"
+    },
+    {
+      "trophyId": 36,
+      "trophyName": "Archer",
+      "trophyDetail": "Kill a creeper with arrows.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/676ee79b-61ce-4b43-8e71-7d6a27272ab6.PNG"
+    },
+    {
+      "trophyId": 37,
+      "trophyName": "The Haggler",
+      "trophyDetail": "Acquire 30 Emeralds by trading with villagers or mining.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/6cdb4ef8-017b-49f3-869c-5c81bb1ffdfb.PNG"
+    },
+    {
+      "trophyId": 38,
+      "trophyName": "Pot Planter",
+      "trophyDetail": "Craft and place a Flower Pot.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/b89459ef-4684-42b8-862b-d197e505432f.PNG"
+    },
+    {
+      "trophyId": 39,
+      "trophyName": "It’s a Sign!",
+      "trophyDetail": "Craft and place a sign.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/c49e2529-5f55-429d-95bd-705264f1e725.PNG"
+    },
+    {
+      "trophyId": 40,
+      "trophyName": "Iron Belly",
+      "trophyDetail": "Stop starvation using Rotten Flesh.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/0abac89a-2784-40d7-af8d-10334fc891af.PNG"
+    },
+    {
+      "trophyId": 41,
+      "trophyName": "Have a Shearful Day",
+      "trophyDetail": "Use Shears to obtain wool from a sheep.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/883792ae-24cc-4d10-b8ec-b9713ccd0f0c.PNG"
+    },
+    {
+      "trophyId": 42,
+      "trophyName": "Rainbow Collection",
+      "trophyDetail": "Gather all 16 colours of wool.",
+      "trophyType": "silver",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/b5bbfd68-6248-458d-92b5-d6174203645b.PNG"
+    },
+    {
+      "trophyId": 43,
+      "trophyName": "Stayin’ Frosty",
+      "trophyDetail": "Swim in lava while having the Fire Resistance effect.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/83b782a7-977e-407a-9755-c769e132a64a.PNG"
+    },
+    {
+      "trophyId": 44,
+      "trophyName": "Chestful of Cobblestone",
+      "trophyDetail": "Mine 1,728 Cobblestone and place it in a chest.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/63dc02ce-bd45-45f9-b0b3-ec139df08d1a.PNG"
+    },
+    {
+      "trophyId": 45,
+      "trophyName": "Renewable Energy",
+      "trophyDetail": "Smelt wood trunks using charcoal to make more charcoal.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/f74cc825-b54b-45fa-8a7a-e76c69b4f8e2.PNG"
+    },
+    {
+      "trophyId": 46,
+      "trophyName": "Music to my Ears",
+      "trophyDetail": "Play a music disc in a Jukebox.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/fc5cdce7-0e98-4551-b6ae-9f2ae2363b64.PNG"
+    },
+    {
+      "trophyId": 47,
+      "trophyName": "Body Guard",
+      "trophyDetail": "Create an Iron Golem.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/b5d4e692-f883-4db7-a834-bd14bc3e7548.PNG"
+    },
+    {
+      "trophyId": 48,
+      "trophyName": "Iron Man",
+      "trophyDetail": "Wear a full suit of Iron armour.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/e3fdba75-8df3-4af7-97d2-88e6593275b1.PNG"
+    },
+    {
+      "trophyId": 49,
+      "trophyName": "Zombie Doctor",
+      "trophyDetail": "Cure a zombie villager.",
+      "trophyType": "gold",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/49adabdf-cb97-46e7-b831-a1b02655767e.PNG"
+    },
+    {
+      "trophyId": 50,
+      "trophyName": "Lion Hunter",
+      "trophyDetail": "Gain the trust of an Ocelot.",
+      "trophyType": "bronze",
+      "trophyHidden": false,
+      "trophyIconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41319_00/19a80024-af2a-400c-8c43-373e24b08704.PNG"
+    }
+  ]
+}

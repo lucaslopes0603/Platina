@@ -1,0 +1,1545 @@
+{
+  "game": {
+    "id": "psn-NPWR25017_00",
+    "title": "Persona 5 Royal",
+    "edition": "PS5 · jogo base",
+    "genre": "JRPG",
+    "year": 2022,
+    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/536be9f2-229e-4129-8ae9-64aea7f12ee9.png",
+    "npCommunicationId": "NPWR25017_00",
+    "total": 53,
+    "difficulty": 3,
+    "hours": "100–150"
+  },
+  "roadmap": {
+    "game": {
+      "genre": "JRPG",
+      "year": 2022
+    },
+    "difficulty": 3,
+    "hours": "100–150",
+    "playthroughs": 1,
+    "summary": "Uma campanha de Royal pode cobrir os 53 troféus. O foco é proteger o terceiro semestre, desenvolver os atributos sociais durante o ano e reservar horários para pequenas atividades que não são obrigatórias na história.",
+    "warning": "Guia da edição Royal PS5, não do Persona 5 original. Datas se referem ao calendário interno do jogo. Mantenha saves em rodízio antes de provas, novembro, dezembro e escolhas finais. Há spoilers nos detalhes protegidos. Tempo e dificuldade são estimativas editoriais, sem corrida completa de validação. Pesquisa desta sessão sem chamada paga.",
+    "missable": "Terceiro semestre, finais, romance, provas e atividades dependem do calendário. Priorize Maruki rank 9 até 17/11 e Strength rank 3 com incenso antes do fim de dezembro.",
+    "phases": [
+      {
+        "title": "Primeiros meses: estabeleça a rotina",
+        "time": "Abril–junho",
+        "description": "Resolva Palaces com folga e distribua os cinco atributos sociais. Aprenda os recursos de combate e fusão assim que forem apresentados.",
+        "tasks": [
+          "Obter negociação, Baton Pass, Technical e Disaster Shadow",
+          "Começar Maruki e acompanhar atributos",
+          "Iniciar Strength e fazer execuções disponíveis"
+        ]
+      },
+      {
+        "title": "Meio do ano: encaixe as atividades",
+        "time": "Julho–outubro",
+        "description": "Aproveite a abertura dos bairros para resolver atividades únicas sem concentrar tudo nos últimos dias.",
+        "tasks": [
+          "Levar Akechi ao rank 4 e visitar Jazz Jin",
+          "Começar maid café, loteria e máquina de garra",
+          "Subir Knowledge para provas e Guts para Iwai"
+        ]
+      },
+      {
+        "title": "Proteja novembro e dezembro",
+        "time": "Antes de 17/11 e do fim de dezembro",
+        "description": "Revise os bloqueios de calendário com saves separados. Finalize os recursos das gêmeas e não aceite encerramentos antecipados.",
+        "tasks": [
+          "Maruki rank 9 até 17/11",
+          "Strength rank 3 e incenso usado",
+          "Romance, primeiro lugar em prova e cinco atributos máximos"
+        ]
+      },
+      {
+        "title": "Terceiro semestre e revisão final",
+        "time": "Janeiro–fevereiro",
+        "description": "Conclua o conteúdo Royal e use os horários disponíveis para o que restou. O Reaper pode ficar para uma equipe bem preparada.",
+        "tasks": [
+          "Vencer o Reaper e fechar a categoria de Jose",
+          "Conferir cada atividade opcional restante",
+          "Completar o último Palace e assistir ao final"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "PSN — lista oficial de Persona 5 Royal PS5",
+        "url": "https://www.playstation.com/"
+      },
+      {
+        "title": "PlayStationTrophies — visão geral da platina Royal",
+        "url": "https://www.playstationtrophies.org/game/persona-5-royal/guide/"
+      },
+      {
+        "title": "RPG Site — terceiro semestre e decisões de finais (spoilers)",
+        "url": "https://www.rpgsite.net/feature/9612-persona-5-royal-endings-guide-interrogation-answers-how-to-get-the-true-ending"
+      },
+      {
+        "title": "RPG Site — respostas de aulas e provas de Royal",
+        "url": "https://www.rpgsite.net/feature/9602-persona-5-royal-exam-answers-class-test-solutions"
+      },
+      {
+        "title": "Neoseeker — atividades dos cinco atributos sociais",
+        "url": "https://www.neoseeker.com/persona-5-royal/Social_Stats"
+      },
+      {
+        "title": "Neoseeker — condições dos troféus de combate",
+        "url": "https://www.neoseeker.com/persona-5-royal/Trophies"
+      },
+      {
+        "title": "Steam Community — atividades opcionais e recursos de Royal",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2889915491"
+      },
+      {
+        "title": "XboxAchievements — recursos de Jose e Mementos (requisitos cruzados com PSN)",
+        "url": "https://www.xboxachievements.com/game/persona-5-royal/guide/"
+      },
+      {
+        "title": "BAI Gaming — Reaper em Royal sem o exploit de gripe",
+        "url": "https://bai-gaming.com/guides/persona5royal/defeat-reaper-easily-no-flu/"
+      },
+      {
+        "title": "GameLand — alternativa Safe e Reaper em Royal",
+        "url": "https://gameland.gg/persona-5-royal-how-to-beat-the-reaper-your-1-cheese-option/"
+      },
+      {
+        "title": "GameFAQs — recursos da Velvet Room em Royal",
+        "url": "https://gamefaqs.gamespot.com/ps4/260936-persona-5-royal/faqs/78212/velvet-room"
+      },
+      {
+        "title": "PlayStationTrophies — banho, loteria e roupas usadas",
+        "url": "https://www.playstationtrophies.org/game/persona-5-royal/print-guide/"
+      },
+      {
+        "title": "GameFAQs — carimbos do café e máquina de prêmios",
+        "url": "https://gamefaqs.gamespot.com/ps4/260936-persona-5-royal/faqs/78256/week-20-september-1st-september-11th"
+      },
+      {
+        "title": "PlayStationTrophies — atividades de Kichijoji na lista PS5",
+        "url": "https://www.playstationtrophies.org/game/persona-5-royal-na-v3/print-guide/"
+      },
+      {
+        "title": "Samurai Gamers — desbloqueio do Jazz Jin",
+        "url": "https://samurai-gamers.com/persona-5/jazz-jin-bar-guide/"
+      },
+      {
+        "title": "PlayStationTrophies — personalização com Iwai",
+        "url": "https://www.playstationtrophies.org/game/persona-5-royal-na/trophy/302158-professional-modification.html"
+      }
+    ],
+    "trophies": [
+      {
+        "id": "psn-0",
+        "name": "The Phenomenal Phantom Thief",
+        "type": "platinum",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/ebcbf265-f222-4ab5-9e61-7cd439a91825.png",
+        "category": "Platina",
+        "hard": false,
+        "tip": "",
+        "description": "Conquiste os outros 52 troféus de Royal.",
+        "steps": [
+          "Proteja a rota do terceiro semestre e complete as atividades únicas.",
+          "Confira a lista desta edição; troféus de Persona 5 original e prêmios de Thieves Den têm requisitos diferentes."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — visão geral da platina Royal",
+            "url": "https://www.playstationtrophies.org/game/persona-5-royal/guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Obtained all trophies."
+      },
+      {
+        "id": "psn-1",
+        "name": "Castle of Lust: Seized",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/9f0a9896-67df-441d-8b6d-069db8189305.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua o Palace do castelo.",
+        "steps": [
+          "Reserve dias para infiltração, bloqueios narrativos, carta de desafio e chefe do castelo; não deixe tudo para o último dia do prazo.",
+          "Use salas seguras para salvar e repor a equipe. Obtenha as três Will Seeds antes de derrotar o governante, quando estiver buscando Talent Thief.",
+          "Finalize o confronto e prossiga até o registro da conclusão da história."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Completed the castle Palace."
+      },
+      {
+        "id": "psn-2",
+        "name": "Museum of Vanity: Repossessed",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/eee420c0-36ef-48e5-a88a-574fdade3bad.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua o Palace do museu.",
+        "steps": [
+          "Reserve dias para infiltração, bloqueios narrativos, carta de desafio e chefe do museu; não deixe tudo para o último dia do prazo.",
+          "Use salas seguras para salvar e repor a equipe. Obtenha as três Will Seeds antes de derrotar o governante, quando estiver buscando Talent Thief.",
+          "Finalize o confronto e prossiga até o registro da conclusão da história."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Completed the museum Palace."
+      },
+      {
+        "id": "psn-3",
+        "name": "Bank of Gluttony: Cleaned Out",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/debb4857-f1f3-443c-b48b-103357aefc0c.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua o Palace do banco.",
+        "steps": [
+          "Reserve dias para infiltração, bloqueios narrativos, carta de desafio e chefe do banco; não deixe tudo para o último dia do prazo.",
+          "Use salas seguras para salvar e repor a equipe. Obtenha as três Will Seeds antes de derrotar o governante, quando estiver buscando Talent Thief.",
+          "Finalize o confronto e prossiga até o registro da conclusão da história."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Completed the bank Palace."
+      },
+      {
+        "id": "psn-4",
+        "name": "Pyramid of Wrath: Plundered",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/0dfb2035-a850-4cff-8335-97cfbccf590a.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua o Palace do pirâmide.",
+        "steps": [
+          "Reserve dias para infiltração, bloqueios narrativos, carta de desafio e chefe do pirâmide; não deixe tudo para o último dia do prazo.",
+          "Use salas seguras para salvar e repor a equipe. Obtenha as três Will Seeds antes de derrotar o governante, quando estiver buscando Talent Thief.",
+          "Finalize o confronto e prossiga até o registro da conclusão da história."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Completed the pyramid Palace."
+      },
+      {
+        "id": "psn-5",
+        "name": "Spaceport of Greed: Obliterated",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/90c92e51-e76b-4841-8f8c-61f1e165062b.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua o Palace do porto espacial.",
+        "steps": [
+          "Reserve dias para infiltração, bloqueios narrativos, carta de desafio e chefe do porto espacial; não deixe tudo para o último dia do prazo.",
+          "Use salas seguras para salvar e repor a equipe. Obtenha as três Will Seeds antes de derrotar o governante, quando estiver buscando Talent Thief.",
+          "Finalize o confronto e prossiga até o registro da conclusão da história."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Completed the spaceport Palace."
+      },
+      {
+        "id": "psn-6",
+        "name": "Casino of Jealousy: Bankrupted",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/db3c075d-bbeb-4281-8536-4c32c70ae69f.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua o Palace do cassino.",
+        "steps": [
+          "Reserve dias para infiltração, bloqueios narrativos, carta de desafio e chefe do cassino; não deixe tudo para o último dia do prazo.",
+          "Use salas seguras para salvar e repor a equipe. Obtenha as três Will Seeds antes de derrotar o governante, quando estiver buscando Talent Thief.",
+          "Finalize o confronto e prossiga até o registro da conclusão da história."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Completed the casino Palace."
+      },
+      {
+        "id": "psn-7",
+        "name": "Cruiser of Pride: Capsized",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/2380c4a0-6aa7-4abc-a3b8-015e178f4311.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua o Palace do navio.",
+        "steps": [
+          "Reserve dias para infiltração, bloqueios narrativos, carta de desafio e chefe do navio; não deixe tudo para o último dia do prazo.",
+          "Use salas seguras para salvar e repor a equipe. Obtenha as três Will Seeds antes de derrotar o governante, quando estiver buscando Talent Thief.",
+          "Finalize o confronto e prossiga até o registro da conclusão da história."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Completed the cruise ship Palace."
+      },
+      {
+        "id": "psn-8",
+        "name": "The Thorough Trickster",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/1c8a3e09-f7db-47a4-9bdc-a47ad0e65c63.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Conclua a progressão principal de Mementos.",
+        "steps": [
+          "Desça os blocos disponíveis durante o ano, em vez de deixar toda a exploração para o fim.",
+          "Quando a história liberar a parte final, avance pelos objetivos e vença os confrontos obrigatórios."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Completed Mementos."
+      },
+      {
+        "id": "psn-9",
+        "name": "Take Back the Future",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/1e1c6184-fe03-42db-a553-1843364ae25b.png",
+        "category": "Calendário",
+        "hard": true,
+        "tip": "Akechi e Yoshizawa acrescentam conteúdo, mas Maruki é o requisito central para abrir o semestre. Não confunda cenas extras com condição obrigatória da platina.",
+        "description": "Conclua todos os Palaces, incluindo o de Royal.",
+        "steps": [
+          "Priorize Takuto Maruki até rank 9 antes de sua saída em novembro: planeje concluir até 17/11.",
+          "Proteja os finais da história em novembro e dezembro; recuse as saídas que encerram a jornada antecipadamente.",
+          "No terceiro semestre, recuse a realidade oferecida e complete a nova infiltração e o confronto dentro do prazo.",
+          "Mantenha saves anteriores às grandes decisões; terminar apenas o conteúdo do original não cobre este troféu."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "RPG Site — terceiro semestre e decisões de finais (spoilers)",
+            "url": "https://www.rpgsite.net/feature/9612-persona-5-royal-endings-guide-interrogation-answers-how-to-get-the-true-ending"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Completed every Palace."
+      },
+      {
+        "id": "psn-10",
+        "name": "The Path Chosen",
+        "type": "gold",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/5d2e2e71-12f2-4011-a10e-5fbaf306224c.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Assista ao final.",
+        "steps": [
+          "Prossiga após o último confronto até a conclusão narrativa.",
+          "Para uma única campanha com a platina, siga a rota Royal descrita em Take Back the Future e mantenha saves antes das decisões."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "RPG Site — terceiro semestre e decisões de finais (spoilers)",
+            "url": "https://www.rpgsite.net/feature/9612-persona-5-royal-endings-guide-interrogation-answers-how-to-get-the-true-ending"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Watched the ending."
+      },
+      {
+        "id": "psn-11",
+        "name": "Spirit of Rebellion",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/e65dbb27-4ca7-4619-82b2-4db35db0ee80.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Obtenha Arsène.",
+        "steps": [
+          "Avance pelo início da campanha.",
+          "Conclua a sequência de despertar e seu tutorial de combate."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Obtained Arsène."
+      },
+      {
+        "id": "psn-12",
+        "name": "Phantom Thieves: Assemble!",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/722e158a-c9b4-482c-9ed2-a90056b6ceea.png",
+        "category": "História",
+        "hard": false,
+        "tip": "",
+        "description": "Estabeleça o grupo de ladrões.",
+        "steps": [
+          "Avance na abertura do primeiro Palace.",
+          "Prossiga pelas cenas até a formação do grupo ser registrada."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Established your own squad of thieves."
+      },
+      {
+        "id": "psn-13",
+        "name": "One Step at a Time",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/8397ac60-48ea-4026-9316-14800bedc47d.png",
+        "category": "Mementos",
+        "hard": false,
+        "tip": "",
+        "description": "Complete um pedido de Mementos.",
+        "steps": [
+          "Aceite um pedido e confira os detalhes do alvo antes de entrar.",
+          "Localize-o na área indicada, vença a luta e confirme a resolução."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Completed a Mementos request."
+      },
+      {
+        "id": "psn-14",
+        "name": "A Most Studious Disguise",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/cb620aa7-e50f-4e82-9c94-b2274b4ff59c.png",
+        "category": "Calendário",
+        "hard": true,
+        "tip": "",
+        "description": "Fique em primeiro nas provas.",
+        "steps": [
+          "Eleve Knowledge e mantenha um save antes de uma época de provas; mirar rank 5 dá margem para as provas tardias.",
+          "Confira cada resposta na tabela específica de Royal, escolhendo a data correspondente.",
+          "Responda corretamente ao conjunto de dias e espere a divulgação dos resultados.",
+          "Se falhar, reveja tanto as respostas quanto o nível de Knowledge; acertar as perguntas sozinho não garante a melhor classificação."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "RPG Site — respostas de aulas e provas de Royal",
+            "url": "https://www.rpgsite.net/feature/9602-persona-5-royal-exam-answers-class-test-solutions"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Scored the highest on your exams."
+      },
+      {
+        "id": "psn-15",
+        "name": "Pure Perfection",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/240b9e63-011e-4920-8d69-3555d7b2f76a.png",
+        "category": "Calendário",
+        "hard": true,
+        "tip": "Faça uma revisão mensal dos cinco ranks; não precisa maximizar todos os Confidants para esta platina.",
+        "description": "Leve os cinco atributos sociais ao máximo.",
+        "steps": [
+          "Distribua atividades entre Knowledge, Guts, Proficiency, Kindness e Charm desde o começo.",
+          "Aproveite leitura no transporte, palavras cruzadas e cuidados da planta quando disponíveis para poupar horários.",
+          "Escolha atividades de dia e de noite com base no atributo que está atrasado; evite continuar investindo apenas no que já chegou ao máximo.",
+          "Antes do fim do calendário, confira os cinco ranks 5. Um novo ciclo preserva esses atributos, mas pode exigir muitas horas extras de campanha."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — atividades dos cinco atributos sociais",
+            "url": "https://www.neoseeker.com/persona-5-royal/Social_Stats"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Maxed out all social stats."
+      },
+      {
+        "id": "psn-16",
+        "name": "Tokyo Tourist",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/64acbe83-938b-4626-b79c-e5c3b2185135.png",
+        "category": "Relacionamentos",
+        "hard": false,
+        "tip": "",
+        "description": "Saia com alguém para um ponto de encontro.",
+        "steps": [
+          "Desbloqueie um local de passeio e combine uma saída em horário livre com um Confidant.",
+          "Escolha o destino e conclua o passeio opcional; não dependa apenas de visitas obrigatórias da história."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — condições dos troféus de combate",
+            "url": "https://www.neoseeker.com/persona-5-royal/Trophies"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Went to a hangout spot with someone."
+      },
+      {
+        "id": "psn-17",
+        "name": "My Closest Partner",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/2a8d7ebf-1b49-405f-90e5-d9d7693a2764.png",
+        "category": "Relacionamentos",
+        "hard": false,
+        "tip": "A platina exige uma relação especial, não romances simultâneos com todas as personagens.",
+        "description": "Inicie um relacionamento romântico.",
+        "steps": [
+          "Escolha uma personagem com rota de romance e desenvolva o Confidant.",
+          "Salve antes da escolha que separa amizade e romance; aceite a relação especial e conclua a cena."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — condições dos troféus de combate",
+            "url": "https://www.neoseeker.com/persona-5-royal/Trophies"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Entered a special relationship."
+      },
+      {
+        "id": "psn-18",
+        "name": "True Confidence",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/de9760c9-c0f8-4cd5-8276-193cf4a42459.png",
+        "category": "Relacionamentos",
+        "hard": false,
+        "tip": "",
+        "description": "Maximize um Confidant.",
+        "steps": [
+          "Escolha um vínculo e acompanhe disponibilidade, atributos e pedidos que bloqueiem o próximo rank.",
+          "Conclua a sequência até rank MAX; os vínculos que avançam pela história também podem cumprir o requisito."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — visão geral da platina Royal",
+            "url": "https://www.playstationtrophies.org/game/persona-5-royal/guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Maxed out one of your Confidants."
+      },
+      {
+        "id": "psn-19",
+        "name": "Awakening the Phantom Thieves",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/da498389-b28c-42c3-8044-23d1d8733c5e.png",
+        "category": "Relacionamentos",
+        "hard": false,
+        "tip": "",
+        "description": "Evolua a Persona de um integrante.",
+        "steps": [
+          "Desenvolva até MAX o vínculo de um integrante que tenha evolução de Persona.",
+          "Assista ao despertar resultante e confirme a transformação."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — condições dos troféus de combate",
+            "url": "https://www.neoseeker.com/persona-5-royal/Trophies"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Evolved a party member's Persona."
+      },
+      {
+        "id": "psn-20",
+        "name": "I am Thou...",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/377d7833-a577-44e5-9ace-8a515991f383.png",
+        "category": "Combate",
+        "hard": false,
+        "tip": "",
+        "description": "Recrute uma Persona pela negociação.",
+        "steps": [
+          "Derrube os inimigos para iniciar um Hold Up.",
+          "Peça o poder da Shadow e responda de forma adequada ao seu temperamento, mantendo espaço no estoque de Personas."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — condições dos troféus de combate",
+            "url": "https://www.neoseeker.com/persona-5-royal/Trophies"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Obtained a Persona through negotiation."
+      },
+      {
+        "id": "psn-21",
+        "name": "Tactical Teamwork",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/05302c0a-a16d-428b-8b91-d320ca6bfec2.png",
+        "category": "Combate",
+        "hard": false,
+        "tip": "",
+        "description": "Execute um Baton Pass.",
+        "steps": [
+          "Obtenha um One More ao acertar fraqueza ou crítico.",
+          "Passe o turno a um aliado usando a opção Baton Pass; faça isso fora da demonstração inicial."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — condições dos troféus de combate",
+            "url": "https://www.neoseeker.com/persona-5-royal/Trophies"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Performed a Baton Pass."
+      },
+      {
+        "id": "psn-22",
+        "name": "Let's Blow It Up",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/fcb8e615-a9bd-429c-a61b-1cb8132c1ee6.png",
+        "category": "Combate",
+        "hard": false,
+        "tip": "",
+        "description": "Elimine um inimigo com a explosão de uma Disaster Shadow.",
+        "steps": [
+          "Identifique a Shadow com aura de Disaster e deixe outro inimigo com pouca vida perto dela.",
+          "Derrote a Disaster Shadow para que a explosão finalize o alvo restante."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — condições dos troféus de combate",
+            "url": "https://www.neoseeker.com/persona-5-royal/Trophies"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Defeated enemies via Disaster Shadow explosion."
+      },
+      {
+        "id": "psn-23",
+        "name": "You'd Better Hang On!",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/897b4c61-3c20-418c-97e9-708f9cc8ddda.png",
+        "category": "Exploração",
+        "hard": false,
+        "tip": "",
+        "description": "Use o gancho.",
+        "steps": [
+          "Avance até o tutorial do grappling hook em Royal.",
+          "Interaja com o ponto de gancho indicado e complete a travessia."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Used the grappling hook."
+      },
+      {
+        "id": "psn-24",
+        "name": "Technician",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/e116e293-82a4-41ce-bf65-4a2593009176.png",
+        "category": "Combate",
+        "hard": false,
+        "tip": "",
+        "description": "Aplique um Technical.",
+        "steps": [
+          "Cause um estado como sono, choque ou congelamento em uma Shadow vulnerável.",
+          "Use um ataque compatível com o estado e confira a indicação Technical no resultado."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — condições dos troféus de combate",
+            "url": "https://www.neoseeker.com/persona-5-royal/Trophies"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Triggered a Technical."
+      },
+      {
+        "id": "psn-25",
+        "name": "Talent Thief",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/517d0a16-ec5e-471c-b170-ac530696c73b.png",
+        "category": "Exploração",
+        "hard": false,
+        "tip": "",
+        "description": "Obtenha um acessório de habilidade de um Palace.",
+        "steps": [
+          "Encontre as três Will Seeds do mesmo Palace antes de concluir a infiltração.",
+          "Reúna o cristal e vença o governante; leve o item a Jose quando a transformação em anel estiver disponível.",
+          "Confira o acessório resultante no inventário. Faça isso em um Palace inicial para evitar depender do final do calendário."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Steam Community — atividades opcionais e recursos de Royal",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2889915491"
+          }
+        ],
+        "spoiler": true,
+        "officialRequirement": "Obtained a Skill Accessory from a Palace ruler.",
+        "videos": [
+          {
+            "title": "Talent Thief — obtenção do acessório",
+            "channel": "ZestraX",
+            "edition": "Persona 5 Royal · PS4 (2020)",
+            "note": "Royal PS4 (2020). Demonstração do objetivo; o requisito PSN é um acessório de habilidade, apesar de a descrição externa usar “Skill Card”.",
+            "url": "https://www.youtube.com/watch?v=c27jufIfGmk",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-26",
+        "name": "The Purpose of a Thief",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/dfb04d79-5436-4cf7-9e8e-6b8e0dc55f40.png",
+        "category": "Combate",
+        "hard": false,
+        "tip": "",
+        "description": "Obtenha um Treasure Demon.",
+        "steps": [
+          "Procure as joias que viram Treasure Demons nos Palaces ou em Mementos.",
+          "Derrube um deles e negocie sua entrada, com um espaço livre no estoque; apenas derrotá-lo não é recrutá-lo."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Neoseeker — condições dos troféus de combate",
+            "url": "https://www.neoseeker.com/persona-5-royal/Trophies"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Obtained a Treasure Demon."
+      },
+      {
+        "id": "psn-27",
+        "name": "It's Showtime!",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/1c323a9c-2cf6-49a0-863a-d7fc74fb8a18.png",
+        "category": "Combate",
+        "hard": false,
+        "tip": "",
+        "description": "Execute um Showtime.",
+        "steps": [
+          "Avance na história até liberar os ataques Showtime.",
+          "Em combate, use a opção quando o aviso surgir e deixe a animação terminar."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Performed a Showtime attack."
+      },
+      {
+        "id": "psn-28",
+        "name": "Jose's Favorite Customer",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/e5fe99c7-20fb-4be6-9cfb-849dda22d19d.png",
+        "category": "Mementos",
+        "hard": false,
+        "tip": "",
+        "description": "Troque flores com Jose.",
+        "steps": [
+          "Recolha flores durante uma visita a Mementos.",
+          "Encontre Jose nessa visita e compre um item com elas antes de sair."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "XboxAchievements — recursos de Jose e Mementos (requisitos cruzados com PSN)",
+            "url": "https://www.xboxachievements.com/game/persona-5-royal/guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Traded in flowers while in Mementos."
+      },
+      {
+        "id": "psn-29",
+        "name": "The Phantom Philatelist",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/e0d92b0b-837b-47e6-94db-feae37b4f926.png",
+        "category": "Mementos",
+        "hard": false,
+        "tip": "",
+        "description": "Use carimbos com Jose.",
+        "steps": [
+          "Interaja com os postos de carimbos de Mementos.",
+          "Ao encontrar Jose, abra a alteração de cognição e aplique carimbos em uma categoria."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "XboxAchievements — recursos de Jose e Mementos (requisitos cruzados com PSN)",
+            "url": "https://www.xboxachievements.com/game/persona-5-royal/guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Traded in stamps while in Mementos."
+      },
+      {
+        "id": "psn-30",
+        "name": "The Search for Power",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/327f3cfd-874f-4cfd-b10e-833ae9701515.png",
+        "category": "Mementos",
+        "hard": false,
+        "tip": "",
+        "description": "Maximize uma categoria de cognição.",
+        "steps": [
+          "Reúna carimbos nas saídas e em pontos ocultos de Mementos.",
+          "Invista em uma categoria de bônus até seu limite; Items é uma opção de menor custo, com 30 carimbos no total.",
+          "Confira o nível máximo dessa categoria. Não é necessário preencher todas as categorias para este troféu."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "XboxAchievements — recursos de Jose e Mementos (requisitos cruzados com PSN)",
+            "url": "https://www.xboxachievements.com/game/persona-5-royal/guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Completely changed the cognition of Mementos."
+      },
+      {
+        "id": "psn-31",
+        "name": "The Deviated Cognition",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/622ad956-4e1b-4f78-8da8-41432b67b407.png",
+        "category": "Mementos",
+        "hard": false,
+        "tip": "",
+        "description": "Encontre uma distorção de Mementos.",
+        "steps": [
+          "Explore novos pisos e repita transições se ainda faltar este evento.",
+          "Ao surgir um piso de condição especial, avance até o aviso correspondente; a ocorrência é aleatória."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Steam Community — atividades opcionais e recursos de Royal",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2889915491"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Encountered a deviation in Mementos."
+      },
+      {
+        "id": "psn-32",
+        "name": "Unsurpassed Rebel",
+        "type": "silver",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/3b137b1d-b00f-4f47-b755-241e1210128e.png",
+        "category": "Chefe",
+        "hard": true,
+        "tip": "Não entre só para testar sem salvar: a morte de Joker pode encerrar a tentativa. O guia não depende de Personas de DLC.",
+        "description": "Vença o Reaper em Royal.",
+        "steps": [
+          "Deixe o confronto para uma equipe avançada, com cura coletiva, recuperação de SP e proteção contra mortes instantâneas de Joker.",
+          "Salve antes da expedição, espere em um piso de Mementos até ouvir correntes e encontre o Reaper.",
+          "Mantenha ataque e defesa reduzidos no inimigo quando possível, cure antes de gastar todos os turnos em dano e use seus melhores ataques nas aberturas.",
+          "Se preferir Safe, faça um save separado: essa dificuldade oferece continuações, mas não permite voltar a uma dificuldade maior naquele estado de jogo.",
+          "A estratégia de morrer de Despair durante a gripe do Persona 5 original não funciona em Royal."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "BAI Gaming — Reaper em Royal sem o exploit de gripe",
+            "url": "https://bai-gaming.com/guides/persona5royal/defeat-reaper-easily-no-flu/"
+          },
+          {
+            "title": "GameLand — alternativa Safe e Reaper em Royal",
+            "url": "https://gameland.gg/persona-5-royal-how-to-beat-the-reaper-your-1-cheese-option/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Conquered the Reaper.",
+        "videos": [
+          {
+            "title": "Reaper — alternativa em dificuldade Safe",
+            "channel": "",
+            "edition": "Persona 5 Royal · PS4 (2020)",
+            "note": "A demonstração usa Safe. Salve em outro slot antes: não é possível elevar a dificuldade depois naquele estado do jogo. Não utiliza o exploit de gripe do original.",
+            "url": "https://www.youtube.com/watch?v=D5KfmAFxNxs",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-33",
+        "name": "A Deadly Debut",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/503e0228-e34d-4fad-b0b9-5a5b0addd2bd.png",
+        "category": "Velvet Room",
+        "hard": false,
+        "tip": "",
+        "description": "Faça uma fusão normal na Velvet Room.",
+        "steps": [
+          "Registre Personas importantes no Compendium.",
+          "Depois da introdução, escolha uma fusão de duas Personas que Joker possa criar e confirme a execução."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GameFAQs — recursos da Velvet Room em Royal",
+            "url": "https://gamefaqs.gamespot.com/ps4/260936-persona-5-royal/faqs/78212/velvet-room"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Performed a Guillotine execution."
+      },
+      {
+        "id": "psn-34",
+        "name": "Efficient Executioner",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/9280a8eb-e0ce-4403-99d3-e13d73b16e49.png",
+        "category": "Velvet Room",
+        "hard": false,
+        "tip": "",
+        "description": "Faça uma fusão de grupo.",
+        "steps": [
+          "Inicie Strength com as gêmeas, entregando a Persona pedida com a habilidade correta; rank 1 libera Group Guillotine.",
+          "Escolha uma receita especial com três ou mais componentes que seu nível e estoque permitam e conclua a fusão."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GameFAQs — recursos da Velvet Room em Royal",
+            "url": "https://gamefaqs.gamespot.com/ps4/260936-persona-5-royal/faqs/78212/velvet-room"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Performed a Group Guillotine execution.",
+        "videos": [
+          {
+            "title": "Group Guillotine — liberar e fazer a fusão de grupo",
+            "channel": "The Commissioner of Games",
+            "edition": "Persona 5 Royal · PS4 (2020)",
+            "note": "Gravação de Royal para PS4 (2020), usada como referência de mecânica na edição PS5.",
+            "url": "https://www.youtube.com/watch?v=oY2z4qQOfsw",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-35",
+        "name": "Intensive Training",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/31704263-6bbf-4024-ad7b-9e864e02d91c.png",
+        "category": "Velvet Room",
+        "hard": false,
+        "tip": "Ter incenso no inventário não basta: é preciso usá-lo durante o confinamento.",
+        "description": "Use incenso em uma Persona em Lockdown.",
+        "steps": [
+          "Leve Strength até rank 3 para liberar Lockdown e obtenha incenso em Kichijoji ou com Jose.",
+          "Coloque uma Persona em Lockdown e aplique o incenso quando solicitado.",
+          "Faça isso antes das mudanças de disponibilidade das gêmeas no fim de dezembro; conserve um save anterior."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GameFAQs — recursos da Velvet Room em Royal",
+            "url": "https://gamefaqs.gamespot.com/ps4/260936-persona-5-royal/faqs/78212/velvet-room"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Used Incense on a Persona in Lockdown.",
+        "videos": [
+          {
+            "title": "Lockdown e incenso — Intensive Training",
+            "channel": "The Commissioner of Games",
+            "edition": "Persona 5 Royal · PS4 (2020)",
+            "note": "Gravação de Royal para PS4 (2020), usada como referência de mecânica na edição PS5.",
+            "url": "https://www.youtube.com/watch?v=2Q3-YiYnNkU",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      },
+      {
+        "id": "psn-36",
+        "name": "Success Built on Sacrifice",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/fb8e0512-58b1-4a39-b9fb-9505038c8df6.png",
+        "category": "Velvet Room",
+        "hard": false,
+        "tip": "",
+        "description": "Execute um Gallows.",
+        "steps": [
+          "Espere a história liberar o fortalecimento por sacrifício.",
+          "Escolha a Persona que receberá experiência e outra para sacrificar, conferindo as duas antes de confirmar."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GameFAQs — recursos da Velvet Room em Royal",
+            "url": "https://gamefaqs.gamespot.com/ps4/260936-persona-5-royal/faqs/78212/velvet-room"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Performed a Gallows execution."
+      },
+      {
+        "id": "psn-37",
+        "name": "Accident-Prone",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/5280689d-4b58-4a24-9397-5f49a9c0be25.png",
+        "category": "Velvet Room",
+        "hard": false,
+        "tip": "",
+        "description": "Execute uma fusão durante Fusion Alarm.",
+        "steps": [
+          "Depois de liberar alarmes, combata até a Velvet Room sinalizar um.",
+          "Entre enquanto o alarme estiver ativo e realize uma execução de fusão; não é necessário forçar um acidente específico."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GameFAQs — recursos da Velvet Room em Royal",
+            "url": "https://gamefaqs.gamespot.com/ps4/260936-persona-5-royal/faqs/78212/velvet-room"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Performed an execution during a Fusion Alarm."
+      },
+      {
+        "id": "psn-38",
+        "name": "A Grand Experiment",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/887db487-7753-43b7-94bf-d0e748133994.png",
+        "category": "Velvet Room",
+        "hard": false,
+        "tip": "",
+        "description": "Use a Electric Chair.",
+        "steps": [
+          "Espere a liberação da opção de transformar Persona em item.",
+          "Tenha o material-base exigido, escolha uma Persona dispensável e confirme a execução."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GameFAQs — recursos da Velvet Room em Royal",
+            "url": "https://gamefaqs.gamespot.com/ps4/260936-persona-5-royal/faqs/78212/velvet-room"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Performed an Electric Chair execution."
+      },
+      {
+        "id": "psn-39",
+        "name": "Leblanc Buffer",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/f4fc19a7-0aa3-4b4e-9c2a-212320410655.png",
+        "category": "Cidade",
+        "hard": false,
+        "tip": "",
+        "description": "Limpe o Leblanc.",
+        "steps": [
+          "Em horário disponível, espere o café ficar sem clientes.",
+          "Interaja com o banheiro e escolha limpar o estabelecimento."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Steam Community — atividades opcionais e recursos de Royal",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2889915491"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Cleaned up in Leblanc."
+      },
+      {
+        "id": "psn-40",
+        "name": "Punch That Clock!",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/23faa932-d242-4d0f-905a-83da1c00a580.png",
+        "category": "Cidade",
+        "hard": false,
+        "tip": "",
+        "description": "Trabalhe em um emprego.",
+        "steps": [
+          "Consulte o anúncio de trabalho e aceite uma vaga para a qual tenha os requisitos.",
+          "Visite o local no horário de expediente e complete um turno."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Worked a part-time job."
+      },
+      {
+        "id": "psn-41",
+        "name": "Batter Up!",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/1e349c1b-2387-472d-ad42-c932d7150021.png",
+        "category": "Cidade",
+        "hard": false,
+        "tip": "",
+        "description": "Acerte uma bola no batting cage.",
+        "steps": [
+          "Visite o local em Yongen-Jaya e pague uma sessão.",
+          "Alinhe o taco com a trajetória e ajuste o momento do balanço até acertar; não precisa ser home run."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Steam Community — atividades opcionais e recursos de Royal",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2889915491"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Scored a hit at the batting cages."
+      },
+      {
+        "id": "psn-42",
+        "name": "Getting the Vapors",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/a0436b5d-96bf-4336-aad4-c53b1cd0c32b.png",
+        "category": "Cidade",
+        "hard": false,
+        "tip": "",
+        "description": "Passe mal de calor no banho.",
+        "steps": [
+          "Salve antes de uma noite chuvosa e visite a casa de banho em frente ao Leblanc.",
+          "Escolha ficar mais tempo quando houver a opção e busque o resultado de exaustão.",
+          "Se ocorrer apenas o bônus positivo, tente novamente em outra ocasião ou recarregue o save anterior."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — banho, loteria e roupas usadas",
+            "url": "https://www.playstationtrophies.org/game/persona-5-royal/print-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Couldn't take the heat in the bathhouse."
+      },
+      {
+        "id": "psn-43",
+        "name": "Easy Money",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/4d9d2114-abdf-460d-a09b-98fe631e0042.png",
+        "category": "Cidade",
+        "hard": false,
+        "tip": "",
+        "description": "Ganhe na loteria.",
+        "steps": [
+          "Compre um bilhete na área da estação de Shibuya.",
+          "Se for bilhete semanal, volte após o sorteio e confira o resultado. Repita até obter um prêmio; comprar o bilhete sozinho não conclui o objetivo."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — banho, loteria e roupas usadas",
+            "url": "https://www.playstationtrophies.org/game/persona-5-royal/print-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Won the lottery."
+      },
+      {
+        "id": "psn-44",
+        "name": "Going Against the Crane",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/1446e272-0a72-42cc-9d65-ea88b30619d0.png",
+        "category": "Cidade",
+        "hard": false,
+        "tip": "",
+        "description": "Ganhe um prêmio na máquina de garra.",
+        "steps": [
+          "Quando Akihabara estiver disponível, vá ao fliperama e jogue na máquina de garra.",
+          "Repita dentro das tentativas permitidas e volte em outros dias até ganhar um brinquedo."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GameFAQs — carimbos do café e máquina de prêmios",
+            "url": "https://gamefaqs.gamespot.com/ps4/260936-persona-5-royal/faqs/78256/week-20-september-1st-september-11th"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Scored a prize in the crane game."
+      },
+      {
+        "id": "psn-45",
+        "name": "Trash Into Treasure",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/cfd1f9a1-0ab4-407a-bc81-107d4599cc64.png",
+        "category": "Cidade",
+        "hard": false,
+        "tip": "",
+        "description": "Venda roupa usada em Kichijoji.",
+        "steps": [
+          "Guarde uma peça suja obtida nas explorações, antes de lavá-la.",
+          "Visite Furugi no Neuchi e venda a peça pelo serviço da loja."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — banho, loteria e roupas usadas",
+            "url": "https://www.playstationtrophies.org/game/persona-5-royal/print-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Sold old clothing at Furugi no Neuchi."
+      },
+      {
+        "id": "psn-46",
+        "name": "Dartslinger",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/bf1bce78-89ba-430d-99f8-50206ca1a8b5.png",
+        "category": "Cidade",
+        "hard": false,
+        "tip": "",
+        "description": "Jogue dardos.",
+        "steps": [
+          "Libere Kichijoji e o Penguin Sniper.",
+          "Escolha uma sessão de dardos com um companheiro e conclua o jogo."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — atividades de Kichijoji na lista PS5",
+            "url": "https://www.playstationtrophies.org/game/persona-5-royal-na-v3/print-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Played a game of darts."
+      },
+      {
+        "id": "psn-47",
+        "name": "A Hustler's Journey",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/dbe9ef55-644d-4fac-b4e4-b4e9717d331d.png",
+        "category": "Cidade",
+        "hard": false,
+        "tip": "",
+        "description": "Jogue bilhar.",
+        "steps": [
+          "Visite o Penguin Sniper em Kichijoji durante um horário livre.",
+          "Pague uma sessão de bilhar e assista à atividade até o fim."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — atividades de Kichijoji na lista PS5",
+            "url": "https://www.playstationtrophies.org/game/persona-5-royal-na-v3/print-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Played a game of billiards."
+      },
+      {
+        "id": "psn-48",
+        "name": "A Night in Kichijoji",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/b668d8d7-20b5-4c61-ac53-8def8ac27107.png",
+        "category": "Calendário",
+        "hard": false,
+        "tip": "Reserve essa atividade antes de perder a disponibilidade para progredir Justice no calendário.",
+        "description": "Visite o clube de jazz.",
+        "steps": [
+          "Suba o Confidant Justice de Akechi até rank 4 para conhecer o Jazz Jin.",
+          "Em uma noite livre posterior, pague a entrada e convide alguém para uma visita opcional."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "Samurai Gamers — desbloqueio do Jazz Jin",
+            "url": "https://samurai-gamers.com/persona-5/jazz-jin-bar-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Attended the jazz club."
+      },
+      {
+        "id": "psn-49",
+        "name": "A Serene Experience",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/079701f9-c3e8-42c0-8cd7-143aeb477c06.png",
+        "category": "Cidade",
+        "hard": false,
+        "tip": "",
+        "description": "Passe um tempo no templo.",
+        "steps": [
+          "Visite o templo de Kichijoji durante o dia.",
+          "Converse com o responsável e aceite a atividade de meditação até concluir a cena."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — atividades de Kichijoji na lista PS5",
+            "url": "https://www.playstationtrophies.org/game/persona-5-royal-na-v3/print-guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Visited a temple."
+      },
+      {
+        "id": "psn-50",
+        "name": "Professional Modification",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/90488248-1aa2-44da-938a-d20431414ec1.png",
+        "category": "Cidade",
+        "hard": false,
+        "tip": "",
+        "description": "Personalize uma arma com Iwai.",
+        "steps": [
+          "Chegue ao rank 4 de Guts para iniciar Hanged Man com Iwai.",
+          "Depois de estabelecer o vínculo, selecione a personalização de uma arma na loja e confirme uma modificação."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "PlayStationTrophies — personalização com Iwai",
+            "url": "https://www.playstationtrophies.org/game/persona-5-royal-na/trophy/302158-professional-modification.html"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Customized a gun."
+      },
+      {
+        "id": "psn-51",
+        "name": "Angler's Debut",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/b6619e0f-6842-4b3c-bb43-67b87b99e247.png",
+        "category": "Cidade",
+        "hard": false,
+        "tip": "",
+        "description": "Pesque em Ichigaya.",
+        "steps": [
+          "Libere o local por convite ou pelo livro Fishpond Spotter.",
+          "Visite em um horário livre, compre a sessão, lance a isca e fisgue um peixe; conclua a atividade."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "XboxAchievements — recursos de Jose e Mementos (requisitos cruzados com PSN)",
+            "url": "https://www.xboxachievements.com/game/persona-5-royal/guide/"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Passed time at the fishing pond."
+      },
+      {
+        "id": "psn-52",
+        "name": "Master of Akihabara",
+        "type": "bronze",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/e3727e49-90a3-4523-b273-d9cec80a4e95.png",
+        "category": "Calendário",
+        "hard": true,
+        "tip": "",
+        "description": "Peça o menu especial do maid café.",
+        "steps": [
+          "Depois de liberar Akihabara, comece as visitas ao café com antecedência.",
+          "Acumule 20 carimbos, recebidos conforme o gasto: quatro visitas de ¥5.000 são uma rota simples.",
+          "Volte após preencher o cartão e peça o atendimento especial.",
+          "Reserve o dinheiro e vários horários livres. Uma visita isolada no último dia do calendário não resolve esta sequência."
+        ],
+        "references": [
+          {
+            "title": "PSN — lista oficial de Persona 5 Royal PS5",
+            "url": "https://www.playstation.com/"
+          },
+          {
+            "title": "GameFAQs — carimbos do café e máquina de prêmios",
+            "url": "https://gamefaqs.gamespot.com/ps4/260936-persona-5-royal/faqs/78256/week-20-september-1st-september-11th"
+          }
+        ],
+        "spoiler": false,
+        "officialRequirement": "Ordered from the special menu at the maid café.",
+        "videos": [
+          {
+            "title": "Maid café — caminho até o menu especial",
+            "channel": "ZestraX",
+            "edition": "Persona 5 Royal · PS4 (2020)",
+            "note": "Gravação de Royal para PS4 (2020), usada como referência de mecânica na edição PS5.",
+            "url": "https://www.youtube.com/watch?v=-eculvzLENA",
+            "checkedAt": "2026-12-29",
+            "verification": "title-description"
+          }
+        ]
+      }
+    ],
+    "source": "session-research",
+    "preview": false,
+    "officialList": true,
+    "authoredAt": "2026-12-29",
+    "generatedAt": "2026-12-29T18:55:40.456Z",
+    "revision": "2026-12-29.3"
+  }
+}

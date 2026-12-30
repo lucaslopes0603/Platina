@@ -1,0 +1,57 @@
+# Estado atual
+
+Atualizado em: 2026-12-29. Este arquivo registra evidência, não apenas intenção.
+
+## Objetivo ativo
+
+Conta PlayStation conectada e cinco guias pesquisados disponíveis sem créditos API. Além de Sonic X Shadow Generations, o usuário confirmou GTA VI, Amnesia: The Bunker, Persona 5 Royal e Minecraft PS5. O usuário não consegue cadastrar cartão/adicionar saldo e escolheu continuar sob essa restrição.
+
+## Implementado
+
+- Aplicação React/Vite com servidor Express local, em português brasileiro.
+- Dashboard, catálogo inicial de 12 jogos, biblioteca, favoritos, busca, filtros, anotações, exportação JSON e controle de spoilers.
+- Guia editorial demonstrativo de Ghost of Tsushima com 8 conquistas selecionadas, imagens e fontes. Não é a lista completa de 52 troféus.
+- Adaptador PSN para autenticação e importação de jogos PS5 e troféus do grupo base; sincronização manual pelo site.
+- Geração via Responses API com busca na web, JSON Schema e conferência da lista oficial quando anexada.
+- Assistente local `npm run setup`, diagnóstico `npm run doctor`, harness de documentação e skill `platina-project`.
+- Prompt de produção separado e versionado em `server/prompts/roadmap.mjs`.
+- Publicação de guias pesquisados nesta sessão: snapshot público PSN, pesquisa local e JSON validado em `data/roadmaps/`, servido por `/api/roadmaps/published` e carregado em Meus roadmaps.
+- Vídeos de apoio curados em 45 conquistas dos cinco guias publicados e cinco do exemplo Ghost of Tsushima, com links externos, indicação de edição e observações. Sem player incorporado ou chamada à API paga.
+
+## Integrações
+
+| Serviço | Implementação | Evidência externa atual | Próximo passo |
+| --- | --- | --- | --- |
+| PlayStation | Adaptador pronto | Autenticação e importação reais validadas; 26 jogos PS5 no site | Manter credenciais privadas e sincronizar quando necessário |
+| OpenAI | Busca e geração prontas | Chave aceita e modelo acessível; geração recusada por saldo esgotado | Resgatar benefício elegível ou adicionar saldo na organização da chave |
+| RAWG | Busca ampliada pronta | Não validada com chave real | Opcional: criar chave para ampliar catálogo |
+
+As credenciais foram inseridas localmente pelo usuário e o `.env` permanece protegido. A ID online válida foi utilizada sem registro neste documento. `npm run doctor -- --live` confirmou acesso aos troféus da própria conta e acesso ao modelo OpenAI. O navegador mostra a biblioteca real e o modo de demonstração foi encerrado para essa jornada.
+
+O primeiro roadmap solicitado pela API foi recusado com HTTP 429, código `credit_balance_exhausted`, tipo `insufficient_quota`. Esse fluxo automático continua bloqueado; nenhuma geração paga foi concluída. Não repetir chamadas sem saldo.
+
+Para continuar sem cartão, foi pesquisado e publicado um guia original de Sonic X Shadow Generations com cobertura exata dos 41 troféus, 4 etapas, ícones PSN, estratégias e fontes por conquista. A origem é `session-research`, visível na interface. O navegador confirmou o guia em Meus roadmaps e preservou os 8 troféus conquistados no jogo, de 41. Novos guias podem ser preparados com ajuda nesta conversa; o botão de geração automática ainda usa a API.
+
+## Evidência de validação
+
+Os quatro novos guias cobrem exatamente os grupos base consultados na PSN: GTA VI (55), Persona 5 Royal (53), Amnesia: The Bunker (42) e Minecraft: PlayStation®5 Edition (51), totalizando 201 entradas novas. Cada um tem 4 etapas, instruções por conquista, ícones oficiais e referências. Amnesia está identificado como PS4 compatível com PS5, sem mudar o importador da biblioteca PS5. O preparador aceita um NPWR público conhecido, confirma título/plataforma pela PSN e usa o serviço adequado. DLCs não entram na cobertura base.
+
+GTA VI tem fontes recentes ainda em atualização e relatos conflitantes de contadores/desbloqueio. O guia expõe esses limites, especialmente em Personal Best, Actions Speak Louder e eventos sobrenaturais. Cobertura oficial da lista não significa que cada estratégia foi validada em uma partida completa. O mesmo limite de teste de jogabilidade vale para os outros guias.
+
+A primeira versão passou build de produção, 4 testes unitários e 17 verificações de navegador (busca, biblioteca, persistência, filtros, spoilers, teclado e responsividade). A revisão final aprovou o escopo local. Essa evidência antecede o harness e não valida credenciais externas.
+
+Na entrega de continuidade, `npm run check` passou com 11 testes unitários e build, e a skill foi validada e instalada. Na validação real posterior, o diagnóstico PSN foi corrigido e o tratamento de saldo esgotado foi separado do limite temporário (14 testes).
+
+A publicação local passou com 17 testes e build, incluindo cobertura oficial, rejeição de listas incompletas e preservação de spoilers editoriais. Na interface real, foram conferidos o guia salvo, 4 etapas, 41 conquistas, progresso PSN e o detalhe de Big Bang com imagem e fonte. Essa evidência valida o guia pesquisado na sessão; a geração automática pela OpenAI permanece bloqueada por saldo.
+
+A entrega dos quatro novos guias passou com 18 testes e build. O navegador mostrou os cinco guias publicados, preservou 13/55 troféus de GTA VI e 9/53 de Persona 5 Royal e confirmou estratégias com ícones/fontes em cada jogo. O selo fixo PS5 foi corrigido para a edição compatível de Amnesia, conferido também em tela de 390 px.
+
+A atualização de vídeos passou com 21 testes, documentação e build. No navegador, On A Rail exibiu o cartão de apoio, URL específica do YouTube, abertura em nova aba com `noopener noreferrer` e acesso por teclado. Layout conferido em desktop e 390 px. O detalhe protegido do Ender Dragon não expôs nenhum link de vídeo até revelar os spoilers. Os cinco guias foram republicados na revisão `2026-12-29.3` sem apagar o progresso local.
+
+## Limitações conhecidas
+
+Persistência da jornada no localStorage do navegador. Cache de pesquisa e autenticação PSN em memória do processo. Sem login próprio, banco multiusuário, sincronização automática ou publicação. Catálogo local não cobre todos os jogos. Pesquisas de IA podem falhar ou exigir revisão; não salvar guias incompletos como se estivessem verificados.
+
+## Próxima ação concreta
+
+Usuário pode abrir Meus roadmaps e escolher qualquer um dos cinco guias. Para outro jogo, preparar pesquisa com a lista PSN e publicar com a mesma identificação de origem. Revisar o guia de GTA VI quando novas fontes/patches resolverem divergências. Só retomar a geração automática se o usuário optar por uma integração com saldo/benefício disponível.

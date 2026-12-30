@@ -1,0 +1,104 @@
+[
+  {
+    "id": "ghost",
+    "page": "https://www.playstation.com/en-us/games/ghost-of-tsushima/",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2322/c16gs6a7lbAYzPf7ZTikbH1c.png",
+    "usage": "Official promotional game artwork; copyright belongs to the respective publisher."
+  },
+  {
+    "id": "spider",
+    "page": "https://www.playstation.com/en-us/games/marvels-spider-man-2/",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/1c7b75d8ed9271516546560d219ad0b22ee0a263b4537bd8.png",
+    "usage": "Official promotional game artwork; copyright belongs to the respective publisher."
+  },
+  {
+    "id": "last",
+    "page": "https://www.playstation.com/en-us/games/the-last-of-us-part-i/",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0720/eEczyEMDd2BLa3dtkGJVE9Id.png",
+    "usage": "Official promotional game artwork; copyright belongs to the respective publisher."
+  },
+  {
+    "id": "cyberpunk",
+    "page": "https://www.playstation.com/en-us/games/cyberpunk-2077/",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/cKZ4tKNFj9C00giTzYtH8PF1.png",
+    "usage": "Official promotional game artwork; copyright belongs to the respective publisher."
+  },
+  {
+    "id": "god",
+    "page": "https://www.playstation.com/en-us/games/god-of-war-ragnarok/",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/b69c06fb108299866057126b0d3a0530bdf96a39d2ce1cb9.png",
+    "usage": "Official promotional game artwork; copyright belongs to the respective publisher."
+  },
+  {
+    "id": "ratchet",
+    "page": "https://www.playstation.com/en-us/games/ratchet-and-clank-rift-apart/",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202101/2921/DwVjpbKOsFOyPdNzmSTSWuxG.png",
+    "usage": "Official promotional game artwork; copyright belongs to the respective publisher."
+  },
+  {
+    "id": "death",
+    "page": "https://www.playstation.com/en-us/games/death-stranding-directors-cut/",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2214/7aFAQ28D5avzogf7TFg11ryH.png",
+    "usage": "Official promotional game artwork; copyright belongs to the respective publisher."
+  },
+  {
+    "id": "returnal",
+    "page": "https://www.playstation.com/en-us/games/returnal/",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202011/1621/fYZQHZ42eXXUt7c6D5YjLrq5.png",
+    "usage": "Official promotional game artwork; copyright belongs to the respective publisher."
+  },
+  {
+    "id": "astro",
+    "page": "https://www.playstation.com/en-us/games/astro-bot/",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
+    "usage": "Official promotional game artwork; copyright belongs to the respective publisher."
+  },
+  {
+    "id": "horizon",
+    "page": "https://www.playstation.com/en-us/games/horizon-forbidden-west/",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202107/3100/HO8vkO9pfXhwbHi5WHECQJdN.png",
+    "usage": "Official promotional game artwork; copyright belongs to the respective publisher."
+  },
+  {
+    "id": "elden",
+    "page": "https://www.playstation.com/en-us/games/elden-ring/",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202110/2000/phvVT0qZfcRms5qDAk0SI3CM.png",
+    "usage": "Official promotional game artwork; copyright belongs to the respective publisher."
+  },
+  {
+    "id": "demons",
+    "page": "https://www.playstation.com/en-us/games/demons-souls/",
+    "image": "https://image.api.playstation.com/vulcan/img/rnd/202011/1717/GemRaOZaCMhGxQ9dRhnQQyT5.png",
+    "usage": "Official promotional game artwork; copyright belongs to the respective publisher."
+  },
+  {
+    "id": "ghost-hero",
+    "page": "https://www.playstation.com/en-us/games/ghost-of-tsushima/",
+    "image": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-tsushima-directors-cut-screenshot-06-en-22jun21?fmt=webp&wid=1600",
+    "usage": "Official promotional gameplay screenshot, Sony Interactive Entertainment."
+  },
+  {
+    "id": "ghost-duel",
+    "page": "https://www.playstation.com/en-us/games/ghost-of-tsushima/",
+    "image": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-tsushima-directors-cut-screenshot-01-en-22jun21?fmt=webp&wid=1600",
+    "usage": "Official promotional gameplay screenshot, Sony Interactive Entertainment."
+  },
+  {
+    "id": "ghost-duels-trophy",
+    "page": "https://www.powerpyx.com/ghost-of-tsushima-trophy-guide-roadmap/",
+    "image": "https://powerpyx.com/wp-content/uploads/27_ghost-of-tsushima-trophy-guide.png",
+    "usage": "Game trophy icon, copyright Sony Interactive Entertainment."
+  },
+  {
+    "id": "ghost-tales-trophy",
+    "page": "https://www.powerpyx.com/ghost-of-tsushima-trophy-guide-roadmap/",
+    "image": "https://powerpyx.com/wp-content/uploads/22_ghost-of-tsushima-trophy-guide.png",
+    "usage": "Game trophy icon, copyright Sony Interactive Entertainment."
+  },
+  {
+    "id": "ghost-fall-trophy",
+    "page": "https://www.powerpyx.com/ghost-of-tsushima-trophy-guide-roadmap/",
+    "image": "https://powerpyx.com/wp-content/uploads/28_ghost-of-tsushima-trophy-guide.png",
+    "usage": "Game trophy icon, copyright Sony Interactive Entertainment."
+  }
+]
