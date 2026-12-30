@@ -12,6 +12,7 @@ Este é o ponto de entrada para retomar o trabalho sem depender do histórico do
 | Escolher a próxima entrega | [Próximos passos](ROADMAP.md) |
 | Saber o que aconteceu em cada sessão | [Histórico de sessões](SESSION_LOG.md) |
 | Criar ou revisar um prompt do projeto | [Skill Platina](../skills/platina-project/SKILL.md) |
+| Pesquisar, revisar e publicar o guia de um jogo | [Skill de roadmaps](../skills/platina-roadmap/SKILL.md) |
 | Verificar os documentos automaticamente | `npm run docs:check` |
 | Carregar um resumo seguro na sessão | `npm run context` |
 

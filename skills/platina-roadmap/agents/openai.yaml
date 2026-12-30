@@ -1,0 +1,4 @@
+interface:
+  display_name: "Platina — roadmaps pesquisados"
+  short_description: "Pesquise e revise roadmaps de platinas PS5"
+  default_prompt: "Use $platina-roadmap para pesquisar e publicar um roadmap do jogo escolhido no Platina, conferindo a lista PSN, fontes, perdíveis e estratégias."

@@ -38,18 +38,17 @@ exato necessário sem declarar a conta conectada.
 ## Gerar um roadmap real para um jogo
 
 ```text
-Use $platina-project. Quero gerar no Platina o roadmap de [jogo e edição PS5],
-com estilo [balanced/efficient/spoilerfree]. Use o fluxo real do servidor e a
-lista importada da PSN quando disponível. Verifique primeiro a configuração;
-não substitua a chamada real por um guia escrito no chat. Confirme cobertura
-da lista base, etapas úteis, fontes, perdíveis, spoilers e estratégia de pelo
-menos uma conquista difícil. Não faça geração em lote.
+Use $platina-roadmap para pesquisar e publicar no Platina o roadmap de
+[jogo e edição], com estilo [balanced/efficient/spoilerfree], sem API paga.
+Confira a lista base PSN, as dependências da rota e os perdíveis antes de
+redigir cada conquista. Inclua apoio visual quando ajudar e revise fontes,
+estratégias e spoilers antes de publicar. Registre revisão e incertezas.
 ```
 
 ## Revisar a qualidade de um roadmap
 
 ```text
-Use $platina-project para revisar [guia/artefato] de [jogo e edição PS5].
+Use $platina-roadmap para revisar [guia/artefato] de [jogo e edição PS5].
 Compare com a lista oficial e com as fontes efetivamente consultadas.
 Identifique lacunas, passos vagos, requisitos de DLC indevidos, spoilers
 e imagens sem correspondência. Separe fatos confirmados de incertezas.
@@ -60,7 +59,7 @@ Relate problemas concretos e a evidência usada.
 ## Preparar um guia sem créditos de API
 
 ```text
-Use $platina-project para pesquisar [jogo PS5] nesta sessão e publicar no
+Use $platina-roadmap para pesquisar [jogo PS5] nesta sessão e publicar no
 Platina sem chamar API de geração paga. Prepare a lista pública com
 roadmap:prepare, confira requisitos e fontes com as ferramentas da sessão
 e escreva o guia local em data/roadmaps/. Use source: session-research,

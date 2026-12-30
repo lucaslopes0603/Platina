@@ -21,6 +21,7 @@
 | Acrescentar `--ps4` ao preparador | Usa o serviço PS4 e identifica a edição como compatível com PS5; não a apresenta como nativa PS5 |
 | `npm run roadmap:publish -- nome-do-jogo` | Valida e publica uma pesquisa local já escrita; não chama API de IA |
 | `npm run skill:install` | Instala a skill por link em `$CODEX_HOME/skills` ou `~/.codex/skills` |
+| `npm run skill:install:roadmap` | Instala a skill dedicada `platina-roadmap` por link para o repositório |
 
 ## Reiniciar e testar
 

@@ -14,6 +14,7 @@ Conta PlayStation conectada e cinco guias pesquisados disponíveis sem créditos
 - Adaptador PSN para autenticação e importação de jogos PS5 e troféus base; atualização ao abrir, ao voltar à aba e a cada 5 minutos enquanto visível/online, além do botão Atualizar conquistas. Retornos à aba respeitam intervalo mínimo de 60 segundos entre tentativas.
 - Geração via Responses API com busca na web, JSON Schema e conferência da lista oficial quando anexada.
 - Assistente local `npm run setup`, diagnóstico `npm run doctor`, harness de documentação e skill `platina-project`.
+- Skill dedicada `platina-roadmap`, instalada por link para o repositório, com pesquisa por edição/lista PSN, revisão editorial por conquista, rota com perdíveis, apoio visual e contrato de publicação. Orienta o agente da sessão; não é executada pelo botão de geração do site.
 - Atalhos `npm run setup:rawg` para inserir somente a chave do catálogo e `npm run doctor:rawg` para consultar apenas RAWG; demais credenciais preservadas. Link ativo para o provedor no rodapé.
 - Prompt de produção separado e versionado em `server/prompts/roadmap.mjs`.
 - Publicação de guias pesquisados nesta sessão: snapshot público PSN, pesquisa local e JSON validado em `data/roadmaps/`, servido por `/api/roadmaps/published` e carregado em Meus roadmaps.
@@ -55,6 +56,8 @@ A atualização de vídeos passou com 21 testes, documentação e build. No nave
 Persistência da jornada no localStorage do navegador. Cache de pesquisa e autenticação PSN em memória do processo. Sem login próprio, banco multiusuário, atualização por push da Sony ou hospedagem web. A atualização automática consulta a PSN com o site aberto; não funciona com o servidor desligado e depende do envio dos troféus do console à rede. O GitHub guarda o código; o aplicativo continua local. Catálogo local não cobre todos os jogos. Pesquisas de IA podem falhar ou exigir revisão; não salvar guias incompletos como se estivessem verificados.
 
 ## Próxima ação concreta
+
+Método de autoria reforçado pela skill `platina-roadmap`. Estrutura das duas skills e links do harness validados; a instalação preservou `platina-project`. A criação da skill não revalida automaticamente os cinco guias nem comprova gameplay. Próxima melhoria editorial: aplicar os critérios a um guia existente ou ao próximo jogo solicitado. Prioridades de produto registradas em ROADMAP: identidade RAWG/PSN, recuperação de backup, checklists e manutenção das fontes.
 
 RAWG ativa: após o usuário inserir a chave no Terminal, `npm run doctor:rawg` confirmou autenticação e resposta real do catálogo PS5. Servidor reiniciado para carregar a configuração. No navegador, busca por Clair Obscur retornou Clair Obscur: Expedition 33, com edição PS5 e capa carregada. Biblioteca e cinco guias continuaram disponíveis; nenhuma chamada à geração OpenAI. A chave permanece apenas na configuração local ignorada pelo Git.
 

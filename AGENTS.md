@@ -26,6 +26,8 @@ Ao concluir uma mudança relevante, atualize `docs/STATUS.md` e acrescente uma e
 
 A skill mantida no repositório está em `skills/platina-project/SKILL.md`. Use `$platina-project` quando disponível, ou leia esse arquivo diretamente. Os prompts para trabalhar no projeto estão nas referências da skill. O prompt executado pelo produto fica em `server/prompts/roadmap.mjs`; mudanças nele precisam de versão e verificação própria.
 
+Para criar, atualizar ou revisar roadmaps de jogos, use também `skills/platina-roadmap/SKILL.md` (`$platina-roadmap`), com critérios editoriais e publicação no contrato atual. Ela orienta o agente da sessão; não é carregada pelo botão de geração do servidor.
+
 Quando o usuário escolher continuar sem cartão/créditos API, a pesquisa pode ser feita com as ferramentas desta sessão e publicada localmente. Identifique a origem como `session-research`; não declare uma geração automática da API concluída. Os arquivos de `data/roadmaps/` contêm somente dados públicos do jogo, nunca perfil, progresso pessoal ou segredos. Use `roadmap:prepare` para a lista base e `roadmap:publish` para validar/publicar a pesquisa. Não chame novamente a API sem saldo para testar essa alternativa.
 
 ## Onde escrever

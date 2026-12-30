@@ -20,7 +20,16 @@ Não executar geração em lote antes de validar o primeiro guia. A presença da
 - [x] Atualização PSN automática/manual com controle de concorrência, intervalo, data e estado de erro.
 - [ ] Melhorar renovação da sessão PSN quando a credencial local expirar.
 - [ ] Persistência de cache/guia no servidor e importação de um backup de jornada.
-- [ ] RAWG configurada, paginação de catálogo e atribuição próxima dos dados exibidos.
+- [x] RAWG configurada e busca PS5 real validada, com link de atribuição.
+- [ ] Paginação/cache de catálogo e reconciliação de IDs RAWG/PSN sem misturar edições.
+
+## Prioridades de qualidade e uso pessoal
+
+1. **Qualidade de guias:** usar a skill dedicada `platina-roadmap`, já criada; revisar os cinco guias existentes com seus critérios e registrar lacunas por conquista. Rechecagem editorial ainda pendente, sem alegar nova validação de gameplay.
+2. **Identidade do jogo:** vincular uma edição do catálogo RAWG à lista PSN correta, mantendo um jogo na biblioteca com seu progresso e roadmap. Critério: adicionar pela busca e depois importar pela PSN não deve duplicar a mesma edição nem unir PS4/PS5 indevidamente.
+3. **Retomada e proteção da jornada:** importar o backup exportado, validar sua estrutura e oferecer prévia antes de restaurar; depois considerar persistência local no servidor. Critério: recuperar biblioteca, notas e guias sem apagar silenciosamente dados mais recentes.
+4. **Planejamento durante o jogo:** checklist de subtarefas/colecionáveis e perdíveis ligados à etapa, com saves e dependências. Critério: marcar subtarefas sem simular troféus PSN conquistados e sem expor spoilers.
+5. **Manutenção do catálogo/guias:** paginação/cache de busca, datas de revisão e sinalização de links ou métodos que precisam de nova conferência. Critério: distinguir erro de rede, chave recusada, cota e resultado vazio; não chamar uma fonte de atualizada apenas por uma resposta HTTP válida.
 
 ## Antes de publicar para outras pessoas
 

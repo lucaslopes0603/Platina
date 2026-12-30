@@ -15,6 +15,7 @@
     "context": "node scripts/project-context.mjs",
     "docs:check": "node scripts/docs-check.mjs",
     "skill:install": "node scripts/install-skill.mjs",
+    "skill:install:roadmap": "node scripts/install-skill.mjs platina-roadmap",
     "roadmap:prepare": "node scripts/prepare-roadmap.mjs",
     "roadmap:publish": "node scripts/publish-roadmap.mjs",
     "check": "npm run docs:check && npm test && npm run build"

@@ -27,6 +27,8 @@ Para continuar em outra sessão, use `npm run context` ou leia o [índice de doc
 
 A [skill própria](skills/platina-project/SKILL.md) inclui [prompts reutilizáveis](skills/platina-project/references/prompts.md) para retomar, implementar, conectar PSN e revisar guias. Instale com `npm run skill:install`; depois use `$platina-project`. O prompt do produto, separado dessa skill, está em `server/prompts/roadmap.mjs`.
 
+Para criar, atualizar ou revisar o guia de um jogo, use a [skill de roadmaps](skills/platina-roadmap/SKILL.md). Instale com `npm run skill:install:roadmap` e invoque `$platina-roadmap`. Ela orienta a pesquisa assistida nesta conversa, com lista PSN, estratégias, perdíveis e revisão de fontes; não é executada automaticamente pelo botão de geração do site.
+
 ## O que funciona imediatamente
 
 - Catálogo local de 12 jogos, busca por nome, filtros e ordenação.

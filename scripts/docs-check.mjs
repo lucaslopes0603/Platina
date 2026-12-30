@@ -19,6 +19,10 @@ const required = [
   "skills/platina-project/agents/openai.yaml",
   "skills/platina-project/references/prompts.md",
   "skills/platina-project/references/roadmap-quality.md",
+  "skills/platina-roadmap/SKILL.md",
+  "skills/platina-roadmap/agents/openai.yaml",
+  "skills/platina-roadmap/references/quality.md",
+  "skills/platina-roadmap/references/publication.md",
 ];
 function markdownFiles(dir) {
   if (!fs.existsSync(dir)) return [];

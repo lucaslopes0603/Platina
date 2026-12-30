@@ -2,11 +2,18 @@ import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
 import { projectRoot } from "../server/config.mjs";
-const source = path.join(projectRoot, "skills", "platina-project");
+const args = process.argv.slice(2);
+const names = args.filter((arg) => !arg.startsWith("--"));
+const skillName = names[0] || "platina-project";
+if (names.length > 1 || !["platina-project", "platina-roadmap"].includes(skillName)) {
+  console.error("Escolha platina-project ou platina-roadmap. Nenhum arquivo foi alterado.");
+  process.exit(1);
+}
+const source = path.join(projectRoot, "skills", skillName);
 const destination = path.join(
   process.env.CODEX_HOME || path.join(os.homedir(), ".codex"),
   "skills",
-  "platina-project",
+  skillName,
 );
 try {
   if (!fs.existsSync(path.join(source, "SKILL.md")))
@@ -18,20 +25,20 @@ try {
       fs.realpathSync(destination) === fs.realpathSync(source)
     )
       console.log(
-        "Skill platina-project já instalada e apontando para a versão do repositório.",
+        `Skill ${skillName} já instalada e apontando para a versão do repositório.`,
       );
     else
       throw new Error(
         "Já existe uma skill nesse destino. Nenhum arquivo foi sobrescrito.",
       );
   } else if (process.argv.includes("--check")) {
-    console.log("Skill ainda não instalada. Execute npm run skill:install.");
+    console.log(`Skill ainda não instalada. Execute npm run ${skillName === "platina-roadmap" ? "skill:install:roadmap" : "skill:install"}.`);
     process.exitCode = 1;
   } else {
     fs.mkdirSync(path.dirname(destination), { recursive: true });
     fs.symlinkSync(source, destination, "dir");
     console.log(
-      "Skill platina-project instalada por link para o repositório. Use $platina-project em uma nova sessão do projeto; se não aparecer, leia skills/platina-project/SKILL.md diretamente.",
+      `Skill ${skillName} instalada por link para o repositório. Use $${skillName} em uma nova sessão do projeto; se não aparecer, leia skills/${skillName}/SKILL.md diretamente.`,
     );
   }
 } catch (error) {

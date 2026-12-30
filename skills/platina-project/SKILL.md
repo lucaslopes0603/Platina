@@ -19,6 +19,8 @@ Reaproveite um prompt de [prompts próprios](references/prompts.md) quando ele a
 
 Separe os prompts para trabalhar no repositório do prompt executado pelo produto. A geração em produção está em `server/prompts/roadmap.mjs`, validada por `server/validation.mjs`, e usa Responses API. Ao alterá-la, mantenha a versão rastreável e confira a [qualidade de roadmaps](references/roadmap-quality.md).
 
+Para criar, atualizar ou revisar um guia de jogo específico, use a skill dedicada [platina-roadmap](../platina-roadmap/SKILL.md), ou leia seu arquivo diretamente se ainda não estiver disponível na sessão. Ela mantém o método de pesquisa, critérios editoriais e contrato de publicação; esta skill continua responsável pelo contexto geral do projeto.
+
 Se o usuário escolher continuar sem créditos API/cartão, pesquise com as ferramentas desta sessão e publique o guia localmente em `data/roadmaps/` com `source: session-research`. Use os comandos `roadmap:prepare` e `roadmap:publish` para conferir a lista pública PSN e disponibilizar o conteúdo. Não salve dados pessoais nesses arquivos nem apresente esse fluxo assistido como geração automática do site.
 
 ## Decisões que mudam o trabalho

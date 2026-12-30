@@ -1,5 +1,7 @@
 # Qualidade de roadmaps PS5
 
+O método dedicado está em [platina-roadmap](../../platina-roadmap/SKILL.md), com [critérios de revisão](../../platina-roadmap/references/quality.md) e [contrato de publicação](../../platina-roadmap/references/publication.md). Use essas referências para criar/revisar um guia; os princípios abaixo também orientam alterações no prompt do produto.
+
 Quando o usuário pedir apoio visual, associe vídeos específicos do YouTube somente às conquistas que ganham com uma demonstração. Confira título/descrição, edição, objetivo e capítulo antes de gravar o link. Registre a limitação dessa conferência; não equivale a assistir ou testar toda a estratégia. Identifique gravações de outra plataforma e evite buscas genéricas, vídeos de outra expansão e métodos que desativem os troféus. Preserve o controle de spoilers também nos títulos dos links. Incremente a revisão dos guias republicados.
 
 Use ao gerar, revisar ou alterar os prompts do produto. A referência de estrutura é `server/validation.mjs`; a de prompt é `server/prompts/roadmap.mjs`.
