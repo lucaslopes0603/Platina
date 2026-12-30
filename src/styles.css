@@ -1216,6 +1216,42 @@ h1 {
   outline: 2px solid #c1d9a6;
   outline-offset: 4px;
 }
+.journey-backup {
+  border-top: 1px solid #37422e;
+  margin-top: 16px;
+  padding-top: 18px;
+  display: grid;
+  gap: 14px;
+}
+.journey-backup h3, .backup-preview h4 { margin: 0; }
+.journey-backup p, .backup-preview li { font-size: 12px; line-height: 1.65; }
+.journey-backup input[type="file"] { max-width: 100%; font-size: 12px; }
+.journey-backup input::file-selector-button { background: #293222; color: #e5e8e1; border: 1px solid #546044; border-radius: 5px; padding: 8px; margin-right: 8px; }
+.backup-preview { border: 1px solid #52653e; background: #1d2718; border-radius: 9px; padding: 16px; }
+.backup-preview ul { padding-left: 18px; }
+.journey-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.link-confirm { display: flex; align-items: flex-start; gap: 10px; margin: 18px 0; font-size: 12px; line-height: 1.65; }
+.link-confirm input { flex-shrink: 0; margin-top: 4px; accent-color: #c6f46b; }
+.roadmap-chat { margin-top: 30px; padding: 22px; border: 1px solid #435535; border-radius: 12px; background: #192115; scroll-margin-top: 95px; }
+.chat-heading { display: flex; gap: 13px; align-items: flex-start; }
+.chat-heading > svg { color: #c6f46b; flex-shrink: 0; }
+.chat-heading h2 { margin: 0; font-size: 18px; }
+.chat-heading p { color: #b4bda8; margin: 8px 0; font-size: 12px; }
+.chat-setup { margin: 16px 0; padding: 14px; border: 1px solid #4b553e; border-radius: 8px; font-size: 12px; line-height: 1.7; }
+.chat-setup code { overflow-wrap: anywhere; color: #d7edb2; }
+.chat-setup a { text-decoration: none; }
+.chat-ready { display:flex; gap:8px; align-items:center; color:#c6f46b; font-size:12px; }
+.chat-messages { max-height: 420px; overflow-y: auto; display: grid; gap: 12px; margin: 18px 0; padding: 3px; }
+.chat-empty { color: #b4bda8; font-size: 12px; line-height: 1.7; }
+.chat-message { padding: 13px 15px; border-radius: 9px; border: 1px solid #3a4631; max-width: 95%; overflow-wrap: anywhere; }
+.chat-message.user { background: #2c3922; justify-self: end; }
+.chat-message.assistant { background: #10180d; justify-self: start; }
+.chat-message strong { font-size: 10px; color: #c6f46b; }
+.chat-message p { white-space: pre-wrap; font-size: 12px; line-height: 1.8; margin: 7px 0 0; }
+.chat-pending { display:flex; align-items:center; gap:8px; color:#b4bda8; font-size:12px; }
+.roadmap-chat .field-label { margin-top: 16px; }
+.roadmap-chat select, .roadmap-chat textarea { width:100%; box-sizing:border-box; max-width:100%; }
+@media (max-width: 480px) { .roadmap-chat { padding: 16px; } .roadmap-chat .journey-actions .button { width:100%; justify-content:center; } }
 .mobile-menu {
   display: none;
 }

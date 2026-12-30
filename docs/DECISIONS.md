@@ -43,3 +43,15 @@ O usuário pediu links do YouTube nas conquistas que se beneficiam de demonstra�
 ## D011 · Atualização PSN com a página ativa · 2026-12-30 (UTC)
 
 Uma conquista já disponível na PSN não aparecia porque a interface só atualizava ao reimportar manualmente. O cliente passa a consultar na abertura, retorno à aba/rede e a cada 5 minutos, com cooldown de 60 segundos para eventos automáticos, requisição única em andamento e timeout. A atualização preserva o contexto de leitura e dados locais; desconectar invalida respostas pendentes. Não usar dados simulados ou marcação manual para corrigir uma conquista PSN. Não apresentar consulta periódica como sincronização instantânea por push.
+
+## D012 · Backup com mescla e cópia anterior · 2026-12-30 (UTC)
+
+Exportar também anotações, com versão explícita, e aceitar backups anteriores. A importação mostra prévia e preserva conteúdo atual nos conflitos, a conexão e a preferência de spoilers. Antes de aplicar, grava cópia local anterior; falhas de armazenamento impedem aplicar o estado novo e acionam reversão das gravações. Não oferecer sobrescrita destrutiva neste fluxo.
+
+## D013 · Identidade RAWG/PSN confirmada pelo jogador · 2026-12-30 (UTC)
+
+Não unir por título. O jogador escolhe um jogo PS5 importado e confirma a mesma edição. PSN permanece como identidade canônica e fonte de progresso; aliases RAWG ficam na entrada da biblioteca. Favoritos e notas são preservados; guias conflitantes ou incompatíveis bloqueiam o vínculo. Backups respeitam os vínculos já confirmados.
+
+## D014 · Chat contextual com modelo local, ativação posterior · 2026-12-30 (UTC)
+
+Usuário pediu um chatbot por roadmap/conquista e escolheu preparar o chat, configurando o modelo depois. Integrar Ollama em loopback com `qwen3:4b`, sem API paga ou fallback cloud. Conversas permanecem na sessão; contexto usa o guia e proteção de spoilers, sem alterar progresso ou pesquisar fontes novas. Instalação, download e validação de uma resposta real permanecem pendentes por escolha do usuário.

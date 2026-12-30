@@ -5,6 +5,8 @@ import { fileURLToPath } from "node:url";
 import * as psn from "psn-api";
 import { defaultModel } from "./config.mjs";
 import { readPublishedRoadmaps } from "./published-roadmaps.mjs";
+import { localChatStatus, askLocalRoadmapChat } from './roadmap-chat.mjs';
+import { selectChatContext, buildChatMessages } from '../shared/roadmap-chat.mjs';
 import {
   buildRoadmapInput,
   roadmapPromptVersion,
@@ -197,6 +199,7 @@ app.post(
               id: `psn-${t.npCommunicationId}`,
               title: t.trophyTitleName,
               edition: "Importado da sua PSN",
+              platform: "PS5",
               genre: "Jogo PS5",
               image: t.trophyTitleIconUrl,
               npCommunicationId: t.npCommunicationId,
@@ -375,6 +378,27 @@ app.get(
     res.json({ items: readPublishedRoadmaps() });
   }),
 );
+app.get('/api/chat/status', safe(async (req,res) => { res.json(await localChatStatus()); }));
+let localChatBusy = false;
+app.post('/api/roadmaps/chat', safe(async (req,res) => {
+  if (localChatBusy) throw fail(429,'O assistente está respondendo outra pergunta. Aguarde e tente novamente.');
+  const {gameId, trophyId, messages, spoilers, context:browserContext} = req.body || {};
+  if (typeof gameId !== 'string' || !Array.isArray(messages)) throw fail(400,'Selecione um roadmap e escreva sua pergunta.');
+  const published = readPublishedRoadmaps().find((bundle) => bundle.game.id === gameId);
+  let context;
+  try {
+    context = published ? selectChatContext(published.game,published.roadmap,{trophyId,question:messages.at(-1)?.content,spoilers:spoilers === true}) : browserContext;
+  } catch { throw fail(400,'Revele os spoilers no site para conversar sobre essa conquista.'); }
+  if (!context) throw fail(400,'Abra um roadmap com conteúdo para conversar.');
+  try { buildChatMessages(context,messages); }
+  catch { throw fail(400,'Pergunta ou contexto inválido. Use até 1.600 caracteres e selecione uma conquista.'); }
+  const controller=new AbortController(), timeout=setTimeout(()=>controller.abort(),120000);
+  const abort=()=>{if(!res.writableEnded) controller.abort();};
+  res.on('close',abort); localChatBusy=true;
+  try { res.json(await askLocalRoadmapChat(context,messages,{signal:controller.signal})); }
+  catch { throw fail(503,controller.signal.aborted ? 'A resposta local demorou demais ou foi cancelada. Tente uma pergunta mais específica.' : 'Chat local indisponível. Abra o Ollama e confira se qwen3:4b está instalado.'); }
+  finally { clearTimeout(timeout);res.off('close',abort);localChatBusy=false; }
+}));
 app.use("/api", (req, res) =>
   res.status(404).json({ error: "Rota não encontrada." }),
 );

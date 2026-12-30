@@ -10,6 +10,9 @@ Conta PlayStation conectada e cinco guias pesquisados disponíveis sem créditos
 
 - Aplicação React/Vite com servidor Express local, em português brasileiro.
 - Dashboard, catálogo inicial de 12 jogos, biblioteca, favoritos, busca, filtros, anotações, exportação JSON e controle de spoilers.
+- Backup v2 com anotações, importação por mescla com prévia, preservação do estado atual e cópia local anterior; compatibilidade de leitura com o formato antigo. Validação de arquivo/tipos e reversão em falha de armazenamento.
+- Vínculo explícito RAWG → jogo PS5 importado, mantendo PSN como fonte de progresso, com aliases persistidos, favoritos/notas preservados e bloqueio de guias conflitantes. Busca real do Sonic passou a mostrar uma entrada.
+- Chat por roadmap/conquista preparado para Ollama local, com contexto do guia, proteção de spoilers, estado de configuração e cancelamento. Usuário escolheu configurar o modelo depois; geração real não validada e envio desabilitado enquanto ausente.
 - Guia editorial demonstrativo de Ghost of Tsushima com 8 conquistas selecionadas, imagens e fontes. Não é a lista completa de 52 troféus.
 - Adaptador PSN para autenticação e importação de jogos PS5 e troféus base; atualização ao abrir, ao voltar à aba e a cada 5 minutos enquanto visível/online, além do botão Atualizar conquistas. Retornos à aba respeitam intervalo mínimo de 60 segundos entre tentativas.
 - Geração via Responses API com busca na web, JSON Schema e conferência da lista oficial quando anexada.
@@ -28,6 +31,7 @@ Conta PlayStation conectada e cinco guias pesquisados disponíveis sem créditos
 | PlayStation | Adaptador pronto | Autenticação e importação reais validadas; 26 jogos PS5 no site | Manter credenciais privadas e sincronizar quando necessário |
 | OpenAI | Busca e geração prontas | Chave aceita e modelo acessível; geração recusada por saldo esgotado | Resgatar benefício elegível ou adicionar saldo na organização da chave |
 | RAWG | Busca ampliada ativa e configuração isolada pronta | Autenticação real e busca PS5 no navegador validadas | Usar Explorar jogos; manter chave privada e respeitar a cota do provedor |
+| Chat local Ollama | Interface e adaptador prontos | Diagnóstico real retornou modelo/serviço não disponível; respostas testadas apenas com fixtures | Configurar depois, conforme escolha do usuário; então avaliar resposta real |
 
 As credenciais foram inseridas localmente pelo usuário e o `.env` permanece protegido. A ID online válida foi utilizada sem registro neste documento. `npm run doctor -- --live` confirmou acesso aos troféus da própria conta e acesso ao modelo OpenAI. O navegador mostra a biblioteca real e o modo de demonstração foi encerrado para essa jornada.
 
@@ -56,6 +60,8 @@ A atualização de vídeos passou com 21 testes, documentação e build. No nave
 Persistência da jornada no localStorage do navegador. Cache de pesquisa e autenticação PSN em memória do processo. Sem login próprio, banco multiusuário, atualização por push da Sony ou hospedagem web. A atualização automática consulta a PSN com o site aberto; não funciona com o servidor desligado e depende do envio dos troféus do console à rede. O GitHub guarda o código; o aplicativo continua local. Catálogo local não cobre todos os jogos. Pesquisas de IA podem falhar ou exigir revisão; não salvar guias incompletos como se estivessem verificados.
 
 ## Próxima ação concreta
+
+Melhorias aplicadas: backup/restauração, vínculo RAWG/PSN e chat contextual preparado. Testes cobrem formatos de backup, dados malformados, preservação de progresso/conta/notas, reversão de gravação e compatibilidade de vínculos; o adaptador de chat foi exercitado com fixtures sem provedor pago. Navegador confirmou o vínculo no Sonic com 10/41 e guia preservados, resultado único, atalho de conquista para o chat e layouts em 390 px. Tela de backup foi conferida; seleção automatizada de arquivo ficou bloqueada pela permissão da extensão, portanto a prévia/mescla via arquivo real não foi validada na UI nesta sessão. Não foi instalado nem baixado modelo local.
 
 Método de autoria reforçado pela skill `platina-roadmap`. Estrutura das duas skills e links do harness validados; a instalação preservou `platina-project`. A criação da skill não revalida automaticamente os cinco guias nem comprova gameplay. Próxima melhoria editorial: aplicar os critérios a um guia existente ou ao próximo jogo solicitado. Prioridades de produto registradas em ROADMAP: identidade RAWG/PSN, recuperação de backup, checklists e manutenção das fontes.
 

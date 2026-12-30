@@ -1,5 +1,9 @@
 import React, { useState, useEffect, useRef } from "react";
 import { createPsnSyncSession, mergePsnLibrary, startPsnAutoSync } from './psn-sync.mjs';
+import { JourneyBackup, LinkPsnGame } from './JourneyTools.jsx';
+import { readJourneyNotes, persistJourney } from './journey.mjs';
+import { linkedGameId, linkRawgToPsn } from './game-identity.mjs';
+import RoadmapChat from './RoadmapChat.jsx';
 import {
   Trophy,
   PlayCircle,
@@ -139,7 +143,9 @@ export default function App() {
     [connectionBusy, setConnectionBusy] = useState(false),
     [syncError, setSyncError] = useState(''),
     [status, setStatus] = useState({}),
-    [searchError, setSearchError] = useState("");
+    [searchError, setSearchError] = useState(""),
+    [journeyRevision, setJourneyRevision] = useState(0);
+  const [chatThreads,setChatThreads]=useState({}),[chatFocus,setChatFocus]=useState(null);
   const searchRef = useRef(null);
   const syncCallbacks = useRef(null);
   const syncSession = useRef(null);
@@ -277,12 +283,13 @@ export default function App() {
       clearTimeout(timer);
     };
   }, [query, status.catalog]);
+  const hiddenCatalogIds = new Set(Object.values(library).flatMap((entry) => entry.linkedRawgIds || []));
   const allGames = [
     ...catalog,
     ...Object.values(library)
       .map((v) => v.game)
       .filter((g) => g && !catalog.some((c) => c.id === g.id)),
-  ];
+  ].filter((game) => !hiddenCatalogIds.has(game.id));
   const myGames = allGames.filter((g) => library[g.id]);
   const activeGames = myGames.filter((g) => library[g.id].status === "playing");
   const earned = myGames.reduce(
@@ -303,11 +310,15 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
   const openGame = (g) => {
+    const canonical = linkedGameId(library, g.id);
+    if (canonical !== g.id) g = library[canonical].game;
     setSelected(g);
     setView("game");
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
   const addGame = (g) => {
+    const canonical = linkedGameId(library, g.id);
+    if (canonical !== g.id) g = library[canonical].game;
     setLibrary((prev) => ({
       ...prev,
       [g.id]: prev[g.id] || {
@@ -321,6 +332,8 @@ export default function App() {
     setToast(`${g.title} está na sua biblioteca.`);
   };
   const favorite = (g) => {
+    const canonical = linkedGameId(library, g.id);
+    if (canonical !== g.id) g = library[canonical].game;
     setLibrary((prev) => ({
       ...prev,
       [g.id]: {
@@ -369,6 +382,12 @@ export default function App() {
       if (data.skipped) setSyncError(`${data.skipped} jogos não responderam à PSN nesta atualização. O progresso anterior deles foi mantido.`);
   };
   const connect = (username) => syncSession.current.run(username);
+  const currentJourney = () => ({ library, roadmaps, profile, notes: readJourneyNotes(localStorage), preferences: { spoilers, demo } });
+  const applyJourney = (next) => {
+    setLibrary(next.library); setRoadmaps(next.roadmaps); setProfile(next.profile);
+    setDemo(Boolean(next.preferences.demo)); setSpoilers(Boolean(next.preferences.spoilers));
+    setJourneyRevision((previous) => previous + 1);
+  };
   const clearDemo = () => {
     syncSession.current.cancel();
     setDemo(false);
@@ -1193,7 +1212,7 @@ export default function App() {
             <RoadmapList />
           ) : view === "game" ? (
             <GameDetail
-              key={selected?.id}
+              key={`${selected?.id}-${journeyRevision}`}
               selected={selected}
               roadmaps={roadmaps}
               library={library}
@@ -1208,6 +1227,9 @@ export default function App() {
               setToast={setToast}
               go={go}
               demo={demo}
+              chatThreads={chatThreads}
+              setChatThreads={setChatThreads}
+              chatFocus={chatFocus}
             />
           ) : null}
           <footer className="main-footer">
@@ -1243,6 +1265,8 @@ export default function App() {
               ? "Sua PlayStation, conectada."
               : modal === "settings"
                 ? "Do seu jeito."
+                : modal.link
+                  ? "Unir catálogo e conquistas"
                 : modal.trophy
                   ? "Cada detalhe faz a diferença."
                   : modal.remove
@@ -1292,7 +1316,7 @@ export default function App() {
               <div className="integration-row">
                 <span>Pesquisa de roadmap com IA</span>
                 <Pill tone={status.ai ? "mint" : ""}>
-                  {status.ai ? "Disponível" : "Configuração pendente"}
+                  {status.ai ? "Chave configurada" : "Configuração pendente"}
                 </Pill>
               </div>
               <div className="integration-row">
@@ -1301,36 +1325,7 @@ export default function App() {
                   {status.catalog ? "Disponível" : "12 jogos locais"}
                 </Pill>
               </div>
-              <button
-                className="button secondary"
-                onClick={() => {
-                  const b = new Blob(
-                    [
-                      JSON.stringify(
-                        {
-                          library,
-                          roadmaps,
-                          profile,
-                          exportedAt: new Date().toISOString(),
-                        },
-                        null,
-                        2,
-                      ),
-                    ],
-                    { type: "application/json" },
-                  );
-                  const url = URL.createObjectURL(b);
-                  const a = document.createElement("a");
-                  a.href = url;
-                  a.download = "minha-jornada-platina.json";
-                  a.click();
-                  URL.revokeObjectURL(url);
-                  setToast("Sua jornada foi exportada.");
-                }}
-              >
-                <Download size={15} />
-                Exportar minha jornada
-              </button>
+              <JourneyBackup getCurrent={currentJourney} onRestored={applyJourney} notify={setToast}/>
               {demo && (
                 <button
                   className="text-button danger"
@@ -1350,6 +1345,13 @@ export default function App() {
                 Começar minha jornada
               </button>
             </>
+          ) : modal.link ? (
+            <LinkPsnGame source={modal.link} library={library} onLink={(source, targetId) => {
+              const before = currentJourney(), next = linkRawgToPsn(before, source, targetId);
+              persistJourney(localStorage, next, before);
+              applyJourney(next); setModal(null); openGame(next.library[targetId].game);
+              setToast('Jogo vinculado à PSN. Progresso, favoritos e anotações preservados.');
+            }}/>
           ) : modal.trophy ? (
             <TrophyDetail
               trophy={modal.trophy}
@@ -1360,6 +1362,10 @@ export default function App() {
                 modal.trophy.id,
               )}
               toggle={() => toggleTrophy(modal.game, modal.trophy.id)}
+              onChat={() => {
+                const game=modal.game, trophy=modal.trophy;
+                setModal(null);openGame(game);setChatFocus({gameId:game.id,trophyId:trophy.id,nonce:Date.now()});
+              }}
             />
           ) : modal.remove ? (
             <>
@@ -1456,6 +1462,9 @@ function GameDetail({
   setToast,
   go,
   demo,
+  chatThreads,
+  setChatThreads,
+  chatFocus,
 }) {
   const g = selected;
   if (!g) return null;
@@ -1534,6 +1543,7 @@ function GameDetail({
               <Sparkles size={16} />
               {roadmap ? "Pesquisar novo roadmap" : "Gerar roadmap com IA"}
             </button>
+            {g.rawgId && <button className="button secondary" onClick={() => setModal({ link: g })}><Link2 size={16}/> Vincular à minha PSN</button>}
           </div>
         </div>
       </section>
@@ -1741,6 +1751,7 @@ function GameDetail({
                   </small>
                 )}
               </section>
+              <RoadmapChat key={`${g.id}-${spoilers}`} game={g} roadmap={roadmap} spoilers={spoilers} threads={chatThreads} setThreads={setChatThreads} focusRequest={chatFocus}/>
             </>
           ) : (
             <Empty
@@ -2125,6 +2136,7 @@ function TrophyDetail({
   setSpoilers,
   completed,
   toggle,
+  onChat,
 }) {
   const hidden = t.spoiler && !spoilers;
   const videos = t.videos ?? previewRoadmaps[game.id]?.trophies.find(item => item.id === t.id)?.videos ?? [];
@@ -2182,6 +2194,7 @@ function TrophyDetail({
             </figure>
           )}
           <h4 className="steps-title">O caminho para conquistar</h4>
+          {onChat && <button className="button secondary" onClick={onChat}><Link2 size={15}/> Conversar sobre esta conquista</button>}
           <ol className="trophy-steps">
             {t.steps?.map((s, i) => (
               <li key={i}>

@@ -47,6 +47,10 @@ Se esta sessão de agente não tiver permissão de rede, o diagnóstico local fu
 
 Exporte a jornada pelo botão nas configurações antes de limpar dados do navegador. Essa exportação não contém as chaves do servidor. O arquivo `.env` precisa de tratamento privado separado.
 
+Em Configurações → Importar backup da jornada, escolha um JSON de até 8 MB. Confira a prévia e use Mesclar backup. Jogos, guias e notas já existentes são mantidos; a conexão PSN e spoilers atuais não mudam. A cópia anterior pode ser baixada pelo botão correspondente, inclusive após um vínculo RAWG/PSN. O backup contém dados pessoais da jornada e deve ficar em local privado. Backups antigos sem notas continuam aceitos; o que não estava no arquivo não pode ser recuperado por ele.
+
+Se houver falta de espaço, a aplicação cancela a importação e tenta reverter as gravações; exporte seus dados e libere armazenamento antes de tentar novamente. Não limpe localStorage como forma de corrigir uma falha sem um backup válido.
+
 Com o servidor em execução, instale Chromium com `npx playwright install chromium` e execute `node scripts/browser-test.mjs`. Alternativamente, defina `CHROME_PATH` com o caminho do executável. A automação usa um contexto isolado e não altera a biblioteca pessoal aberta no seu navegador.
 
 A suíte de interface simula a indisponibilidade das integrações e desativa chamadas externas nesse contexto; ela não deve gastar saldo nem importar uma conta real. As verificações diretas de erro por falta de credencial só rodam quando a configuração real está ausente. Essa simulação não valida autenticação: a evidência de integração real é separada no histórico.
@@ -62,3 +66,21 @@ Em outra máquina, clone o repositório, execute `npm ci` e configure as integra
 Perfil conectado e servidor configurado habilitam a atualização automática na abertura, retorno à aba/rede e ciclos de 5 minutos com a página visível. Há proteção de 60 segundos contra consultas automáticas repetidas. O botão Atualizar conquistas consulta sem esse intervalo e não duplica uma requisição em andamento. A data só muda quando chega uma resposta válida; erro ou importação parcial ficam visíveis e o progresso anterior dos jogos não retornados é mantido.
 
 Se uma conquista já aparece no console mas continua ausente na consulta, use Troféus → botão de opções → Sincronizar com a PlayStation Network no PS5 e consulte novamente, conforme o [suporte oficial PlayStation](https://www.playstation.com/pt-br/support/games/how-to-earn-trophies-on-playstation--consoles/). O site lê a rede; não força a sincronização do console nem desbloqueia conquistas.
+
+## Vincular um jogo da RAWG
+
+Abra o jogo pela busca e escolha Vincular à minha PSN. Selecione a mesma edição PS5 importada, confira a contagem de troféus e confirme a edição. O catálogo passa a abrir a entrada PSN, mantendo progresso, favoritos, notas e guia. Não vincule remaster/PS4 ou outra lista apenas por terem título parecido. Se ambos já tiverem roadmap, o fluxo bloqueia a união para preservar o conteúdo; revise os dois guias antes de decidir uma migração.
+
+## Chat do roadmap · preparado, modelo ainda pendente
+
+O usuário escolheu configurar o modelo depois. Não há instalação/download como parte desta entrega. O painel fica no fim do roadmap e o botão Conversar sobre esta conquista abre o assunto específico. Sem modelo local disponível, o envio permanece desabilitado.
+
+Quando o usuário decidir ativar, instale e abra o [Ollama oficial](https://ollama.com/download), selecione uso local e execute no Terminal:
+
+```sh
+ollama pull qwen3:4b
+```
+
+O [modelo local](https://ollama.com/library/qwen3:4b) tem download indicado de aproximadamente 2,5 GB. Depois clique em Verificar modelo local no painel e teste uma conquista conhecida. Não é preciso chave OpenAI, cartão ou modelo cloud para o adaptador implementado. O Ollama deve continuar em loopback na porta 11434; não publique essa porta na rede. O [contrato Chat do Ollama](https://docs.ollama.com/api/chat) é a referência do adaptador.
+
+O chat usa o guia, não faz novas buscas web e pode errar. Para informações ausentes, consulte a fonte ou solicite revisão do roadmap. Conversas ficam somente na sessão do navegador, separadas por jogo e preferência de spoilers; recarregar a página as encerra. Os testes atuais confirmam contrato/estados com fixtures e indisponibilidade real; uma resposta generativa real ainda precisa ser avaliada após a ativação.
