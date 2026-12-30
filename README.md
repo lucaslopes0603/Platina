@@ -52,6 +52,8 @@ Use a [documentação de autenticação do psn-api](https://psn-api.achievements
 
 A importação pagina a biblioteca, seleciona jogos PS5 e lê o grupo de troféus do jogo base separadamente de DLC. Nomes, ícones, requisitos e estado de cada troféu são importados. Ao reconectar, o progresso é sincronizado novamente. Jogos que não responderem são contabilizados como ignorados. O primeiro vínculo substitui os jogos demonstrativos. Uma sessão expirada pede atualização do token.
 
+Com um perfil conectado, o site atualiza ao abrir, ao voltar à aba e a cada 5 minutos enquanto estiver visível e online. Retornos próximos respeitam um intervalo de 60 segundos; o botão **Atualizar conquistas** permite consultar imediatamente. A faixa mostra a última atualização. Falhas preservam os dados anteriores, e atualizações mantêm favoritos, fila, guias, anotações e a etapa/filtro abertos.
+
 Não foi possível validar a importação contra uma conta real: nenhuma credencial foi fornecida. O código e os contratos foram conferidos contra a biblioteca e a documentação. Mudanças e restrições da API da Sony podem exigir manutenção.
 
 ### Pesquisa e geração de roadmaps
@@ -86,6 +88,6 @@ O teste de navegador cobre pesquisa, adicionar jogos, filtros, favoritos, roadma
 
 ## Limites e próximos passos para publicação
 
-Esta entrega executa no computador local, vinculada a `127.0.0.1`. Não há cadastro multiusuário, banco de dados compartilhado nem autenticação própria de aplicação. Antes de oferecer o serviço publicamente, implemente contas e sessões, armazenamento por usuário, proteção de segredos e cotas por usuário. Para uso pessoal, os dados atuais são locais ao navegador e a sincronização é acionada manualmente.
+Esta entrega executa no computador local, vinculada a `127.0.0.1`. Não há cadastro multiusuário, banco de dados compartilhado nem autenticação própria de aplicação. Antes de oferecer o serviço publicamente, implemente contas e sessões, armazenamento por usuário, proteção de segredos e cotas por usuário. Para uso pessoal, os dados atuais são locais ao navegador; a sincronização automática depende do site/servidor disponíveis e dos dados já enviados à PSN.
 
 Imagens promocionais e ícones pertencem aos respectivos titulares. A procedência está em `public/images/SOURCES.json`. As fontes editoriais estão nos próprios guias. Projeto independente, sem vínculo com a Sony.

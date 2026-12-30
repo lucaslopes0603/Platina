@@ -67,3 +67,11 @@ Pedido: colocar o projeto no GitHub; o usuário confirmou visibilidade pública.
 Revisão: 95 arquivos versionados, incluindo fontes, assets, guias, testes, documentação e skill. `.env`, dependências, build e resultados locais ficaram fora do índice. Varredura dos arquivos de texto preparados não encontrou padrões de credencial; snapshots conferidos como definições públicas, sem conta ou progresso pessoal. Uso de e-mail noreply do GitHub nos commits. Autenticação Git existente utilizada sem exibir credenciais.
 
 Evidência: `npm run check` passou com 21 testes, documentação e build. Push inicial concluído e API do GitHub confirmou visibilidade pública e branch padrão `main`. README atualizado com clone/instalação e runbook com continuidade por Git. O aplicativo continua local; não houve implantação de servidor.
+
+## 2026-12-30 (UTC) · Conquistas PSN desatualizadas
+
+Relato: Shadow Boxing havia sido obtido, mas o site mantinha a última importação. Consulta real da PSN confirmou a conquista e progresso atualizado; não havia cache de conquistas no servidor. A interface só consultava ao conectar/reimportar.
+
+Correção: consultas automáticas na abertura, retorno à aba/rede e a cada 5 minutos enquanto visível/online. Cooldown automático de 60 segundos, uma requisição por vez, timeout de 90 segundos e cancelamento ao desconectar. Botão Atualizar conquistas e data/erro visíveis. Reconciliação preserva fila, favoritos, jogos sem resposta, guias e anotações; atualizações automáticas não fecham diálogos nem mudam a etapa/filtro.
+
+Evidência: 25 testes e build. Navegador mostrou Shadow Boxing marcado e 10/41 no Sonic. Uma atualização manual posterior preservou a etapa 2 aberta e o filtro Conquistadas. Layout conferido em desktop e 390 px, e viewport restaurado. Sem chamada à API de geração, sem registro de conta/progresso pessoal em arquivos de roadmap. Consultas dependem do troféu já enviado pelo console à rede.

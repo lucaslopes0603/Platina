@@ -17,7 +17,8 @@ Não executar geração em lote antes de validar o primeiro guia. A presença da
 
 - [ ] Revisão de referências e imagens por conquista, com sinais de informação desatualizada.
 - [ ] Tratamento de importações parciais, páginas extensas e reconciliação de IDs entre catálogo e PSN.
-- [ ] Renovação de sessão PSN e sincronização com limites e estados claros.
+- [x] Atualização PSN automática/manual com controle de concorrência, intervalo, data e estado de erro.
+- [ ] Melhorar renovação da sessão PSN quando a credencial local expirar.
 - [ ] Persistência de cache/guia no servidor e importação de um backup de jornada.
 - [ ] RAWG configurada, paginação de catálogo e atribuição próxima dos dados exibidos.
 

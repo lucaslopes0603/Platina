@@ -38,6 +38,10 @@ Troféus publicados podem incluir `videos: [{title, url, channel, edition, note,
 
 Estado da biblioteca, preferências, perfil público, roadmaps e notas ficam em chaves `platina-…` do localStorage. Tokens e chaves ficam exclusivamente no servidor. Exportação da jornada não contém segredos de API. O primeiro vínculo substitui os jogos demonstrativos; reconectar atualiza a importação.
 
+`src/psn-sync.mjs` coordena atualização da biblioteca via `/api/psn/connect`, sem novo endpoint ou cache de conquistas. Há no máximo uma requisição em andamento por sessão da interface, timeout de 90 segundos e descarte de respostas após desconexão. A consulta roda na abertura, a cada 5 minutos em aba visível/online e ao retornar à aba/rede, com mínimo de 60 segundos entre tentativas automáticas. Atualização manual ignora esse intervalo, mas compartilha requisição já em andamento. O primeiro agendamento é cancelável para evitar a consulta duplicada da montagem de verificação do StrictMode.
+
+A reconciliação substitui apenas o progresso dos jogos recebidos, zera baseline quando existem IDs de troféus e preserva favoritos, fila, jogos não retornados, notas e guias. Atualização automática não navega, fecha diálogos nem reinicializa a etapa/filtro do detalhe. A faixa de sincronização exibe data e botão de atualização, com aviso de erro ou importação parcial. Esse ciclo não é push da PSN e não força o console a enviar troféus.
+
 ## Fluxo de pesquisa
 
 Jogo e preferência → lista PSN quando disponível → prompt versionado → Responses API com `web_search` obrigatório e schema → resposta completa e pesquisa executada → validação de dados e cobertura → cache em memória → interface salva o guia no navegador.

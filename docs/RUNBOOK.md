@@ -38,6 +38,7 @@ Se esta sessão de agente não tiver permissão de rede, o diagnóstico local fu
 | Pesquisa não terminou | Leia o erro do site; não atribua sucesso ao cache ou a um exemplo |
 | Porta ocupada | Pare a instância anterior, ou use `PORT` no `.env` e reinicie |
 | Biblioteca desapareceu | Confirme navegador e endereço: localhost e 127.0.0.1 têm localStorage separado |
+| Conquista nova não apareceu | Use Atualizar conquistas e confira a data/erro da faixa. Se ainda ausente na PSN, sincronize os troféus no console antes de consultar de novo |
 
 ## Jornada e testes de navegador
 
@@ -52,3 +53,9 @@ A suíte de interface simula a indisponibilidade das integrações e desativa ch
 O código está em [Platina](https://github.com/lucaslopes0603/Platina), branch `main`. A pasta original já tem `origin` configurado e acompanha `origin/main`. Antes de enviar alterações, execute `git status`, revise o diff e rode as verificações pertinentes. Faça commit dos arquivos da tarefa e use `git push`.
 
 Em outra máquina, clone o repositório, execute `npm ci` e configure as integrações pelo `npm run setup` no próprio Terminal. `.env`, dependências, build, logs e resultados locais ficam ignorados; apenas `.env.example` é versionado. Progresso e anotações no localStorage exigem a exportação da jornada, independentemente do clone. Enviar o código ao GitHub não hospeda o servidor nem transporta as credenciais.
+
+## Atualização de conquistas
+
+Perfil conectado e servidor configurado habilitam a atualização automática na abertura, retorno à aba/rede e ciclos de 5 minutos com a página visível. Há proteção de 60 segundos contra consultas automáticas repetidas. O botão Atualizar conquistas consulta sem esse intervalo e não duplica uma requisição em andamento. A data só muda quando chega uma resposta válida; erro ou importação parcial ficam visíveis e o progresso anterior dos jogos não retornados é mantido.
+
+Se uma conquista já aparece no console mas continua ausente na consulta, use Troféus → botão de opções → Sincronizar com a PlayStation Network no PS5 e consulte novamente, conforme o [suporte oficial PlayStation](https://www.playstation.com/pt-br/support/games/how-to-earn-trophies-on-playstation--consoles/). O site lê a rede; não força a sincronização do console nem desbloqueia conquistas.

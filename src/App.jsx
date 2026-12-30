@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
+import { createPsnSyncSession, mergePsnLibrary, startPsnAutoSync } from './psn-sync.mjs';
 import {
   Trophy,
   PlayCircle,
@@ -85,7 +86,7 @@ const percent = (entry, game) =>
             100,
         ),
       );
-async function api(path, body) {
+async function api(path, body, options = {}) {
   const res = await fetch(
     path,
     body
@@ -93,8 +94,9 @@ async function api(path, body) {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(body),
+          signal: options.signal,
         }
-      : {},
+      : options,
   );
   const data = await res.json();
   if (!res.ok)
@@ -135,9 +137,18 @@ export default function App() {
     [sort, setSort] = useState("recent"),
     [notifications, setNotifications] = useState(false),
     [connectionBusy, setConnectionBusy] = useState(false),
+    [syncError, setSyncError] = useState(''),
     [status, setStatus] = useState({}),
     [searchError, setSearchError] = useState("");
   const searchRef = useRef(null);
+  const syncCallbacks = useRef(null);
+  const syncSession = useRef(null);
+  if (!syncSession.current) syncSession.current = createPsnSyncSession({
+    load: (username, signal) => api('/api/psn/connect', { username }, { signal }),
+    apply: (data, options) => syncCallbacks.current(data, options),
+    busy: setConnectionBusy,
+    error: setSyncError,
+  });
   const sidebarRef = useRef(null);
   const mobileMenuRef = useRef(null);
   const [isMobile, setIsMobile] = useState(
@@ -216,6 +227,14 @@ export default function App() {
       return () => clearTimeout(t);
     }
   }, [toast]);
+  useEffect(() => {
+    if (!profile?.onlineId || !status.psn) return;
+    const stop = startPsnAutoSync({
+      sync: () => syncSession.current.run(profile.onlineId, { background: true }),
+      document, window,
+    });
+    return () => { stop(); syncSession.current.cancel(); };
+  }, [profile?.onlineId, status.psn]);
   useEffect(() => {
     const fn = (e) => {
       if ((e.metaKey || e.ctrlKey) && e.key === "k") {
@@ -335,41 +354,23 @@ export default function App() {
       };
     });
   };
-  const connect = async (username) => {
-    setConnectionBusy(true);
-    try {
-      const data = await api("/api/psn/connect", { username });
+  syncCallbacks.current = (data, { background }) => {
       setProfile(data.profile);
-      setLibrary((prev) => {
-        const clean = demo ? {} : { ...prev };
-        for (const game of data.games) {
-          const existing = clean[game.id];
-          clean[game.id] = {
-            ...existing,
-            game,
-            status: game.platinum ? "completed" : "playing",
-            baseline: game.completed ? 0 : game.earned,
-            completed: game.completed || [],
-            favorite: existing?.favorite || false,
-            platinum: game.platinum,
-          };
-        }
-        return { ...clean };
-      });
+      setLibrary((prev) => mergePsnLibrary(prev, data.games, demo));
       setCatalog((prev) => [
         ...prev,
         ...data.games.filter((g) => !prev.some((p) => p.id === g.id)),
       ]);
       setDemo(false);
-      setModal(null);
-      setToast(
-        `Conta conectada. ${data.games.length} jogos de PS5 importados.`,
-      );
-    } finally {
-      setConnectionBusy(false);
-    }
+      if (!background) {
+        setModal(null);
+        setToast(`Conquistas atualizadas. ${data.games.length} jogos de PS5 sincronizados.${data.skipped ? ` ${data.skipped} não responderam; o progresso anterior deles foi mantido.` : ''}`);
+      }
+      if (data.skipped) setSyncError(`${data.skipped} jogos não responderam à PSN nesta atualização. O progresso anterior deles foi mantido.`);
   };
+  const connect = (username) => syncSession.current.run(username);
   const clearDemo = () => {
+    syncSession.current.cancel();
     setDemo(false);
     setLibrary({});
     setProfile(null);
@@ -1159,6 +1160,19 @@ export default function App() {
           </div>
         </header>
         <main id="main-content" className="main-content">
+          {profile && (
+            <section className="psn-sync-strip" aria-label="Sincronização de conquistas">
+              <div>
+                <strong>{connectionBusy ? 'Atualizando suas conquistas…' : 'Conquistas conectadas à PSN'}</strong>
+                <small>{profile.importedAt ? `Última atualização: ${new Date(profile.importedAt).toLocaleString('pt-BR')}. ` : ''}Atualiza ao abrir, ao voltar à aba e a cada 5 minutos.</small>
+              </div>
+              <button className="button secondary" disabled={connectionBusy || !status.psn} onClick={() => connect(profile.onlineId).catch(() => {})}>
+                {connectionBusy ? <Loader2 size={16} className="spin" /> : <RefreshCw size={16} />}
+                Atualizar conquistas
+              </button>
+            </section>
+          )}
+          {profile && syncError && <p className="psn-sync-error" role="alert">{syncError}</p>}
           {demo && (
             <div className="demo-bar">
               <span>
@@ -1239,6 +1253,8 @@ export default function App() {
               busy={connectionBusy}
               connect={connect}
               disconnect={() => {
+                syncSession.current.cancel();
+                setSyncError('');
                 setProfile(null);
                 setModal(null);
                 setToast("Perfil desconectado. Biblioteca preservada.");

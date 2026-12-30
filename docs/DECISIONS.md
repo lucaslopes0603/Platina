@@ -39,3 +39,7 @@ O pedido explícito de Amnesia: The Bunker inclui a edição PS4 compatível com
 ## D010 · Vídeos externos com curadoria por conquista · 2026-12-29
 
 O usuário pediu links do YouTube nas conquistas que se beneficiam de demonstração. Os guias guardam links de vídeos específicos e observações de edição, associados por ID exato. A interface abre o destino externamente e mantém toda a seção dentro da proteção de spoilers. Não incorpora players nem baixa conteúdo. A origem da conferência é título/descrição públicos, distinta de reprodução ou gameplay testado; versões antigas e condições divergentes continuam identificadas.
+
+## D011 · Atualização PSN com a página ativa · 2026-12-30 (UTC)
+
+Uma conquista já disponível na PSN não aparecia porque a interface só atualizava ao reimportar manualmente. O cliente passa a consultar na abertura, retorno à aba/rede e a cada 5 minutos, com cooldown de 60 segundos para eventos automáticos, requisição única em andamento e timeout. A atualização preserva o contexto de leitura e dados locais; desconectar invalida respostas pendentes. Não usar dados simulados ou marcação manual para corrigir uma conquista PSN. Não apresentar consulta periódica como sincronização instantânea por push.

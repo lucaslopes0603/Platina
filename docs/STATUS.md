@@ -1,6 +1,6 @@
 # Estado atual
 
-Atualizado em: 2026-12-29. Este arquivo registra evidência, não apenas intenção.
+Atualizado em: 2026-12-30 (UTC). Este arquivo registra evidência, não apenas intenção.
 
 ## Objetivo ativo
 
@@ -11,7 +11,7 @@ Conta PlayStation conectada e cinco guias pesquisados disponíveis sem créditos
 - Aplicação React/Vite com servidor Express local, em português brasileiro.
 - Dashboard, catálogo inicial de 12 jogos, biblioteca, favoritos, busca, filtros, anotações, exportação JSON e controle de spoilers.
 - Guia editorial demonstrativo de Ghost of Tsushima com 8 conquistas selecionadas, imagens e fontes. Não é a lista completa de 52 troféus.
-- Adaptador PSN para autenticação e importação de jogos PS5 e troféus do grupo base; sincronização manual pelo site.
+- Adaptador PSN para autenticação e importação de jogos PS5 e troféus base; atualização ao abrir, ao voltar à aba e a cada 5 minutos enquanto visível/online, além do botão Atualizar conquistas. Retornos à aba respeitam intervalo mínimo de 60 segundos entre tentativas.
 - Geração via Responses API com busca na web, JSON Schema e conferência da lista oficial quando anexada.
 - Assistente local `npm run setup`, diagnóstico `npm run doctor`, harness de documentação e skill `platina-project`.
 - Prompt de produção separado e versionado em `server/prompts/roadmap.mjs`.
@@ -51,8 +51,10 @@ A atualização de vídeos passou com 21 testes, documentação e build. No nave
 
 ## Limitações conhecidas
 
-Persistência da jornada no localStorage do navegador. Cache de pesquisa e autenticação PSN em memória do processo. Sem login próprio, banco multiusuário, sincronização automática ou hospedagem web. O GitHub guarda o código; o aplicativo continua local. Catálogo local não cobre todos os jogos. Pesquisas de IA podem falhar ou exigir revisão; não salvar guias incompletos como se estivessem verificados.
+Persistência da jornada no localStorage do navegador. Cache de pesquisa e autenticação PSN em memória do processo. Sem login próprio, banco multiusuário, atualização por push da Sony ou hospedagem web. A atualização automática consulta a PSN com o site aberto; não funciona com o servidor desligado e depende do envio dos troféus do console à rede. O GitHub guarda o código; o aplicativo continua local. Catálogo local não cobre todos os jogos. Pesquisas de IA podem falhar ou exigir revisão; não salvar guias incompletos como se estivessem verificados.
 
 ## Próxima ação concreta
+
+Sincronização revisada após relato de uma conquista nova ainda ausente no site: a PSN já a retornava como conquistada, mas a interface dependia de reimportação manual. Atualização real confirmou 10/41 no Sonic e Shadow Boxing marcado, sem mudar a etapa aberta nem o filtro. `npm run check` passou com 25 testes e build; layout conferido em desktop/mobile. Favoritos, fila, jogos ignorados, notas e roadmaps são preservados. Falhas são mostradas sem apagar o último progresso.
 
 Usuário pode abrir Meus roadmaps e escolher qualquer um dos cinco guias. Para outro jogo, preparar pesquisa com a lista PSN e publicar com a mesma identificação de origem. Revisar o guia de GTA VI quando novas fontes/patches resolverem divergências. Só retomar a geração automática se o usuário optar por uma integração com saldo/benefício disponível.

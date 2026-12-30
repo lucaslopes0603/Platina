@@ -1724,6 +1724,15 @@ option {
   border-radius: 8px;
   border: 1px solid #304229;
 }
+.psn-sync-strip { display: flex; gap: 18px; align-items: center; justify-content: space-between; padding: 15px 18px; margin-bottom: 24px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+.psn-sync-strip strong { display: block; font-size: 12px; }
+.psn-sync-strip small { display: block; font-size: 11px; color: var(--muted); line-height: 1.6; margin-top: 4px; }
+.psn-sync-strip .button { flex-shrink: 0; font-size: 11px; }
+.psn-sync-error { padding: 12px 16px; border: 1px solid #71662e; border-radius: 8px; color: #eadca3; font-size: 12px; margin-bottom: 22px; line-height: 1.6; }
+@media (max-width: 760px) {
+  .psn-sync-strip { align-items: stretch; flex-direction: column; gap: 12px; }
+  .psn-sync-strip .button { align-self: flex-start; }
+}
 .trophy-videos {
   margin-top: 26px;
 }
