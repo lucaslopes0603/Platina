@@ -48,7 +48,21 @@ Depois reinicie `npm run dev`. Abra [Platina local](http://localhost:5173), cliq
 
 ## 5. Catálogo ampliado opcional
 
-Crie uma chave em [RAWG](https://rawg.io/apidocs) e insira pelo setup. Sem ela, a PSN importada e a geração de roadmaps podem funcionar, e o catálogo editorial continua com 12 jogos. RAWG não garante cobertura integral de todos os lançamentos nem substitui a lista de troféus PSN.
+1. Abra [RAWG API](https://rawg.io/apidocs) e clique em **Get API Key**. Entre na conta ou escolha **Sign up** para criar uma.
+2. Escolha o plano **Free**, destinado a projetos pessoais e não comerciais. A página consultada em 2026-12-30 informa até 20 mil requisições por mês e exige link para RAWG nas páginas que usam seus dados. O cadastro público pede e-mail, usuário e senha, sem campo de cartão; a etapa de emissão da chave após login não foi validada nesta sessão.
+3. Se forem solicitados dados do projeto, use nome `Platina`, descrição de catálogo pessoal de jogos PS5 e a URL pública do [repositório](https://github.com/lucaslopes0603/Platina).
+4. Copie somente a chave e, no próprio Terminal dentro da pasta do projeto, execute:
+
+```sh
+npm run setup:rawg
+npm run doctor:rawg
+```
+
+O primeiro comando pede **apenas RAWG**, com entrada oculta, e preserva PSN, OpenAI, modelo e outras configurações. Enter sai sem alterar o arquivo. Também funciona `npm run setup -- --rawg`. Não envie a chave no chat nem a coloque em argumentos de comando.
+
+O segundo faz uma consulta ao catálogo PS5 para validar a chave e a resposta. Não chama PSN ou OpenAI; consome uma consulta da cota RAWG. Depois pare o servidor com Ctrl+C e execute `npm run dev` novamente para carregar a chave. Não é preciso reconectar a conta PlayStation.
+
+O rodapé do site inclui link ativo para RAWG. Sem a chave, a PSN importada e os guias existentes continuam disponíveis, e o catálogo editorial tem 12 jogos. RAWG fornece busca/capas/metadados, não gera roadmaps e não substitui a lista de troféus PSN. A integração não garante cobertura integral de todos os lançamentos.
 
 ## Informação segura para trazer ao chat
 

@@ -1208,6 +1208,14 @@ h1 {
 .main-footer > span > span {
   margin: 0 2px;
 }
+.main-footer a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+.main-footer a:focus-visible {
+  outline: 2px solid #c1d9a6;
+  outline-offset: 4px;
+}
 .mobile-menu {
   display: none;
 }

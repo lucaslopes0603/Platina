@@ -66,11 +66,33 @@ async function textQuestion(label) {
   }
 }
 
+export async function configureRawg({
+  ask = hiddenQuestion,
+  save = saveConfiguration,
+  log = console.log,
+} = {}) {
+  log("\nPLATINA · Somente RAWG\nCole apenas a chave no campo oculto. PSN, OpenAI e demais configurações serão preservadas.");
+  while (true) {
+    const value = await ask("Chave RAWG");
+    if (!value) {
+      log("Nenhuma alteração salva. A configuração atual foi preservada.");
+      return;
+    }
+    if (!validateSetting("RAWG_API_KEY", value)) {
+      log("Formato inválido. Copie somente a chave RAWG; nenhum valor foi salvo.");
+      continue;
+    }
+    save({ RAWG_API_KEY: value });
+    log("Chave RAWG salva no .env protegido. Valide com npm run doctor:rawg e reinicie o servidor com npm run dev.");
+    return;
+  }
+}
+
 async function main() {
   const args = process.argv.slice(2);
   if (args.includes("--help")) {
     console.log(
-      "npm run setup — configure PSN, OpenAI e catálogo com entrada oculta.\nnpm run setup -- --init — apenas cria .env protegido, sem ler nem exibir segredos.\nEnter preserva valores existentes. Execute no seu Terminal, não no chat.",
+      "npm run setup — configure PSN, OpenAI e catálogo com entrada oculta.\nnpm run setup:rawg — insere somente a chave RAWG, preservando as outras configurações.\nnpm run setup -- --init — apenas cria .env protegido, sem ler nem exibir segredos.\nEnter preserva valores existentes. Execute no seu Terminal, não no chat.",
     );
     return;
   }
@@ -85,6 +107,7 @@ async function main() {
     throw new Error(
       "Abra seu Terminal e execute npm run setup. Este assistente não recebe segredos pelo chat nem por pipe.",
     );
+  if (args.includes("--rawg")) return configureRawg();
   const config = readConfiguration();
   const updates = {};
   console.log(

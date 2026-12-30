@@ -12,10 +12,11 @@ import {
 const config = readConfiguration();
 const summary = configurationSummary(config);
 const live = process.argv.includes("--live"),
-  liveAI = process.argv.includes("--live-ai");
+  rawgOnly = process.argv.includes("--rawg"),
+  liveAI = process.argv.includes("--live-ai") && !rawgOnly;
 if (process.argv.includes("--help")) {
   console.log(
-    "npm run doctor: diagnóstico local, sem rede e sem mostrar segredos.\n--live: valida autenticação PSN, acesso ao modelo OpenAI e RAWG; não gera texto.\n--live-ai: faz uma pesquisa mínima cobrada na Responses API para validar web_search + JSON Schema.\nNenhuma flag importa a biblioteca ou gera um roadmap completo.",
+    "npm run doctor: diagnóstico local, sem rede e sem mostrar segredos.\n--rawg (npm run doctor:rawg): testa somente RAWG, com uma consulta PS5; não chama PSN nem OpenAI.\n--live: valida autenticação PSN, acesso ao modelo OpenAI e RAWG; não gera texto.\n--live-ai: faz uma pesquisa mínima cobrada na Responses API para validar web_search + JSON Schema.\nNenhuma flag importa a biblioteca ou gera um roadmap completo.",
   );
   process.exit(0);
 }
@@ -54,9 +55,9 @@ show(
   "RAWG opcional",
   summary.catalog ? "chave configurada" : "catálogo local de 12 jogos",
 );
-if (live) {
+if (live || rawgOnly) {
   console.log("\nValidação remota de autenticação (sem geração de roadmap):");
-  if (summary.psn) {
+  if (!rawgOnly && summary.psn) {
     try {
       await probePsnAccess(config.PSN_NPSSO, psn);
       show("PSN", "autenticada e acesso aos troféus confirmado");
@@ -68,7 +69,7 @@ if (live) {
       );
     }
   }
-  if (summary.ai) {
+  if (!rawgOnly && summary.ai) {
     try {
       const res = await fetch(
         `https://api.openai.com/v1/models/${encodeURIComponent(summary.model)}`,
@@ -109,11 +110,16 @@ if (live) {
       });
       const res = await fetch(url, { signal: AbortSignal.timeout(15000) });
       if (!res.ok) throw new Error();
-      show("RAWG", "autenticada");
+      const data = await res.json();
+      if (!Array.isArray(data.results) || !data.results.length || !data.results.every((game) => Number.isInteger(game.id) && typeof game.name === "string")) throw new Error();
+      show("RAWG", "autenticada; consulta ao catálogo PS5 confirmada");
     } catch {
       failed = true;
       show("RAWG", "falhou — confira a chave e a rede");
     }
+  } else if (rawgOnly) {
+    failed = true;
+    show("RAWG", "chave ausente — execute npm run setup:rawg");
   }
 }
 if (liveAI) {

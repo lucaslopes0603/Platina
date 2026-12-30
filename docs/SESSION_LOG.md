@@ -75,3 +75,11 @@ Relato: Shadow Boxing havia sido obtido, mas o site mantinha a última importaç
 Correção: consultas automáticas na abertura, retorno à aba/rede e a cada 5 minutos enquanto visível/online. Cooldown automático de 60 segundos, uma requisição por vez, timeout de 90 segundos e cancelamento ao desconectar. Botão Atualizar conquistas e data/erro visíveis. Reconciliação preserva fila, favoritos, jogos sem resposta, guias e anotações; atualizações automáticas não fecham diálogos nem mudam a etapa/filtro.
 
 Evidência: 25 testes e build. Navegador mostrou Shadow Boxing marcado e 10/41 no Sonic. Uma atualização manual posterior preservou a etapa 2 aberta e o filtro Conquistadas. Layout conferido em desktop e 390 px, e viewport restaurado. Sem chamada à API de geração, sem registro de conta/progresso pessoal em arquivos de roadmap. Consultas dependem do troféu já enviado pelo console à rede.
+
+## 2026-12-30 (UTC) · Configurar somente RAWG
+
+Pedido: obter chave gratuita do catálogo e inseri-la sem repetir a configuração das outras integrações. Adicionados `setup:rawg` (campo oculto único, validação, Enter sem escrita e preservação das demais configurações) e `doctor:rawg` (uma consulta PS5, sem chamadas PSN/OpenAI). Rodapé recebeu link ativo para RAWG, com nova aba e foco visível. Instruções atualizadas no runbook e integrações.
+
+Pesquisa: [página oficial](https://rawg.io/apidocs) informa plano Free para uso pessoal/não comercial, 20 mil requisições/mês e backlinks. Cadastro público pede e-mail, usuário e senha; não mostrou campo de cartão. A emissão da chave após login não foi executada, portanto a ausência de exigência de cartão nessa etapa não está confirmada.
+
+Evidência: `npm run check` passou com 27 testes e build. Testes usam fixtures para preservar PSN/OpenAI e verificar que o diagnóstico isolado rejeita resposta inválida e não chama outros serviços, mesmo com flags adicionais. Navegador confirmou link HTTPS, `noopener noreferrer`, foco de teclado e ausência de overflow em desktop/390 px. `npm run doctor:rawg` real retornou chave ausente, sem consulta de rede. Nenhuma configuração privada alterada nem chamada de geração paga. Próximo passo: usuário inserir a chave no próprio Terminal; validar RAWG e reiniciar o servidor antes da busca real.

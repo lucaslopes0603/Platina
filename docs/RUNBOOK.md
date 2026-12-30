@@ -6,7 +6,9 @@
 | --- | --- |
 | `npm install` | Instala dependências |
 | `npm run setup` | Insere configuração no próprio Terminal, segredos ocultos |
+| `npm run setup:rawg` | Pede somente a chave RAWG; preserva PSN, OpenAI e demais configurações |
 | `npm run doctor` | Checa presença e proteção da configuração; não usa rede |
+| `npm run doctor:rawg` | Valida somente RAWG com uma consulta PS5; não chama PSN nem OpenAI |
 | `npm run doctor -- --live` | Testa autenticação/acesso aos serviços configurados; sem geração de texto |
 | `npm run doctor -- --live-ai` | Testa busca e JSON estruturado com uma chamada cobrada |
 | `npm run dev` | Inicia interface e API em `http://localhost:5173` |

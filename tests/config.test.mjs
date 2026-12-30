@@ -12,7 +12,7 @@ import {
   saveConfiguration,
   validateSetting,
 } from "../server/config.mjs";
-import { hiddenQuestion } from "../scripts/setup.mjs";
+import { hiddenQuestion, configureRawg } from "../scripts/setup.mjs";
 
 test("env update preserves unrelated settings and collapses duplicate credentials", () => {
   const fake = "sk-" + "fixture_".repeat(6);
@@ -95,4 +95,28 @@ test("hidden input never writes pasted secret to the terminal output", async () 
     hiddenQuestion("Token", new PassThrough(), new PassThrough()),
     /Terminal/,
   );
+});
+
+test("RAWG-only setup changes only RAWG, retries invalid input and never logs the key", async () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "platina-rawg-test-"));
+  try {
+    const previous = 'PSN_NPSSO="' + "x".repeat(64) + '"\nOPENAI_API_KEY="sk-' + "fixture_".repeat(6) + '"\nOPENAI_MODEL=custom-model\nPSN_ONLINE_ID=Player_001\nPORT=6000\n# preserved\nRAWG_API_KEY=previous-fixture-key\n';
+    fs.writeFileSync(path.join(root, ".env"), previous);
+    const fake = "rawg-fixture-".repeat(3), answers = ["invalid", fake], messages = [];
+    await configureRawg({
+      ask: async (label) => { assert.equal(label, "Chave RAWG"); return answers.shift(); },
+      save: (updates) => { assert.deepEqual(Object.keys(updates), ["RAWG_API_KEY"]); saveConfiguration(updates, root); },
+      log: (message) => messages.push(message),
+    });
+    assert.deepEqual(readConfiguration(root, {}), { ...parseEnv(previous), RAWG_API_KEY: fake });
+    assert.ok(fs.readFileSync(path.join(root, ".env"), "utf8").includes("# preserved"));
+    assert.equal(fs.statSync(path.join(root, ".env")).mode & 0o777, 0o600);
+    assert.equal(messages.some((message) => message.includes(fake)), false);
+    assert.ok(messages.some((message) => message.includes("Formato inválido")));
+    let saved = false;
+    await configureRawg({ ask: async () => "", save: () => { saved = true; }, log: () => {} });
+    assert.equal(saved, false);
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
 });

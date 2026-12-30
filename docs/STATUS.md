@@ -14,6 +14,7 @@ Conta PlayStation conectada e cinco guias pesquisados disponíveis sem créditos
 - Adaptador PSN para autenticação e importação de jogos PS5 e troféus base; atualização ao abrir, ao voltar à aba e a cada 5 minutos enquanto visível/online, além do botão Atualizar conquistas. Retornos à aba respeitam intervalo mínimo de 60 segundos entre tentativas.
 - Geração via Responses API com busca na web, JSON Schema e conferência da lista oficial quando anexada.
 - Assistente local `npm run setup`, diagnóstico `npm run doctor`, harness de documentação e skill `platina-project`.
+- Atalhos `npm run setup:rawg` para inserir somente a chave do catálogo e `npm run doctor:rawg` para consultar apenas RAWG; demais credenciais preservadas. Link ativo para o provedor no rodapé.
 - Prompt de produção separado e versionado em `server/prompts/roadmap.mjs`.
 - Publicação de guias pesquisados nesta sessão: snapshot público PSN, pesquisa local e JSON validado em `data/roadmaps/`, servido por `/api/roadmaps/published` e carregado em Meus roadmaps.
 - Vídeos de apoio curados em 45 conquistas dos cinco guias publicados e cinco do exemplo Ghost of Tsushima, com links externos, indicação de edição e observações. Sem player incorporado ou chamada à API paga.
@@ -25,7 +26,7 @@ Conta PlayStation conectada e cinco guias pesquisados disponíveis sem créditos
 | --- | --- | --- | --- |
 | PlayStation | Adaptador pronto | Autenticação e importação reais validadas; 26 jogos PS5 no site | Manter credenciais privadas e sincronizar quando necessário |
 | OpenAI | Busca e geração prontas | Chave aceita e modelo acessível; geração recusada por saldo esgotado | Resgatar benefício elegível ou adicionar saldo na organização da chave |
-| RAWG | Busca ampliada pronta | Não validada com chave real | Opcional: criar chave para ampliar catálogo |
+| RAWG | Busca ampliada e configuração isolada prontas | Não validada com chave real | Usuário obter chave Free e inserir com `npm run setup:rawg`; validar e reiniciar servidor |
 
 As credenciais foram inseridas localmente pelo usuário e o `.env` permanece protegido. A ID online válida foi utilizada sem registro neste documento. `npm run doctor -- --live` confirmou acesso aos troféus da própria conta e acesso ao modelo OpenAI. O navegador mostra a biblioteca real e o modo de demonstração foi encerrado para essa jornada.
 
@@ -54,6 +55,8 @@ A atualização de vídeos passou com 21 testes, documentação e build. No nave
 Persistência da jornada no localStorage do navegador. Cache de pesquisa e autenticação PSN em memória do processo. Sem login próprio, banco multiusuário, atualização por push da Sony ou hospedagem web. A atualização automática consulta a PSN com o site aberto; não funciona com o servidor desligado e depende do envio dos troféus do console à rede. O GitHub guarda o código; o aplicativo continua local. Catálogo local não cobre todos os jogos. Pesquisas de IA podem falhar ou exigir revisão; não salvar guias incompletos como se estivessem verificados.
 
 ## Próxima ação concreta
+
+Ativação RAWG solicitada: plano Free e cadastro público consultados; criada configuração isolada, sem reentrada de PSN/OpenAI. `npm run check` passou com 27 testes e build, incluindo preservação das configurações e isolamento de chamadas do diagnóstico. Link do provedor conferido no navegador, com destino HTTPS, nova aba e foco de teclado; sem overflow em desktop/390 px. O diagnóstico local específico retornou chave ausente, sem consulta remota. Aguardando o usuário obter/inserir a chave pelo Terminal para validar a conexão real e reiniciar o servidor.
 
 Sincronização revisada após relato de uma conquista nova ainda ausente no site: a PSN já a retornava como conquistada, mas a interface dependia de reimportação manual. Atualização real confirmou 10/41 no Sonic e Shadow Boxing marcado, sem mudar a etapa aberta nem o filtro. `npm run check` passou com 25 testes e build; layout conferido em desktop/mobile. Favoritos, fila, jogos ignorados, notas e roadmaps são preservados. Falhas são mostradas sem apagar o último progresso.
 

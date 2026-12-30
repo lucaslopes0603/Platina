@@ -1216,6 +1216,10 @@ export default function App() {
               Cada conquista tem uma história.
             </span>
             <span>
+              Catálogo ampliado:
+              <a href="https://rawg.io" target="_blank" rel="noopener noreferrer">RAWG</a>
+            </span>
+            <span>
               Platina © {new Date().getFullYear()}
               <span>·</span>Projeto independente, sem vínculo com a Sony.
             </span>
