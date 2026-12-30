@@ -17,6 +17,7 @@ Conta PlayStation conectada e cinco guias pesquisados disponíveis sem créditos
 - Prompt de produção separado e versionado em `server/prompts/roadmap.mjs`.
 - Publicação de guias pesquisados nesta sessão: snapshot público PSN, pesquisa local e JSON validado em `data/roadmaps/`, servido por `/api/roadmaps/published` e carregado em Meus roadmaps.
 - Vídeos de apoio curados em 45 conquistas dos cinco guias publicados e cinco do exemplo Ghost of Tsushima, com links externos, indicação de edição e observações. Sem player incorporado ou chamada à API paga.
+- Código, guias e harness versionados na branch `main` do [repositório público](https://github.com/lucaslopes0603/Platina), com remoto `origin` configurado na pasta local. O usuário solicitou explicitamente visibilidade pública.
 
 ## Integrações
 
@@ -50,7 +51,7 @@ A atualização de vídeos passou com 21 testes, documentação e build. No nave
 
 ## Limitações conhecidas
 
-Persistência da jornada no localStorage do navegador. Cache de pesquisa e autenticação PSN em memória do processo. Sem login próprio, banco multiusuário, sincronização automática ou publicação. Catálogo local não cobre todos os jogos. Pesquisas de IA podem falhar ou exigir revisão; não salvar guias incompletos como se estivessem verificados.
+Persistência da jornada no localStorage do navegador. Cache de pesquisa e autenticação PSN em memória do processo. Sem login próprio, banco multiusuário, sincronização automática ou hospedagem web. O GitHub guarda o código; o aplicativo continua local. Catálogo local não cobre todos os jogos. Pesquisas de IA podem falhar ou exigir revisão; não salvar guias incompletos como se estivessem verificados.
 
 ## Próxima ação concreta
 

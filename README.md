@@ -7,11 +7,15 @@ Aplicação local para organizar jornadas de platina de PlayStation 5, com paine
 Requer Node.js 22.13+ e npm.
 
 ```sh
-npm install
+git clone https://github.com/lucaslopes0603/Platina.git
+cd Platina
+npm ci
 npm run dev
 ```
 
 Abra http://localhost:5173. Para a versão otimizada, execute `npm run build` e `npm start`.
+
+Código disponível no [repositório público do Platina](https://github.com/lucaslopes0603/Platina). As configurações locais e a jornada pessoal do navegador não fazem parte do repositório.
 
 ## Conectar suas contas e retomar o projeto
 

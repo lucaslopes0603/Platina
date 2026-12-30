@@ -46,3 +46,9 @@ Exporte a jornada pelo botão nas configurações antes de limpar dados do naveg
 Com o servidor em execução, instale Chromium com `npx playwright install chromium` e execute `node scripts/browser-test.mjs`. Alternativamente, defina `CHROME_PATH` com o caminho do executável. A automação usa um contexto isolado e não altera a biblioteca pessoal aberta no seu navegador.
 
 A suíte de interface simula a indisponibilidade das integrações e desativa chamadas externas nesse contexto; ela não deve gastar saldo nem importar uma conta real. As verificações diretas de erro por falta de credencial só rodam quando a configuração real está ausente. Essa simulação não valida autenticação: a evidência de integração real é separada no histórico.
+
+## Versionamento no GitHub
+
+O código está em [Platina](https://github.com/lucaslopes0603/Platina), branch `main`. A pasta original já tem `origin` configurado e acompanha `origin/main`. Antes de enviar alterações, execute `git status`, revise o diff e rode as verificações pertinentes. Faça commit dos arquivos da tarefa e use `git push`.
+
+Em outra máquina, clone o repositório, execute `npm ci` e configure as integrações pelo `npm run setup` no próprio Terminal. `.env`, dependências, build, logs e resultados locais ficam ignorados; apenas `.env.example` é versionado. Progresso e anotações no localStorage exigem a exportação da jornada, independentemente do clone. Enviar o código ao GitHub não hospeda o servidor nem transporta as credenciais.

@@ -59,3 +59,11 @@ Implementação: catálogo local por ID, campo opcional `videos`, validação de
 Evidência: 21 testes, documentação e build; cartão de On A Rail conferido em desktop/mobile, destino/target/rel e teclado. O vídeo do Ender Dragon ficou ausente no detalhe protegido e apareceu após revelar. Progresso preservado; interface deixada em Meus roadmaps.
 
 Próximo passo: usuário abre uma conquista com apoio visual e escolhe Assistir no YouTube. Revalidar links e revisão quando houver mudança de conteúdo, remoção ou patch relevante; manter as ressalvas de GTA VI.
+
+## 2026-12-29 · Projeto no GitHub público
+
+Pedido: colocar o projeto no GitHub; o usuário confirmou visibilidade pública. Criado o [repositório Platina](https://github.com/lucaslopes0603/Platina), inicializado Git na pasta do projeto e enviado o commit inicial `baa462f` para `main`, com acompanhamento de `origin/main`.
+
+Revisão: 95 arquivos versionados, incluindo fontes, assets, guias, testes, documentação e skill. `.env`, dependências, build e resultados locais ficaram fora do índice. Varredura dos arquivos de texto preparados não encontrou padrões de credencial; snapshots conferidos como definições públicas, sem conta ou progresso pessoal. Uso de e-mail noreply do GitHub nos commits. Autenticação Git existente utilizada sem exibir credenciais.
+
+Evidência: `npm run check` passou com 21 testes, documentação e build. Push inicial concluído e API do GitHub confirmou visibilidade pública e branch padrão `main`. README atualizado com clone/instalação e runbook com continuidade por Git. O aplicativo continua local; não houve implantação de servidor.
