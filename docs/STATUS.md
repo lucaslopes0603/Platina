@@ -26,7 +26,7 @@ Conta PlayStation conectada e cinco guias pesquisados disponíveis sem créditos
 | --- | --- | --- | --- |
 | PlayStation | Adaptador pronto | Autenticação e importação reais validadas; 26 jogos PS5 no site | Manter credenciais privadas e sincronizar quando necessário |
 | OpenAI | Busca e geração prontas | Chave aceita e modelo acessível; geração recusada por saldo esgotado | Resgatar benefício elegível ou adicionar saldo na organização da chave |
-| RAWG | Busca ampliada e configuração isolada prontas | Não validada com chave real | Usuário obter chave Free e inserir com `npm run setup:rawg`; validar e reiniciar servidor |
+| RAWG | Busca ampliada ativa e configuração isolada pronta | Autenticação real e busca PS5 no navegador validadas | Usar Explorar jogos; manter chave privada e respeitar a cota do provedor |
 
 As credenciais foram inseridas localmente pelo usuário e o `.env` permanece protegido. A ID online válida foi utilizada sem registro neste documento. `npm run doctor -- --live` confirmou acesso aos troféus da própria conta e acesso ao modelo OpenAI. O navegador mostra a biblioteca real e o modo de demonstração foi encerrado para essa jornada.
 
@@ -56,7 +56,9 @@ Persistência da jornada no localStorage do navegador. Cache de pesquisa e auten
 
 ## Próxima ação concreta
 
-Ativação RAWG solicitada: plano Free e cadastro público consultados; criada configuração isolada, sem reentrada de PSN/OpenAI. `npm run check` passou com 27 testes e build, incluindo preservação das configurações e isolamento de chamadas do diagnóstico. Link do provedor conferido no navegador, com destino HTTPS, nova aba e foco de teclado; sem overflow em desktop/390 px. O diagnóstico local específico retornou chave ausente, sem consulta remota. Aguardando o usuário obter/inserir a chave pelo Terminal para validar a conexão real e reiniciar o servidor.
+RAWG ativa: após o usuário inserir a chave no Terminal, `npm run doctor:rawg` confirmou autenticação e resposta real do catálogo PS5. Servidor reiniciado para carregar a configuração. No navegador, busca por Clair Obscur retornou Clair Obscur: Expedition 33, com edição PS5 e capa carregada. Biblioteca e cinco guias continuaram disponíveis; nenhuma chamada à geração OpenAI. A chave permanece apenas na configuração local ignorada pelo Git.
+
+Na preparação dos atalhos, `npm run check` passou com 27 testes e build, incluindo preservação das configurações e isolamento de chamadas do diagnóstico. Link do provedor conferido no navegador, com destino HTTPS, nova aba e foco de teclado; sem overflow em desktop/390 px. A primeira execução do diagnóstico, anterior à inserção da chave, retornou chave ausente sem consulta remota.
 
 Sincronização revisada após relato de uma conquista nova ainda ausente no site: a PSN já a retornava como conquistada, mas a interface dependia de reimportação manual. Atualização real confirmou 10/41 no Sonic e Shadow Boxing marcado, sem mudar a etapa aberta nem o filtro. `npm run check` passou com 25 testes e build; layout conferido em desktop/mobile. Favoritos, fila, jogos ignorados, notas e roadmaps são preservados. Falhas são mostradas sem apagar o último progresso.
 

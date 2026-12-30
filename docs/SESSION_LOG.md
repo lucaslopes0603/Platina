@@ -83,3 +83,9 @@ Pedido: obter chave gratuita do catálogo e inseri-la sem repetir a configuraç�
 Pesquisa: [página oficial](https://rawg.io/apidocs) informa plano Free para uso pessoal/não comercial, 20 mil requisições/mês e backlinks. Cadastro público pede e-mail, usuário e senha; não mostrou campo de cartão. A emissão da chave após login não foi executada, portanto a ausência de exigência de cartão nessa etapa não está confirmada.
 
 Evidência: `npm run check` passou com 27 testes e build. Testes usam fixtures para preservar PSN/OpenAI e verificar que o diagnóstico isolado rejeita resposta inválida e não chama outros serviços, mesmo com flags adicionais. Navegador confirmou link HTTPS, `noopener noreferrer`, foco de teclado e ausência de overflow em desktop/390 px. `npm run doctor:rawg` real retornou chave ausente, sem consulta de rede. Nenhuma configuração privada alterada nem chamada de geração paga. Próximo passo: usuário inserir a chave no próprio Terminal; validar RAWG e reiniciar o servidor antes da busca real.
+
+## 2026-12-30 (UTC) · RAWG validada e busca ativada
+
+Usuário confirmou a inserção local da chave. `npm run doctor:rawg` retornou autenticação aceita e consulta real PS5 confirmada. Servidor local reiniciado para carregar a configuração, sem leitura ou exposição da chave nas ferramentas. Nenhuma chamada OpenAI.
+
+No navegador, a busca por Clair Obscur retornou Clair Obscur: Expedition 33, com identificação da edição PS5 e capa carregada. Link RAWG presente, biblioteca e cinco roadmaps existentes preservados. Página deixada em Explorar jogos com o resultado real. Esta evidência valida a integração do catálogo; não representa cobertura integral de todos os jogos nem geração de roadmap pela RAWG. Próximo passo: pesquisar jogos e adicioná-los à biblioteca conforme a escolha do usuário.
